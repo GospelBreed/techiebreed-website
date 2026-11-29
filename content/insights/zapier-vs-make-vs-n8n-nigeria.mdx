@@ -1,0 +1,175 @@
+---
+title: >-
+  Zapier vs Make vs n8n in Nigeria: How to Choose a No-Code Automation Tool for
+  Your Small Business
+summary: >-
+  Zapier vs Make vs n8n for a Nigerian small business: what each costs for a
+  real workflow, which work with Paystack and WhatsApp, paying from Nigeria,
+  where your data goes, and five questions to choose.
+date: '2026-11-29'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - Getting started
+  - AI operations
+---
+
+You've decided to automate something. Maybe it's the payment confirmation that eats an hour of your accountant's day, or the Facebook leads that sit in Meta until someone remembers to download them. You search for a tool and get the same three names in every result: Zapier, Make and n8n. Each review crowns a different winner, prices are in dollars or euros, and almost none of them mention Paystack, WhatsApp or what happens when your naira card is declined.
+
+This guide is for Nigerian business owners, operations managers and team members who want to choose a no-code automation tool for themselves. It explains how the three tools differ in plain terms, what they actually cost for a typical Nigerian workflow, which of them work with the apps Nigerian businesses use, and the questions to answer before you commit. It won't tell you one tool is best for everyone, because it isn't.
+
+## What a no-code automation tool does
+
+A no-code automation tool connects the apps you already use with "when this happens, do that" rules, without writing software. Every automation has the same shape:
+
+- **A trigger:** something happens in one app. A customer pays on Paystack, someone fills a Google Form, a lead arrives from a Facebook ad.
+- **One or more actions:** the tool does something in other apps. It adds a row to a Google Sheet, sends a WhatsApp message, creates a contact in your CRM, emails your sales rep.
+
+Zapier calls these automations Zaps, Make calls them scenarios and n8n calls them workflows. The idea is the same. If you haven't yet decided which process to automate first, start with our step-by-step guide to [automating business processes in Nigeria](/insights/how-to-automate-business-processes-nigeria), which covers choosing, mapping and fixing the process before you pick a tool.
+
+## Zapier, Make and n8n in one paragraph each
+
+**Zapier** is the easiest to start with. You build a Zap as a simple list of steps, and it has the largest catalogue of ready-made app connections: its Paystack page says Paystack connects with 9,000 other apps on Zapier. The trade-off is cost as you grow, because Zapier charges for every action step that runs.
+
+**Make** shows your automation as a visual map of connected circles, which makes branching ("if the order is above ₦100,000, do this; otherwise do that") easier to see. It is usually cheaper than Zapier for the same work, but there's more to learn, and its pricing is now based on credits, which takes a little getting used to.
+
+**n8n** is the most flexible and the most technical. You can use n8n's own cloud service or install the free Community Edition on your own server. It charges by workflow execution (one complete run), not by step, so long automations don't cost more than short ones. It suits teams with someone comfortable reading API documentation, or businesses that want their data on infrastructure they control.
+
+## What they cost, as of November 2026
+
+Prices change often, so treat these as a snapshot and check each pricing page before you pay.
+
+**Zapier** ([pricing page](https://zapier.com/pricing), checked 29 November 2026) bills in US dollars, converted to one of 19 local currencies at payment time:
+
+- **Free:** 100 tasks a month, two-step Zaps only (one trigger, one action), and checks for new data every 15 minutes.
+- **Professional:** from $19.99 a month billed annually ($29.99 billed monthly) for 750 tasks, with multi-step Zaps and 2-minute checks.
+- **Team:** from $69 a month billed annually for 2,000 tasks.
+
+A task is one action that runs successfully; the trigger doesn't count. If you run out, Zapier either stops your Zaps until the next cycle or, if you've switched on pay-per-task, carries on and bills extra tasks at a higher rate.
+
+**Make** now uses credits as its billing unit. According to its [pricing page](https://www.make.com/en/pricing), most actions use one credit, and the **Free** plan includes 1,000 credits a month. When your credits run out, scenarios stop until you add more. Make's plan cards didn't load when we checked, so for paid prices we're relying on Zapier's own [November 2026 review of Make's pricing](https://zapier.com/blog/make-com-pricing/), which lists the Free plan as limited to two active scenarios with a 15-minute minimum interval, and **Core** from $12 a month billed annually for 10,000 credits. That's a competitor's account, so confirm on Make's site.
+
+**n8n** ([pricing page](https://n8n.io/pricing), checked 29 November 2026) prices in euros:
+
+- **Starter:** €20 a month billed annually for 2,500 workflow executions.
+- **Pro:** €50 a month billed annually for 10,000 executions.
+- **Business:** €667 a month billed annually for 40,000 executions, self-hosted.
+
+All n8n plans include unlimited users, workflows and steps, and Starter and Pro have a free trial without a card. The Community Edition is free to self-host, but "free" leaves out the server, the time to set it up, and the person who keeps it updated and backed up.
+
+### A worked example: the same workflow on all three
+
+*This is an illustrative calculation, not a quote.*
+
+Say a fashion business gets about 300 Paystack payments a month. For each payment, the automation should do three things: add the order to a Google Sheet, send the customer a WhatsApp confirmation and email the dispatch team. That's one trigger and three actions, 300 times a month.
+
+- **Zapier:** 3 tasks × 300 = 900 tasks a month. The free plan can't run it, because it needs a multi-step Zap, and 900 tasks is more than the 750-task Professional tier. Zapier's next listed tier is 1,500 tasks at $39 a month billed annually.
+- **Make:** roughly 4 credits × 300 = about 1,200 credits a month, counting the trigger and three actions. That's just over the free allowance and well inside a 10,000-credit Core plan. Scheduled triggers can also use credits each time they check for new data, so instant (webhook) triggers are more economical.
+- **n8n:** 300 executions a month, whatever the number of steps. That fits comfortably in Starter's 2,500.
+
+The pattern matters more than the exact figures. Zapier costs rise with every step you add. Make costs rise with steps too, but each credit is cheaper. n8n costs rise only with the number of runs, which is why it gets cheaper per step as automations get longer.
+
+Remember the other costs: your WhatsApp provider's fees and Meta's per-message charges, any paid apps in the chain, and staff time to build and maintain it.
+
+## Does it work with the apps Nigerian businesses use?
+
+This is where most international comparisons stop being useful. Check these three before anything else.
+
+**Paystack.** Zapier has a [Paystack app](https://zapier.com/apps/paystack/integrations) with triggers including New Customer, New Invoice, New Payment Page Transaction and Abandoned Transaction. Make has a [Paystack app](https://www.make.com/en/integrations/paystack) with "watch" triggers for transactions, invoices, payment requests, subscriptions and transfers, plus actions such as creating an invoice or verifying a transaction; its documentation page notes it was AI-generated from Paystack's documentation, so test each module before relying on it. n8n has no official Paystack node. There is an open-source community node, [n8n-nodes-paystack](https://dev.to/mr-taiwo/paystack-community-node-for-n8n-30kg), built by an independent developer, or you can use n8n's Webhook and HTTP Request nodes to work with Paystack's API directly. Community nodes are maintained by individuals, so check how active the project is, and whether your n8n plan lets you install it, before building something important on it.
+
+**WhatsApp.** Automated WhatsApp messages need the WhatsApp Business Platform (the API), not the free WhatsApp Business app. n8n has an official [WhatsApp Business Cloud node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.whatsapp) that can send messages and approved templates. Make has a [WhatsApp Business Cloud app](https://www.make.com/en/help/app/whatsapp-business-cloud), and Zapier has WhatsApp apps including [WhatsApp Notifications](https://zapier.com/apps/whatsapp-business-messaging/integrations/whatsapp-notifications). Many Nigerian businesses reach WhatsApp through a provider such as a Meta Business Partner instead, so check whether your provider has its own app on the tool you choose. Whatever the route, Meta's template rules and charges still apply, as we explain in our guide to [automating WhatsApp order confirmations](/insights/whatsapp-order-confirmation-automation-nigeria).
+
+**Bank transfers.** None of these tools can read your bank alerts directly. If customers pay by transfer, the reliable route is a payment provider that gives each order or customer its own account number and confirms payment by webhook. Our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how that works, and any of the three tools can act on the confirmation.
+
+Google Sheets, Gmail, Google Forms, Facebook Lead Ads and most CRMs are well supported on all three.
+
+## Paying for it from Nigeria
+
+All three tools bill in foreign currency, so you'll pay with a dollar card or a naira card that allows international transactions. That's easier than it was: [Nairametrics reported in September 2026](https://nairametrics.com/2026/09/07/gtco-firstbank-zenith-bank-others-raise-dollar-spending-limits-as-fx-scarcity-eases) that GTBank, FirstBank, Zenith, UBA and Stanbic IBTC had raised dollar spending limits on naira cards as foreign-exchange liquidity improved. Limits still vary by bank and card, and the same report notes they can be cut again.
+
+A few practical habits help:
+
+- **Use a business card, not a staff member's personal one,** so the automation doesn't stop when that person leaves or their card expires.
+- **Compare annual and monthly billing.** Annual billing is cheaper on all three, but a monthly plan is safer while you're still proving the automation works.
+- **Watch the usage meter.** Set a calendar reminder to check task, credit or execution usage each month, especially after a busy promotion.
+- **Know what happens at the limit.** On Make and on Zapier without pay-per-task, automations stop. A stopped payment-confirmation workflow is a business problem, not just a technical one.
+
+## Where your customer data goes
+
+Every automation passes personal data (names, phone numbers, emails, sometimes payment details) through the tool's servers. Under the Nigeria Data Protection Act 2023, you remain responsible for that data, including when a software provider processes it for you, and the Act sets conditions for transferring personal data outside Nigeria. [DLA Piper's summary of Nigerian data protection law](https://www.dlapiperdataprotection.com/index.html?c=NG&t=law) is a readable overview.
+
+None of the three cloud services stores data in Nigeria. A [July 2026 data residency audit by NoCode.Tech](https://www.nocode.tech/article/where-is-our-data-actually-stored-the-no-code-data-residency-audit) reported that Zapier hosts data in the United States, Make offers a choice of hosting region, and n8n Cloud is hosted in the European Union. That's a secondary source, so confirm on each provider's security or privacy pages. Self-hosting n8n is the only option of the three that lets you choose exactly where data sits, but it also makes you responsible for securing that server.
+
+In practice: pass only the data each step needs, avoid sending sensitive details (health information, full card numbers, ID numbers) through automations, limit who can see the automation's run history, and keep a list of the tools that handle customer data. This is general guidance, not legal advice.
+
+## How to choose: five questions
+
+Answer these honestly and the choice usually becomes obvious.
+
+**1. Who will build and maintain it?** If it's you or a non-technical team member, start with Zapier or Make. If you have someone comfortable with APIs and JSON (the data format apps use to talk to each other), n8n opens up more options. Choose for the person who will fix it at 9pm when it breaks, not for the most impressive demo.
+
+**2. Do your apps connect?** List every app in the process and check each tool's integration directory for it: Paystack, your WhatsApp provider, your CRM, your accounting software. A tool without a ready connection to a key app means custom API work.
+
+**3. How many runs and steps will you need?** Estimate monthly volume for your first two or three automations and price them on each tool, as in the worked example. Short, low-volume automations are cheapest on free plans. Long automations with many steps favour n8n's per-execution pricing.
+
+**4. How much logic is involved?** A straight line (payment received, add row, send message) works anywhere. Branches, loops, retries and error handling are easier to see and control in Make and n8n.
+
+**5. Where must the data live?** If you handle sensitive data or clients ask where their data is stored, that may narrow the choice to a tool with a suitable hosting region or a self-hosted n8n server.
+
+A reasonable default for a small Nigerian business with no technical staff: start on Zapier's or Make's free plan with one simple automation, prove it saves time, and upgrade or switch once you know your real volume.
+
+## Real examples
+
+**Art of Your Success (Make).** This is a UK-based online store for runners and cyclists, run by one person, Sarah Dudgeon, selling through WooCommerce, Etsy, Amazon and other marketplaces to customers in dozens of countries. In its [Make customer story](https://www.make.com/en/success-stories/how-a-solopreneur-used-automation-and-ai-to-power-a-global-business), published in December 2025, she describes building scenarios that act as separate "departments" for operations, analytics, customer support and order management, including routing orders to regional print partners in Germany and California. The story gives no measured results for her business, but it shows how far one owner can go with a visual no-code tool before hiring.
+
+**Koralplay (n8n).** Koralplay, a gaming and betting software company of about 85 people, used n8n on its Business plan to automate the handling of blocked-payment support tickets, from looking up the transaction to updating the ticket and notifying the customer. Its [n8n case study](https://n8n.io/case-studies/koralplay/) reports that 70% of those tickets in one market are now automated, that work which took 10 to 15 minutes per ticket now takes about 70 seconds, and that the company saves 616 hours a week. These are the company's own figures in a vendor story, and Koralplay is much larger than most readers' businesses, but it shows what n8n's flexibility allows once you have the skills to use it.
+
+## When a no-code tool isn't enough
+
+No-code tools are excellent for connecting apps. They become fragile when a process needs dozens of interlinked automations, careful rules about who gets contacted and when, or a single place where the team works every day.
+
+TechieBreed's [SportConn case study](/our-work/sportconn) is an example of the other end of the scale. SportConn's partnership outreach needed more than app-to-app connections: a CRM with an AI engine inside it that starts itself every weekday morning, researches and scores prospective partners, drafts one personal email each, and only sends what passes the CRM's checks on sending hours, limits, the do-not-contact list and verified addresses. The results are still being measured, so we won't quote any. The point is that once rules, safety checks and the team's daily workspace all have to live together, a [custom system or integration](/what-we-do#integrations) is often more reliable than a chain of Zaps.
+
+## Mistakes to avoid
+
+- **Choosing the tool before the process.** Map and fix the process first; the tool is the last decision.
+- **Building on a personal account.** Use a business email, a business card and shared access, so the automation survives staff changes.
+- **Ignoring the limits.** Free plans stop when the allowance runs out. Know what your automation does when it can't run.
+- **No error alerts.** Switch on failure notifications, and decide who receives them and what they do next.
+- **Automating messages without consent.** Tools make it easy to message hundreds of people. Meta's rules and the NDPA still apply.
+- **Self-hosting without a maintainer.** A free n8n server that nobody updates, backs up or secures is a risk, not a saving.
+
+## Frequently asked questions
+
+### Which is cheapest: Zapier, Make or n8n?
+
+For very small volumes, all three have free options. As automations get longer and run more often, Make is usually cheaper than Zapier, and n8n is often cheapest for long, frequent automations because it charges per run rather than per step. Price your own workflows using each tool's current pricing page.
+
+### Can I pay for Zapier, Make or n8n with a naira card?
+
+Often, yes, if your bank allows international transactions on your card and you're within its limit. Several Nigerian banks raised naira card dollar limits in 2026, but limits vary by bank and can change. A dollar card is a common fallback.
+
+### Is n8n really free?
+
+The self-hosted Community Edition costs nothing to download, but you pay for the server, and someone has to install, secure, update and back it up. n8n's cloud plans are paid, with a free trial.
+
+### Do these tools work with Paystack?
+
+Zapier and Make both have Paystack apps. n8n has no official Paystack node, but there's a community-built node, and n8n can work with Paystack's API through its Webhook and HTTP Request nodes. Test with Paystack's test mode before going live.
+
+### Can I send WhatsApp messages automatically with these tools?
+
+Yes, through the WhatsApp Business Platform, either directly or through a WhatsApp provider. The free WhatsApp Business app can't be automated this way, and tools that automate the regular WhatsApp app break WhatsApp's terms.
+
+### Should I learn to build automations or hire someone?
+
+If you have one or two simple processes and some time, learning is worthwhile, and you'll understand your own systems better. Get help when a process spans several systems, involves sensitive data, or is too important to fail.
+
+## Learn to build it, or have it built
+
+The best automation tool is the one your team can build, understand and fix. For most small businesses, that means starting small on a free plan, proving one automation, then growing from there.
+
+**If you want to build these workflows yourself,** the **No-Code & Low-Code Automation** programme at TechieBreed Academy is designed for it. Over four weeks of weekend live sessions and weekday practice on your own business, you learn to build useful workflows and tools without writing code, the same skills you'd use to connect Paystack, Google Sheets and WhatsApp. [Register your interest](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+**If you'd rather have it designed and built for you,** TechieBreed builds [workflow automation](/what-we-do#automation) and [integrations between the tools you already use](/what-we-do#integrations), on no-code platforms or as custom systems where that's the better fit. If you're not sure which processes are worth automating first, start with an [AI Operations Audit](/contact#audit).
