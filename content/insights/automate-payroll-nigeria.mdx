@@ -1,0 +1,248 @@
+---
+title: >-
+  How to Automate Payroll in Nigeria: A Step-by-Step Guide for Small Businesses
+  (2026 Tax Rules)
+summary: >-
+  How to automate payroll in Nigeria under the 2026 tax rules: one clean
+  employee record, PAYE and pension calculated by formula, an approval step,
+  bulk salary payments, automatic payslips and remittance reminders.
+date: '2026-12-03'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+It's the 26th. Your admin officer has the payroll spreadsheet open, a calculator beside it and three WhatsApp chats going: one with a manager about overtime, one with the accountant about this year's tax changes, and one with you asking for approval to send the money. By the time salaries leave the bank, someone has typed every account number again, and nobody is quite sure the PAYE figures are right under the new rules.
+
+Payroll is one of the most repetitive jobs in a small business, and one of the riskiest to get wrong. The same steps happen every month, the rules are set by law, and the money has to reach the right people on time. That makes it a strong candidate for automation. This guide shows you how to automate payroll in Nigeria step by step: the 2026 tax rules your system has to follow, how to set up the data, calculations, approvals and payments, where AI helps and where it shouldn't, and when to move from a spreadsheet to payroll software. It's written for owners and operations managers, not accountants or developers. We'll say where a professional should check your work.
+
+*We're not tax advisers. Tax and pension rules change, so confirm your setup with a qualified accountant or tax adviser before you rely on it.*
+
+## Why payroll needs a system, not just a spreadsheet
+
+Most small businesses in Nigeria run payroll from one spreadsheet that one person understands. It works until something changes, and in 2026 a lot changed.
+
+The **Nigeria Tax Act 2025** took effect on 1 January 2026 and replaced the old personal income tax rules that most payroll templates were built on. According to [PwC's Nigeria tax summary](https://taxsummaries.pwc.com/nigeria/individual), the new Act removed the Consolidated Relief Allowance (CRA) and introduced new tax bands. Law firm DLA Piper Africa warns in its [payroll tax FAQ](https://www.dlapiperafrica.com/en/nigeria/insights/2026/FAQs-on-payroll-taxes-and-employer-liability) that payslips produced since 1 January 2026 using outdated systems expose employers to compliance risk and penalties.
+
+That's the real case for automation. It isn't only about saving the admin officer a day each month. It's about making sure the rules are applied the same way for every employee, every month, with a record of who approved what.
+
+Manual payroll usually breaks in the same places:
+
+- **Out-of-date formulas.** A template copied from 2023 still applies CRA.
+- **Retyped data.** Salaries, account numbers and deductions are copied between sheets, the bank app and the pension portal, and one wrong digit sends money to the wrong place.
+- **Changes that arrive by chat.** A new hire, a raise or unpaid leave is mentioned on WhatsApp and missed.
+- **Missed deadlines.** Payroll is paid, but PAYE or pension remittance slips because nobody set a reminder.
+- **No approval trail.** The person who prepares payroll also sends the money, with no second pair of eyes.
+
+## The 2026 rules your payroll has to follow
+
+Before you automate anything, be clear on what the system must calculate and when. Here is a summary from the sources linked. It's a checklist to discuss with your accountant, not legal advice.
+
+### PAYE under the Nigeria Tax Act 2025
+
+From 1 January 2026, the annual personal income tax bands are, according to [PwC](https://taxsummaries.pwc.com/nigeria/individual):
+
+| Annual chargeable income | Rate |
+|---|---|
+| First ₦800,000 | 0% |
+| Next ₦2,200,000 | 15% |
+| Next ₦9,000,000 | 18% |
+| Next ₦13,000,000 | 21% |
+| Next ₦25,000,000 | 23% |
+| Above ₦50,000,000 | 25% |
+
+Other points your payroll needs to reflect, according to PwC and DLA Piper:
+
+- **CRA is gone.** It's replaced by **rent relief** of 20% of annual rent paid, capped at ₦500,000, if the employee provides documentation.
+- **Some deductions remain**, including pension contributions, NHF contributions, life insurance premiums and mortgage interest on an owner-occupied home. DLA Piper also lists health insurance and charitable donations. Deductions need written claims and documentary evidence.
+- **Minimum wage earners are exempt.** DLA Piper notes that employees paid at or below the ₦70,000 minimum wage are exempt from PAYE.
+- **NHF needs consent in the private sector.** DLA Piper says private-sector NHF deductions must stop unless the employee explicitly consents.
+- **Bonuses and 13th-month pay** are added to the PAYE base, and **gratuity** is taxable.
+
+### Deadlines and penalties
+
+- **PAYE** must be remitted to the relevant State Internal Revenue Service on or before the **10th of the month** after salaries are paid ([PwC tax administration](https://taxsummaries.pwc.com/nigeria/individual/tax-administration)).
+- **Annual employer returns** of all pay given to employees are due by **31 January** for the previous year.
+- **Penalties** listed by DLA Piper include a 40% administrative penalty on tax not deducted, and a 10% penalty plus interest at the CBN rate on tax deducted but not remitted.
+
+### Pension, NSITF and other contributions
+
+- **Pension.** Under the Pension Reform Act 2014, the minimum contribution is 18% of monthly emoluments, which means basic salary, housing and transport allowances combined: 10% from the employer and 8% from the employee. PenCom's [FAQ](https://www.pencom.gov.ng/wp-content/uploads/2018/04/FAQ-CPS-reviewed.-17-Apr.-2018.pdf) refers to remittance within seven working days of paying salaries. Compliance isn't mandatory for employers with fewer than three staff. Employers must also keep group life insurance for each employee worth at least three times their annual total emolument.
+- **NSITF Employees' Compensation.** Employers pay 1% of total monthly payroll, according to this [Legit.ng guide to NSITF](https://www.legit.ng/ask-legit/guides/1681415-confused-nsitf-s-a-simple-guide-registration-payment-certificates). Employees don't contribute.
+- **ITF levy.** Your business may also owe the Industrial Training Fund levy, depending on its size. Check the current thresholds with your accountant.
+
+Each of these is a rule a system can apply consistently and a deadline it can remind you about. That's what we'll build.
+
+## Step 1: Map your current payroll process
+
+Spend an hour writing down how payroll happens today. Answer these questions on paper:
+
+- Who collects changes (new staff, exits, raises, overtime, unpaid leave, loans) and how?
+- Where does the salary data live?
+- Who calculates PAYE, pension and other deductions, and with which formulas?
+- Who approves the final figures, and how is that recorded?
+- How is money sent: bank app, bulk upload, payment provider?
+- How do staff get payslips?
+- Who remits PAYE, pension and NSITF, and how do you know it was done?
+
+You'll usually find that the calculation isn't the slowest part. Collecting changes and retyping data are. If you haven't mapped a process like this before, our guide to [automating business processes in Nigeria](/insights/how-to-automate-business-processes-nigeria) walks through it.
+
+## Step 2: Build one clean employee record
+
+Every automated payroll system starts from a single employee table. Each employee gets one row, and nobody keeps their own copy. At minimum, include:
+
+- employee ID, name and start date
+- basic salary, housing and transport allowances, and any other allowances, kept separate
+- bank name and account number, verified once
+- tax ID and the state tax authority they fall under
+- pension fund administrator (PFA) and RSA PIN
+- documented reliefs: annual rent with proof, life insurance, NHF consent (yes or no)
+- status: active, on leave or exited
+
+Keep allowances in separate columns. Pension is calculated on basic, housing and transport, so lumping everything into a single "gross" figure makes the pension maths wrong.
+
+Then add a **monthly changes form**, such as a Google Form or a form in your HR tool, that managers use for overtime, unpaid leave, new hires and exits. Changes go into a log with a date and the name of the person who submitted them. No more payroll changes by WhatsApp.
+
+**Data protection:** salaries, bank details and tax IDs are personal data under the Nigeria Data Protection Act 2023. Restrict the employee table to the people who run payroll, use business accounts rather than personal ones, and check how any software provider stores and protects your data. If you're unsure about your obligations, get advice from a qualified data protection professional.
+
+## Step 3: Let the system calculate, then check it
+
+With clean data, the calculation becomes a set of formulas or software settings. The order matters:
+
+1. Monthly gross = basic + housing + transport + other allowances + overtime − unpaid leave
+2. Employee pension = 8% of (basic + housing + transport)
+3. Annual reliefs = pension + rent relief (20% of documented rent, capped at ₦500,000) + other documented deductions
+4. Annual chargeable income = annual gross − annual reliefs
+5. Annual PAYE from the bands above, divided by 12 for a regular monthly salary
+6. Net pay = gross − PAYE − employee pension − any other agreed deductions
+7. Employer costs = 10% pension + 1% NSITF (+ ITF if it applies)
+
+### An illustrative calculation
+
+*Illustrative figures, not tax advice. Your accountant should confirm how your payroll treats each item.*
+
+Take an employee earning ₦300,000 a month (₦3,600,000 a year), all of it basic, housing and transport, who pays ₦1,200,000 a year in rent and provides proof.
+
+- Employee pension: 8% × ₦3,600,000 = ₦288,000
+- Rent relief: 20% × ₦1,200,000 = ₦240,000 (under the ₦500,000 cap)
+- Chargeable income: ₦3,600,000 − ₦288,000 − ₦240,000 = ₦3,072,000
+- Tax: first ₦800,000 at 0% = ₦0; next ₦2,200,000 at 15% = ₦330,000; remaining ₦72,000 at 18% = ₦12,960
+- Annual PAYE: ₦342,960, or **₦28,580 a month**
+- Monthly net pay: ₦300,000 − ₦24,000 pension − ₦28,580 PAYE = **₦247,420**
+- Employer adds: ₦30,000 pension and ₦3,000 NSITF a month
+
+Once you've checked one calculation like this by hand with your accountant, lock the formulas or software settings and run every employee through them. Bonuses, gratuity and mid-month joiners change the figures, so agree with your accountant how your system should handle them before they come up.
+
+**Don't let AI do the tax maths.** AI assistants are good at explaining and summarising, but they can make arithmetic mistakes that are hard to spot. Use formulas or payroll software for every naira, and use AI only to describe figures that have already been calculated. We explain the same principle in our guide to [automating daily sales reports](/insights/automate-daily-sales-reports-nigeria).
+
+## Step 4: Add an approval step before money moves
+
+Automation shouldn't mean nobody looks. Build a simple maker-checker routine:
+
+1. **Preparer** (your admin or HR officer) runs payroll a few days before payday.
+2. The system produces a **variance report**: who's new, who's left, whose pay changed by more than a set amount, and total payroll compared with last month.
+3. **Approver** (the owner or finance lead) reviews the variance report, not every line, and approves in writing: a button in your software, a form, or an email reply that's logged.
+4. Only then is the payment file released.
+
+This is where AI earns its place. A short AI-written summary of the variance report (for example, "Payroll is ₦145,000 higher than October: two new hires in sales, one overtime claim in logistics, one exit") helps the approver focus on what changed. The AI only sees the calculated summary, not the full employee table. For guidance on writing a simple AI use policy for staff, see our guide to [implementing AI in a small business](/insights/implement-ai-small-business-nigeria).
+
+## Step 5: Pay everyone in one batch
+
+Retyping account numbers into a banking app every month is slow and error-prone. Two common options:
+
+- **Your bank's bulk payment upload.** Most business banking platforms accept a spreadsheet of accounts and amounts. Your payroll sheet can produce that file automatically in the bank's format.
+- **A payment provider's bulk transfers.** Paystack, for example, [lets businesses upload a spreadsheet](https://paystack.com/blog/product/introducing-bulk-transfers-on-the-paystack-dashboard) of recipients and amounts from its Dashboard and says businesses use it to pay staff salaries. Paystack's instructions ask you to switch off one-time password (OTP) confirmation for transfers first. Its [Bulk Transfer API](https://paystack.com/docs/transfers/bulk-transfers/) lets a developer send up to 100 transfers per batch.
+
+A caution about that OTP step: switching it off removes a safety check on your transfers. If you do it, make sure the approval in Step 4 happens before anyone can upload a payment file, and limit who has access to transfers.
+
+If you already use webhooks to confirm incoming payments, the same idea works for outgoing ones: your system can mark each salary as paid or failed and flag failures for a person to fix. Our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how webhooks work.
+
+## Step 6: Send payslips and remittances on schedule
+
+Once salaries are paid, three things should happen without anyone remembering:
+
+- **Payslips.** Each employee gets a payslip showing gross pay, each deduction, reliefs applied and net pay. A sheet can generate them with a template and email them. Payroll software usually does this for you. Send them to work or personal email addresses employees have confirmed, not to a shared WhatsApp group.
+- **Remittance files and reminders.** The system prepares the PAYE schedule for each state tax authority and the pension schedule for each PFA, and sends reminders well before the deadlines: pension within seven working days of salary payment, and PAYE by the 10th of the following month.
+- **A remittance log.** Record every remittance with its date, amount and receipt. At year end, that log feeds your annual employer return, due by 31 January.
+
+A short monthly summary to the owner (total payroll, PAYE and pension remitted, anything outstanding) closes the loop. It can use the same scheduled-email setup as a daily sales report.
+
+## Spreadsheet, payroll software or a connected system?
+
+There's no single right tool. Choose based on headcount and complexity.
+
+- **A well-built spreadsheet with forms and scheduled emails.** Suits very small teams with simple pay. Low cost, but it depends on someone keeping the formulas right when the law changes, and it's easy to break.
+- **Payroll software built for Nigeria.** Local and international providers, such as [SeamlessHR](https://seamlesshr.com/) and [Sage](https://www.sage.com/en-ng/payroll-software/), offer payroll for Nigerian businesses. Before you sign up, ask whether the software has been updated for the Nigeria Tax Act 2025, handles rent relief and NHF consent, produces state-by-state PAYE and PFA schedules, supports approvals and audit logs, and explains where your data is stored. Compare prices and plan limits yourself, as they change.
+- **A connected system.** Payroll software or a sheet linked to your HR records, attendance or leave tool, accounting software and bank or payment provider. Suits growing businesses where changes come from several places. Tools like Zapier, Make and n8n can connect these; our comparison of [Zapier vs Make vs n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) covers the costs and trade-offs.
+
+Whichever you choose, ask:
+
+- Does it apply the 2026 tax rules, and who updates it when rules change?
+- Can it separate basic, housing and transport for pension?
+- Is there an approval step before payment, with a record of who approved?
+- Can it send payslips and remittance reminders automatically?
+- Who can see salary and bank data, and is that access logged?
+
+## An illustrative example: a 25-person logistics business
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A Lagos logistics company has 25 staff: office team, dispatch riders and warehouse workers. Payroll used to take the admin officer two days. Overtime came in by WhatsApp, the spreadsheet still applied CRA, and pension was sometimes remitted late.
+
+With an automated setup:
+
+1. Supervisors submit overtime and leave through a form by the 20th. Late entries roll into next month.
+2. On the 23rd, the payroll sheet recalculates every employee using the 2026 bands, rent relief from documented claims, and pension on basic, housing and transport.
+3. A variance report and a three-line AI summary go to the owner, who approves with one click. The approval is logged.
+4. The system produces a bulk payment file. The finance lead uploads it, and salaries go out on the 25th.
+5. Payslips are emailed automatically. Reminders for pension and PAYE remittance go to the finance lead with the schedules attached.
+6. Each remittance is logged with its receipt, ready for the 31 January annual return.
+
+The admin officer's job changes from typing and calculating to checking exceptions.
+
+## Mistakes to avoid
+
+- **Keeping last year's template.** If your formulas still apply CRA, they're wrong for 2026.
+- **One "gross" column.** Pension depends on basic, housing and transport, so keep them separate.
+- **Deducting NHF without consent.** In the private sector, check that each employee has agreed in writing.
+- **Accepting rent relief without proof.** Collect the documents before applying it.
+- **Letting AI calculate tax.** Use formulas or software for the numbers and AI for the wording.
+- **One person doing everything.** The person who prepares payroll shouldn't be the only one who approves and pays it.
+- **Forgetting remittances.** Paying salaries on time but remitting PAYE or pension late still attracts penalties.
+
+## Frequently asked questions
+
+### Can I automate payroll with Excel or Google Sheets?
+
+Yes, for a small team with simple pay. Use a single employee table, a monthly changes form, formulas for gross pay, pension and PAYE, and scheduled emails for payslips and reminders. The risk is maintenance: someone must update the formulas when tax rules change and protect the sheet from accidental edits.
+
+### How do I calculate PAYE in Nigeria in 2026?
+
+Work out annual gross pay, subtract allowable reliefs (such as pension contributions and rent relief of 20% of documented rent, capped at ₦500,000), then apply the bands: 0% on the first ₦800,000, 15% on the next ₦2,200,000, 18% on the next ₦9,000,000, and so on up to 25% above ₦50,000,000. Divide by 12 for a regular monthly salary. Ask an accountant to check your method.
+
+### When is PAYE due in Nigeria?
+
+PAYE must be remitted to the relevant State Internal Revenue Service on or before the 10th day of the month after salaries are paid. Employers also file an annual return of all pay given to employees by 31 January.
+
+### Is the Consolidated Relief Allowance still used?
+
+No. The Nigeria Tax Act 2025, effective 1 January 2026, removed CRA. Rent relief and other documented deductions now apply instead.
+
+### Do small businesses have to pay pension contributions?
+
+Under the Pension Reform Act 2014, compliance isn't mandatory for employers with fewer than three staff. With three or more, the minimum is 10% from the employer and 8% from the employee, based on basic salary, housing and transport allowances.
+
+### Can AI run my payroll?
+
+AI can help you summarise payroll changes, draft payslip explanations and answer staff questions from a policy document. It shouldn't calculate tax or approve payments. Keep the numbers in formulas or payroll software and the approval with a person.
+
+## Where to go from here
+
+Payroll is a monthly job with fixed rules and fixed deadlines, which is exactly what automation does well. Start by mapping how payroll works today, build one clean employee record, check one calculation against the 2026 rules with your accountant, then add approvals, bulk payment, payslips and remittance reminders one at a time.
+
+**Want to set this up yourself?** [Business Automation Fundamentals](/academy#interest) at TechieBreed Academy teaches you to spot repetitive work like payroll and automate it step by step. Over four weeks, you join live weekend sessions and spend weekdays building on your own business: forms, clean data, formulas, approvals and scheduled reminders. Register your interest on the [Academy page](/academy#interest), or enrol through the [student hub](https://academy.techiebreed.org).
+
+**Prefer to have it built around your team?** TechieBreed designs [workflow automations](/what-we-do#automation) and [connects the systems you already use](/what-we-do#integrations), from HR records and attendance to accounting and your bank or payment provider, with approvals and reporting built in. If you're not sure whether payroll or something else is costing your team the most time, start with an [AI Operations Audit](/contact#audit).
