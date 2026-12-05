@@ -1,0 +1,178 @@
+---
+title: >-
+  How to Automate Rent Collection in Nigeria: Reminders, Receipts and Payment
+  Tracking for Landlords
+summary: >-
+  How to automate rent collection in Nigeria: one tenancy register, a payment
+  route that identifies each tenant, automatic confirmation, receipts that meet
+  the Lagos Tenancy Law, and reminders that stop when tenants pay.
+date: '2026-12-05'
+author: TechieBreed team
+tags:
+  - Automation
+  - Real estate
+  - Small business
+  - Getting started
+---
+
+It's the first week of the month and your phone has become a rent ledger. One tenant sent a transfer screenshot with no name on it. Another paid half and promised the rest "by Friday". A third says they paid last week, but you can't find it in your bank app. Meanwhile, someone has asked for a receipt for the second time, and the caretaker is calling about a leaking tap in Flat 4.
+
+None of this means you're a bad landlord. It means rent collection is running on memory, bank alerts and goodwill. That works with two or three tenants. With ten flats, a few shops or several buildings, it becomes a part-time job, and money starts to slip through.
+
+This guide shows how to automate rent collection in Nigeria in a way that suits how tenants here actually pay: mostly by bank transfer, sometimes yearly, increasingly monthly. You'll set up one tenancy register, give each tenant a payment route that identifies them, confirm payments without reading bank statements, send receipts that meet the Lagos Tenancy Law, and send reminders that stop the moment someone pays. The person stays in charge of the conversations that need a human, like late payers, disputes and renewals.
+
+## What manual rent collection really costs you
+
+The rent itself rarely disappears. What goes missing is time, clarity and sometimes trust.
+
+- **Matching transfers to tenants.** A ₦450,000 transfer from "ADEBAYO O." could be the tenant, their employer or their brother. Somebody has to work out which flat it belongs to.
+- **Chasing without a system.** Reminders depend on you remembering who is due, so some tenants get chased three times and others not at all.
+- **Receipts that never get issued.** Handwritten receipts get delayed or forgotten, and that becomes a problem the day there's a dispute.
+- **No clear picture.** Ask most small landlords what is outstanding across all their units right now, and they'll have to scroll through WhatsApp to answer.
+
+Automation fixes the repetitive parts: recording who owes what, recognising payments, issuing receipts, sending reminders and producing a summary. It doesn't replace your judgement about a tenant who has lost their job, or the conversation about a rent increase.
+
+## The rules to build your system around
+
+Your automation should follow the law, not just make collection faster. This is general information, not legal advice. Speak to a lawyer about your own tenancies.
+
+**The Tenancy Law of Lagos State 2011** is the main law for residential tenancies in Lagos. A few parts matter directly for rent collection:
+
+- **Advance rent is capped.** Section 4 makes it unlawful for a landlord or agent to demand or receive more than a set amount of rent in advance. For example, a new tenant can't be asked for more than one year's rent, and a sitting monthly tenant no more than six months. Both the person who receives and the person who pays excess rent commit an offence, with a fine of ₦100,000 or three months' imprisonment ([Section 4, via LawGlobal Hub](https://www.lawglobalhub.com/?p=77900)).
+- **Receipts are compulsory.** Section 5 requires a rent receipt showing the date of payment, the names and addresses of landlord and tenant, a description and location of the premises, the amount paid and the period it covers. A separate receipt is required for a service charge ([PropertyPro summary of the law](https://blog.propertypro.ng/?p=4394)).
+- **Some areas are exempt.** The law doesn't apply in Apapa, Ikeja GRA, Ikoyi and Victoria Island, among other exemptions (same source).
+
+**A new Lagos tenancy law is on the way.** On 5 December 2026, Legit reported that the Lagos State House of Assembly had passed a new tenancy bill at third reading and sent it to the Governor for assent ([Legit.ng](https://www.legit.ng/business-economy/economy/1744991-lagos-assembly-passes-tenancy-bill-what-tenants-landlords-know/)). Earlier coverage of the draft described proposals such as a three-month advance cap for monthly tenants, receipts from agents, and agents passing collected rent to landlords within seven working days ([WithinNigeria, September 2026](https://www.withinnigeria.com/2026/09/09/new-lagos-tenancy-rules-what-the-bill-says-about-3-month-rent-5-agency-fees-and-illegal-eviction/)). Treat those as reported proposals until the final law is signed and published. The good news is that a system built on a clean register and automatic receipts will adapt easily to new rules.
+
+**Monthly rent is becoming normal.** In May 2025, the Lagos State Government said it was preparing a monthly and quarterly rent payment scheme, with a pilot in selected areas before a wider rollout ([Peoples Gazette/NAN](https://gazettengr.com/?p=377759)). Whatever happens with that scheme, more tenants are asking to pay monthly, and monthly rent means twelve collections a year per tenant instead of one. Doing that by hand doesn't scale.
+
+**Tenant data is personal data.** Names, phone numbers, ID documents and payment records are covered by the Nigeria Data Protection Act 2023. Collect only what you need, keep it somewhere access-controlled rather than in a shared WhatsApp group, and tell tenants how you use it.
+
+## How to automate rent collection in Nigeria, step by step
+
+### Step 1: Build one tenancy register
+
+Everything else depends on this. Create one table, in Google Sheets, Airtable or a property management app, with a row for each tenancy:
+
+- Property, unit and tenant name
+- Phone number and email
+- Rent amount, payment frequency (monthly, quarterly, yearly) and next due date
+- Service charge amount, kept separate from rent
+- Tenancy start and end dates
+- Payment reference or account number (see Step 2)
+- Status: paid, due, overdue or part-paid
+
+Don't add columns you won't keep up to date. A short register you trust beats a long one nobody updates. If you also manage enquiries for vacant units, keep those in a CRM rather than mixing them in here. Our guide to [setting up a CRM for a small business in Nigeria](/insights/set-up-crm-small-business-nigeria) covers that side.
+
+### Step 2: Give every tenant a payment route that identifies them
+
+The hardest part of rent collection in Nigeria is knowing who paid. Fix that at the source, so you're not left guessing afterwards.
+
+**Option A: a dedicated account number per tenant.** Payment providers such as Paystack offer dedicated virtual accounts: a reusable account number assigned to one customer. Paystack's documentation says that when a transfer lands in a customer's dedicated account, it's automatically recorded as a transaction from that customer ([Paystack docs](https://paystack.com/docs/v2/payments/channels/dedicated-virtual-accounts)). Each tenant gets their own number and keeps paying by ordinary bank transfer, which is what most already do. Paystack lists the fee as 1% per transaction, capped at ₦300 ([Paystack pricing](https://paystack.com/pricing)). Your business has to complete Paystack's go-live process, and tenant consent is needed because creating the account uses their personal details.
+
+**Option B: a payment link with a reference.** For a few tenants, a payment link or invoice per rent period works. Card and bank payments through Paystack cost 1.5% plus ₦100, with the ₦100 waived under ₦2,500 and the total capped at ₦2,000 per transaction (same pricing page).
+
+**Option C: direct debit for monthly rent.** If a tenant pays monthly and agrees to it, a direct debit mandate lets you charge their bank account on the due date. Paystack's Direct Debit is available to businesses in Nigeria. The customer approves a mandate, and Paystack may temporarily debit ₦50 to validate the account and then refund it ([Paystack Direct Debit docs](https://paystack.com/docs/v2/payments/recurring/charge-authorization/direct-debit)). Use this only with clear written agreement, and keep the mandate status in your register so you never charge someone whose mandate has ended.
+
+If you'd rather stay with your ordinary bank account, at least give each unit a fixed reference, such as "B2-FLAT4", and ask tenants to put it in the transfer narration. It's not as reliable, but it's far better than nothing.
+
+### Step 3: Confirm payments automatically
+
+Payment providers can notify your system the moment money arrives, through what's called a webhook. With Paystack, a successful transfer into a dedicated account triggers a `charge.success` event (same docs). A no-code tool such as Make, Zapier or n8n can catch that event, find the tenant's row in your register, record the amount and date, and update the status.
+
+That means no more screenshots, and no more trusting SMS alerts, which can be faked. We explain the wider approach in [how to confirm bank transfer payments automatically in Nigeria](/insights/confirm-bank-transfer-payments-automatically-nigeria). If you haven't picked an automation tool yet, our comparison of [Zapier, Make and n8n for Nigerian businesses](/insights/zapier-vs-make-vs-n8n-nigeria) will help.
+
+### Step 4: Send receipts automatically, with the right details
+
+Once a payment is recorded, the same automation can produce a receipt from a template, save it as a PDF and send it by email or WhatsApp. Build the template around the Section 5 fields: date of payment, landlord and tenant names and addresses, description and location of the premises, amount and period covered. Issue service charge receipts separately.
+
+Number each receipt and keep a copy linked to the tenant's row. In a dispute, a numbered receipt that went out automatically on the day of payment is strong evidence for both sides.
+
+### Step 5: Set a reminder schedule that stops when the tenant pays
+
+A simple, polite schedule works for most tenancies:
+
+1. **Yearly tenants:** a first reminder 60 days before the due date and another at 30 days. That gives time to plan, and time to talk about renewal.
+2. **Monthly tenants:** a reminder 5 days before, and another on the due date.
+3. **Everyone:** a note 3 days after the due date if nothing has arrived, then a personal call from you or your manager.
+
+The key rule is that every reminder checks the register first. If the status says paid, the message doesn't go. Nothing irritates a good tenant faster than being chased for rent they've already paid.
+
+Reminders can go by SMS, email or WhatsApp. On the WhatsApp Business Platform, messages you start have to use templates that Meta approves, and a reminder about a specific payment is usually treated as a utility message. Meta reviews every template, though, and can reclassify it. Our article on [automating payment reminders in Nigeria](/insights/automate-payment-reminders-nigeria) covers the template wording, the rules and how to stop reminders through webhooks in more detail.
+
+### Step 6: Keep a person in charge of the hard cases
+
+Automate the routine. Route the exceptions to a person:
+
+- **Part payments.** Record the amount, mark the row "part-paid" and alert the landlord. Don't let a bot negotiate.
+- **Late payers.** After the final automated reminder, a named person should call. Many late payments have a story behind them, and a phone call keeps the relationship intact.
+- **Disputes.** If a tenant says they paid and the system shows nothing, check the payment provider's records before replying.
+- **Anything legal.** Notices to quit and recovery of premises follow procedures set by law. Keep them out of automated messages entirely.
+
+### Step 7: Automate renewal and rent review reminders for yourself
+
+Many landlords remember a tenancy is ending only when it has already ended. Add internal reminders to your own calendar or task list, well ahead of each tenancy end date, so you have time to decide on renewal, discuss any rent change and give whatever notice the law and the tenancy agreement require.
+
+### Step 8: Get a weekly summary without building it by hand
+
+Finally, have the automation send you a short summary every Monday: total collected this week, who is overdue and by how much, upcoming due dates and any part payments. It's the same idea as our guide to [automating daily sales reports](/insights/automate-daily-sales-reports-nigeria), applied to rent. If you want, an AI tool can turn the numbers into a two-line plain-English note. Keep the numbers themselves calculated by formulas, not by AI.
+
+## An illustrative walkthrough
+
+*Illustrative example, not a real client.* Mrs Okafor owns two buildings in Yaba: eight flats and four shops. Four flats pay monthly at ₦150,000; the rest pay yearly.
+
+She moves everything into one Google Sheet and gives each tenant a dedicated virtual account. When a monthly tenant transfers ₦150,000, the 1% fee would be ₦1,500, but the ₦300 cap applies, so she pays ₦300. A webhook marks the row paid and a receipt goes out by email within minutes. Two monthly tenants sign direct debit mandates, so their rent is collected on the 1st without anyone being chased.
+
+On the 4th, the summary shows one shop tenant has paid ₦200,000 of ₦600,000. The system alerts her and sends nothing automated to that tenant. She calls, agrees a date for the balance and notes it in the register. Her Monday summary now takes ten seconds to read, rather than an evening of scrolling through bank alerts.
+
+## What this looks like in practice
+
+**WinguRent, Kenya.** WinguRent is a Kenyan property management platform. According to its payment provider IntaSend, before switching it ran M-Pesa and card payments on separate platforms with manual reconciliation. After consolidating, it reports that its payment success rate rose from 53% to 80% and settlement time fell from over an hour to under an hour ([IntaSend customer story](https://intasend.com/customer-stories/intasend-case-study-wingurent-property-management)). These figures are vendor-reported, but the lesson applies here: one consolidated payment route and automatic reconciliation remove most of the friction.
+
+**Roseway CRM, by TechieBreed.** For Roseway Resident Services, which serves residents in property partners' communities, we built a CRM in which resident requests, including billing and lease questions, run through a case pipeline. Each case is tagged by priority and category, and overdue items are flagged. You can read how it works in the [Roseway CRM case study](/our-work/roseway-crm). Results are still being measured, so we don't quote any. It shows the principle behind this guide: money questions shouldn't live in one person's inbox.
+
+## Tools and what to consider before you choose
+
+You don't need expensive software to start. A typical small-landlord setup looks like this:
+
+- **Register:** Google Sheets or Airtable
+- **Payments:** a provider that offers dedicated virtual accounts, payment links and, if you need it, direct debit
+- **Automation:** Make, Zapier or n8n, connecting payments to the register, receipts and reminders
+- **Messages:** email, SMS, and WhatsApp Business (the app for manual messages, the platform for automated templates)
+
+Off-the-shelf property management apps can do much of this in one place, and some are built for Nigeria. Before you commit to one, ask whether it gives tenants a unique account number or just a generic one, whether you can export your data, where tenant data is stored, and what you pay per transaction on top of the subscription.
+
+## Mistakes to avoid
+
+- **Automating a messy register.** If rent amounts and due dates are wrong, automation just sends wrong reminders faster. Clean the data first.
+- **Mixing rent and service charge.** The law expects separate receipts, and tenants expect to see what they're paying for.
+- **Collecting more advance rent than the law allows.** A slick payment link doesn't make an unlawful demand lawful.
+- **Reminders that don't check for payment.** Always check the register before sending.
+- **Putting legal notices in automated messages.** Keep notices and evictions with a person and a lawyer.
+- **Sharing tenant data in group chats.** Keep it in one access-controlled place.
+
+## Frequently asked questions
+
+**Can I automate rent collection without a payment gateway?**
+Yes, partly. You can run the register, reminders and receipts from Google Sheets with an automation tool, and ask tenants to use a unit reference in their transfers. You'll still have to match payments by hand, which is the step a dedicated account number removes.
+
+**How do I know which tenant paid when they all transfer to one account?**
+Give each tenant their own dedicated virtual account number, so every transfer is tied to them automatically. Failing that, use a fixed reference per unit in the narration.
+
+**Is it legal to collect rent monthly in Lagos?**
+Yes. The Tenancy Law of Lagos State caps how much rent can be collected in advance. It doesn't stop you collecting less often or monthly. Check the new tenancy law once it's signed, and take legal advice on your agreements.
+
+**What should a rent receipt include in Lagos?**
+Under Section 5 of the Tenancy Law: date of payment, names and addresses of landlord and tenant, description and location of the premises, the amount paid and the period it covers. Service charge needs a separate receipt.
+
+**Should I use WhatsApp for rent reminders?**
+For a handful of tenants, the WhatsApp Business app is fine for personal reminders. For automated reminders at scale, use the WhatsApp Business Platform with approved templates, and stop messages for anyone who opts out.
+
+**Can AI chase rent for me?**
+AI is useful for drafting polite reminder wording or summarising your weekly figures. Payment status, amounts and decisions about late payers should come from your register and from you, not from an AI guess.
+
+## Learn to build it yourself, or have it built for you
+
+If you'd like to set this up yourself, our **Business Automation Fundamentals** programme at TechieBreed Academy is a good fit. Over four weeks of weekend live sessions and weekday practice on your own business, you learn to spot repetitive work like rent chasing and automate it step by step. [Register your interest](/academy#interest) or [enrol on the student hub](https://academy.techiebreed.org).
+
+If you manage a larger portfolio or a property company and would rather have it built and connected for you, from payments and receipts to resident requests and reporting, see how we work with [real estate and property businesses](/industries#property), or start with an [AI Operations Audit](/contact#audit) to find where your rent and resident operations are leaking time.
