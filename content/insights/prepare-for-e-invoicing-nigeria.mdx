@@ -1,0 +1,227 @@
+---
+title: >-
+  How to Prepare for E-Invoicing in Nigeria: A Practical Readiness Plan for
+  Small and Medium Businesses
+summary: >-
+  How to prepare for e-invoicing in Nigeria under the NRS Merchant Buyer
+  Solution: check when it applies to you, clean your customer and product data,
+  choose the portal, accounting software or an API, and automate submission and
+  rejections.
+date: '2026-12-06'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+Your accountant raises invoices in Word. A sales rep sends a few from a phone app. The Abuja branch keeps its own numbering in Excel, and some customers only ever get a WhatsApp message with the account number and the amount. For years, that worked well enough. Under Nigeria's e-invoicing system, it won't.
+
+The Nigeria Revenue Service (NRS) is moving every business that makes taxable sales onto its electronic invoicing platform, the Merchant Buyer Solution (MBS), in phases by size. Large taxpayers are already on it. Medium-sized businesses went live in July 2026, with enforcement scheduled for early 2027. Smaller businesses are next, from July 2027.
+
+This guide shows you how to prepare for e-invoicing in Nigeria in practical terms: how to check whether and when it applies to you, what to fix in your data and processes first, how to choose between the NRS portal, your accounting software and a full integration, and how to automate the flow so compliance doesn't become a new daily chore. It's written for owners, finance leads and operations managers, not tax specialists. It isn't tax or legal advice; confirm your own position with your tax adviser or the NRS.
+
+## What e-invoicing in Nigeria actually means
+
+E-invoicing isn't emailing a PDF. It means creating each invoice as structured data, in a format the tax authority's system can read, and passing it through that system as part of the sale.
+
+For sales to other businesses (B2B) and to government (B2G), Nigeria uses a clearance model. As [TechCabal explains](https://techcabal.com/2026/04/16/all-you-need-to-know-about-e-invoicing-in-nigeria/), the invoice goes from your system, through an NRS-certified provider, to the MBS for validation before your customer receives it. Once validated, it carries:
+
+- **An Invoice Reference Number (IRN):** a unique ID the NRS uses to track and verify that invoice.
+- **A Cryptographic Stamp Identifier (CSID):** a digital signature showing the invoice hasn't been altered.
+- **A QR code:** so anyone can check the invoice is genuine.
+
+For sales to consumers (B2C), the sale isn't held up. Instead, the transaction is reported to the platform after the fact; NRS technical documentation, as [summarised by LookupTax](https://www.lookuptax.com/docs/einvoicing/merchant-buyer-solution-einvoicing-nigeria), describes reporting within 24 hours.
+
+Two kinds of provider sit between businesses and the MBS. The [national e-invoicing guideline issued by NITDA](https://nitda.gov.ng/wp-content/uploads/2026/03/NATIONAL-REGULATORY-GUIDELINE-FOR-ELECTRONIC-INVOICING-IN-NIGERIA-2025-Updated.pdf) with the NRS describes **System Integrators**, who connect your accounting or ERP software to the e-invoicing system, and **Access Point Providers (APPs)**, secure gateways between your systems and the government's. Both must be accredited, and you're free to choose any accredited provider.
+
+The practical point for an operations manager: e-invoicing turns invoicing from a document you produce into a data flow you run. That's why it's an operations and automation project, not just a tax one.
+
+## Does it apply to you, and when?
+
+The NRS published its phased timetable in February 2026. According to [KPMG's summary of the NRS notice](https://kpmg.com/us/en/taxnewsflash/news/2026/02/nigeria-phased-rollout-e-invoicing-electronic-fiscal-system), the phases are set by annual turnover:
+
+- **Large taxpayers (over ₦5 billion):** live since November 2025; enforcement April to June 2026.
+- **Medium taxpayers (₦1 billion to ₦5 billion):** go-live 1 July 2026; post go-live review October to November 2026; compliance enforcement **January to March 2027**.
+- **Emerging taxpayers (under ₦1 billion):** stakeholder engagement January to March 2027; pilot April to June 2027; go-live **1 July 2027**; enforcement January to March 2028.
+
+The NRS describes these dates as indicative, so watch for updates on the [NRS e-invoicing portal](https://einvoice.nrs.gov.ng) rather than relying on any blog post, including this one.
+
+### What about very small businesses?
+
+Under the 2025 tax reforms, a small business is one with gross turnover of ₦100 million or less a year and fixed assets under ₦250 million. KPMG Nigeria's [analysis of the new laws](https://www.legal500.com/intelligence/nigeria/tax/nigeria%E2%80%99s-2025-tax-laws-%E2%80%93-benefits-for-small-and-medium-scale-enterprises) notes that these businesses are exempt from charging VAT and filing VAT returns, and that businesses providing professional services are excluded from the small-business definition whatever their size. Because e-invoicing is built around taxable supplies, a business in that position should ask its tax adviser exactly what, if anything, it must report.
+
+Don't stop reading there, though. Your customers' needs may reach you before the law does. If you supply larger businesses, they need valid invoices for their own tax records. TechCabal reports that buyers can't claim input VAT on invoices that haven't been through the MBS, so expect procurement teams to start asking suppliers for IRN-bearing invoices.
+
+### What it costs to ignore
+
+The Nigeria Tax Administration Act 2025, in force since 1 January 2026, carries a penalty for taxable supplies not processed through the fiscalisation system. [Forvis Mazars summarises it](https://www.forvismazars.com/ng/en/services/tax/nigeria-s-tax-reform-in-focus/2025-nta-vat-key-business-changes) as ₦200,000, plus 100% of the tax due, plus interest. TechCabal reports that this applies per invoice. On a business issuing hundreds of invoices a month, that adds up quickly. The real cost, though, is operational: invoices rejected at month-end, customers who won't pay until they get a valid invoice, and staff re-keying data under pressure.
+
+## Step 1: Work backwards from your deadline
+
+Integration takes longer than most owners expect. A February 2026 [BusinessDay guide to e-invoicing integration](https://businessday.ng/business-economy/article/e-invoicing-in-nigeria-5-steps-for-businesses-preparing-for-integration/) says integration projects generally take six to nine months, once system upgrades, testing and internal approvals are counted. Work back from your phase:
+
+- **If you're a medium taxpayer and not yet live,** you're behind the go-live date and enforcement is scheduled to begin in January 2027. Prioritise getting compliant invoices out through the simplest workable route (often the portal or an APP's web app) while you plan a fuller integration.
+- **If you're an emerging taxpayer,** a go-live of July 2027 means starting your preparation in the first quarter of 2027 at the latest, and earlier if you have several branches or invoicing tools.
+
+Two admin items come first. Confirm your turnover category with your accountant. And make sure your business has a valid Tax ID: in May 2026 the NRS and the Joint Revenue Board announced a unified Tax ID for all taxpayers, [reported by Premium Times](https://www.premiumtimesng.com/business/business-news/880686-nrs-jrb-to-implement-tax-id-system.html). Your tax identification is the starting point for registering on the e-invoicing system.
+
+## Step 2: Map how invoices are created today
+
+Before choosing any tool, find out where invoices actually come from. In many Nigerian businesses, the honest answer is "several places".
+
+List every route an invoice or receipt can take:
+
+- Accounting software (QuickBooks, Sage, Zoho Books, Odoo and others)
+- Spreadsheets and Word templates
+- Point-of-sale systems in shops or branches
+- Online store or payment provider receipts
+- Invoices typed into WhatsApp or email by sales staff
+
+For each one, note who raises the invoice, roughly how many go out each month, whether they're B2B, B2G or B2C, and where the record is stored afterwards. This mapping usually exposes the real problem: e-invoicing requires one controlled process, and most businesses have four. If you've never mapped a process before, our guide to [automating business processes in Nigeria](/insights/how-to-automate-business-processes-nigeria) walks through how to do it.
+
+## Step 3: Clean your customer and product data
+
+E-invoicing fails on data long before it fails on technology. Every invoice the MBS rejects is usually a data problem: a missing Tax ID, an address in the wrong field, a duplicated customer, a description nobody can match.
+
+Fix these before you connect anything:
+
+- **One customer list.** Merge duplicates ("Adeyemi Stores", "Adeyemi Stores Ltd", "Adeyemi – Ikeja") into one record per customer.
+- **Buyer details for B2B and B2G invoices.** According to the LookupTax summary of NRS technical documentation, the buyer's Tax ID and address are required on business and government invoices, and a business buyer without a Tax ID can be identified by its incorporation number with an "RN-" prefix. Start collecting these now, at customer onboarding and on your next invoice to existing customers.
+- **One product and service list.** Consistent names, units and prices, with the correct VAT treatment (standard, zero-rated or exempt) set once, not decided by whoever types the invoice.
+- **One numbering sequence.** Unique, sequential invoice numbers from a single source, with branches set up as sub-users rather than running their own series. The NITDA guideline allows branches to be set up as sub-users under the main account.
+- **Basic invoice fields, every time.** The NITDA guideline lists the invoice date, your business name and address, the customer's name and address, a unique invoice number, payment terms and method, and a description of what was supplied.
+
+AI tools can speed up the clean-up. They're good at spotting likely duplicate customers, standardising messy product descriptions and pulling details from old invoices into a spreadsheet. Our guide to [automating data entry with AI](/insights/automate-data-entry-with-ai-nigeria) shows how to do that safely. Keep a person on decisions about VAT treatment, though. That's a tax judgement, not a formatting task.
+
+## Step 4: Choose your connection route
+
+There are three broad ways to get invoices into the MBS. The right one depends on your volume and the systems you already use.
+
+**1. The NRS portal.** You enter invoices one at a time through an online form, or upload a batch from an Excel template, according to LookupTax's summary. It needs no integration and suits low volumes, but it's manual. Every invoice is typed twice: once in your own system and once on the portal. That double entry is where errors and delays creep in.
+
+**2. Accounting software connected through an APP.** If your accounting software has an e-invoicing connection through an accredited provider, invoices can be submitted when you raise them, and the IRN and QR code come back into the software. For most small and medium businesses already using accounting software, this is the sensible middle path.
+
+**3. Direct API or ERP integration.** A System Integrator or your own technical team connects your ERP, POS or custom system to the MBS through an accredited APP, so submission, validation responses and storage all happen automatically. This suits higher volumes, several branches or custom systems.
+
+A simple rule: if you issue a few dozen invoices a month from one place, start with the portal or your accounting software's connection. If you issue hundreds, or invoices come from several systems, plan for integration.
+
+### Questions to ask any provider
+
+- Are you accredited, and can you show where you appear on the official list?
+- Where will our invoice data be stored? The NITDA guideline requires providers to store or back up encrypted data on servers in Nigeria.
+- What happens when the MBS rejects an invoice? Who is told, and how quickly?
+- How do credit notes, debit notes and cancellations work in your system?
+- Do you handle B2C reporting as well as B2B clearance?
+- What do you charge: per invoice, per month or per user? What's included in setup?
+- If we leave, can we export every invoice, IRN and validation record?
+- Do you support multi-factor sign-in for our users? The guideline requires it for end users.
+
+## Step 5: Automate the flow, including what goes wrong
+
+Once you're connected, the aim is an invoicing flow that runs without anyone babysitting it. A well-built flow looks like this:
+
+1. An order or job is approved in your system.
+2. The invoice is generated from your clean customer and product records, not typed from scratch.
+3. It's submitted to the MBS through your provider automatically.
+4. The IRN, CSID and QR code come back and are attached to the invoice record.
+5. The validated invoice goes to the customer by email or WhatsApp, and a copy is stored.
+6. When payment arrives, the invoice is marked paid and payment reminders stop.
+
+The steps people forget are the exceptions. Build these in from the start:
+
+- **Rejections go to a named person**, with the reason, the same day. Don't let them pile up until VAT filing.
+- **Failed submissions retry automatically** a set number of times, then alert someone, so a provider outage doesn't silently block your invoicing.
+- **A daily exception list** shows anything submitted but not validated, or validated but not sent.
+- **A monthly reconciliation** checks your validated invoices against your sales records, payments and VAT return.
+
+That last step connects e-invoicing to the rest of your finance operations. If customers pay by transfer, our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how to match payments to invoices without reading bank statements, and our guide to [automating payment reminders](/insights/automate-payment-reminders-nigeria) shows how reminders stop once a customer pays. Tools such as Zapier, Make or n8n can carry alerts and updates between systems; our comparison of [Zapier, Make and n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) helps you choose.
+
+Learning to design a flow like this, with its triggers, checks and exception handling, is exactly the skill taught in TechieBreed Academy's [Business Automation Fundamentals](/academy#interest) programme.
+
+## Step 6: Test, train and practise corrections
+
+Don't make your first real invoice your first test. The NRS provides separate staging and production environments and a simulation portal whose test invoices have no legal effect, according to LookupTax's summary of NRS documentation. Ask your provider to run your common invoice types through testing: a standard B2B sale, an exempt item, a discounted invoice, a multi-line order, a B2C sale.
+
+Then practise corrections, because mistakes will happen. A validated invoice can't simply be edited. NRS documentation describes adjusting it with a credit note or debit note that references the original invoice's IRN, though LookupTax notes that NRS materials differ on whether and when an invoice can be cancelled instead. Confirm the current rule with your provider, write it into a one-page procedure, and make sure everyone who raises invoices knows it.
+
+Train staff on the new rules of the road: invoices come from the system, not from WhatsApp; customer details must be complete before a B2B invoice goes out; and rejections are fixed the same day.
+
+## Step 7: Bring your suppliers and customers along
+
+E-invoicing works in both directions. As a buyer, you want your suppliers' invoices validated, because your own input VAT claims depend on it, as TechCabal reports. Ask your main suppliers when they'll be live, and set up a simple check that incoming invoices carry an IRN and QR code.
+
+As a supplier, tell your business customers what's changing. Ask them for their Tax ID and correct registered address now, explain that invoices will arrive with a QR code, and give accounts payable teams a contact for queries.
+
+## Real examples
+
+**Kenya's eTIMS.** Kenya offers a useful preview of how e-invoicing spreads from large firms to small ones. In a [December 2023 public notice](https://www.kra.go.ke/news-center/public-notices/2077-electronic-tax-invoicing-for-non-vat-registered-persons), the Kenya Revenue Authority required all businesses, including those not registered for VAT, to issue invoices through its eTIMS system, and stated that from 1 January 2024 any business expense not supported by a valid electronic tax invoice would not be deductible for income tax. The effect is that big buyers need compliant invoices from small suppliers. Nigeria's rules are different, but the pressure from customers works the same way, which is why small suppliers to larger Nigerian companies should prepare early.
+
+**TechieBreed's ROSA system.** Our [Roseway case study](/our-work/roseway) is a different kind of compliance problem: affordable-housing properties in the US have to deliver, and prove, every resident service their agreements require. Instead of relying on staff to read documents and chase paperwork, we built ROSA, a system that reads each agreement, finds every requirement, plans the work and keeps each property audit-ready. Results are still being measured, so we won't quote any. The principle carries over to e-invoicing: build compliance into the everyday system, so it happens as part of the work rather than as a scramble afterwards.
+
+## An illustrative example: a Lagos distributor
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A building-materials distributor in Lagos with a ₦2 billion annual turnover sits in the medium category. It sells to contractors (B2B) from a head office and two depots. The head office uses accounting software; the depots raise invoices in Excel and send photos on WhatsApp.
+
+Its plan:
+
+1. **Week 1:** The finance lead confirms the category and Tax ID with the company's accountant, and maps every invoicing route. There are three, with three numbering sequences.
+2. **Weeks 2 to 4:** The team merges the customer list, collects Tax IDs and addresses from its top 100 contractors, and builds one product list with VAT treatment set centrally.
+3. **Week 3:** It confirms that its accounting software can connect to the MBS through an accredited APP, and checks the provider against the questions above.
+4. **Weeks 4 to 6:** Depots stop using Excel and raise invoices in the accounting software as sub-users. Rejections and failed submissions are emailed to the finance officer daily.
+5. **Weeks 6 to 8:** Testing covers every invoice type, credit notes and a simulated provider outage. Staff get a one-page procedure.
+6. **Ongoing:** A monthly reconciliation compares validated invoices with payments and the VAT return.
+
+Nothing in that plan is exotic. Most of the work is data clean-up and process discipline, which is exactly why it can't be left to the last week.
+
+## Mistakes to avoid
+
+- **Treating it as a software purchase.** Buying a connector without fixing your data just produces rejected invoices faster.
+- **Waiting for the enforcement date.** Integration takes months, and your customers may ask for validated invoices before the NRS does.
+- **Letting branches and sales staff invoice outside the system.** Every invoice that bypasses the process is a compliance gap.
+- **Ignoring rejections.** An invoice that hasn't been validated may not be valid for your customer's tax records, which can delay payment.
+- **Choosing a provider on price alone.** Accreditation, data storage, support and exit terms matter more than the cheapest per-invoice fee.
+- **Putting tax decisions inside an AI tool.** Use AI for data clean-up and drafting procedures, not for deciding VAT treatment.
+
+## Frequently asked questions
+
+### Is a PDF invoice an e-invoice in Nigeria?
+
+No. An e-invoice is structured data submitted through the NRS's MBS platform via an accredited provider. Once validated, it carries an Invoice Reference Number, a cryptographic stamp and a QR code. A PDF or Word invoice sent by email doesn't meet that requirement on its own.
+
+### When does e-invoicing start for small businesses in Nigeria?
+
+On the NRS's published timetable, emerging taxpayers with annual turnover under ₦1 billion go live on 1 July 2027, with enforcement from January to March 2028. The NRS describes the dates as indicative, so check the NRS portal for updates. Businesses that qualify as small companies under the 2025 tax laws (turnover of ₦100 million or less, fixed assets under ₦250 million, not professional services) are exempt from charging VAT and should confirm their position with a tax adviser.
+
+### What is the e-invoicing deadline for medium-sized businesses?
+
+Medium taxpayers, with turnover between ₦1 billion and ₦5 billion, were scheduled to go live on 1 July 2026, with compliance enforcement planned for January to March 2027.
+
+### What is an Access Point Provider?
+
+An Access Point Provider is an accredited company that securely passes your invoices between your systems and the government's e-invoicing platform. A System Integrator connects your accounting or ERP software to the system. You can choose any accredited provider.
+
+### Can I comply using Excel?
+
+You can upload batches of invoices to the NRS portal from an Excel template, which can work at low volumes. But you'll be entering every invoice twice, once in your records and once for the NRS. As volumes grow, connecting your accounting software through a provider is more reliable.
+
+### What happens if I make a mistake on a validated invoice?
+
+You generally can't edit a validated invoice. NRS documentation describes correcting it with a credit note or debit note that references the original invoice's IRN. Confirm the current cancellation rules with your provider.
+
+### Do I need a developer?
+
+Not always. The portal and accounting software with a built-in connection need no code. You'll want technical help if invoices come from several systems, you use custom or POS software, or you want submission, alerts and reconciliation fully automated.
+
+## Learn to build it, or have it built
+
+Whether you go live in January or July, the businesses that find e-invoicing easy will be the ones that treat it as a chance to tidy up invoicing for good: one process, clean data and automatic checks.
+
+**If you'd like to build that process yourself,** TechieBreed Academy's **Business Automation Fundamentals** programme teaches you to spot repetitive work and automate it step by step. Over four weeks of weekend live sessions, you practise on your own business, which could mean mapping your invoicing routes and designing the approval, alert and reconciliation steps covered here. [Register your interest](/academy#interest) for the next cohort, or enrol on the [student hub](https://academy.techiebreed.org).
+
+**If you'd rather have it designed and connected for you,** TechieBreed builds [business systems and integrations](/what-we-do#integrations) that link your accounting, sales and payment tools, and [workflow automation](/what-we-do#automation) for the alerts, approvals and reconciliation around them. If you're not sure where your invoicing process is weakest, start with an [AI Operations Audit](/contact#audit).
+
+*This article is general information, not tax or legal advice. Rules and dates may change; check the NRS's official guidance and speak to a qualified tax adviser about your business.*
