@@ -1,0 +1,259 @@
+---
+title: >-
+  How to Connect Paystack to Google Sheets Automatically: 4 Ways to Log Every
+  Payment
+summary: >-
+  How to connect Paystack to Google Sheets: compare manual export, Zapier or
+  Make, a scheduled connector and Apps Script, record the right columns, convert
+  kobo, stop duplicates and keep your secret key safe.
+date: '2026-12-08'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - Getting started
+  - Sales systems
+---
+
+Every Paystack payment already lives somewhere: in your Paystack Dashboard. The trouble starts when you need it somewhere else. Your accountant wants a spreadsheet. Your daily sales report needs online sales next to cash and POS. Your operations lead wants to see who paid for what without logging in to Paystack. So someone downloads a CSV every few days, pastes it into a sheet, fixes the amounts and hopes nothing was pasted twice.
+
+This guide shows you how to connect Paystack to Google Sheets so every payment lands in a sheet on its own. It compares the four realistic ways to do it, from a free manual export to a no-code tool to a short script. It also covers the details most integration pages skip: which columns to record, why your amounts may look 100 times too big, how to stop duplicate rows, and how to keep your secret key and your customers' data safe.
+
+It's written for business owners, operations managers and the person on the team who "handles the spreadsheets". You won't need to code for most options, and where code comes in we say so.
+
+## Why connect Paystack to Google Sheets at all?
+
+Paystack's Dashboard is good for looking up a single payment. It isn't built to sit next to the rest of your business data. A sheet is where you can:
+
+- combine Paystack sales with cash, POS and bank transfers in one daily total
+- match payments to orders, students, bookings or invoices
+- give a team member a view of payments without giving them Dashboard access
+- feed a dashboard, a monthly report or your accountant's workbook
+- trigger the next step, such as a thank-you message, a delivery task or a receipt
+
+If you're doing any of this by downloading and pasting, you're doing data entry that a machine can do. Copying also introduces the classic errors: a missed day, a duplicated week, a refund nobody subtracted.
+
+## Before you choose a method: decide what the sheet is for
+
+The right setup depends on what you'll do with the data. Answer three questions first.
+
+**1. Which records do you need?** Most businesses want successful transactions. Some also want failed or abandoned ones (useful for following up customers who tried to pay), refunds, customers or settlements. Paystack's transaction list can be filtered by status: [`success`, `failed` or `abandoned`](https://paystack.com/docs/api/transaction/). Keep these in separate tabs, or at least a status column, so failed attempts never get added to revenue.
+
+**2. How fresh does it need to be?** If the sheet feeds a daily report, a once-a-day import is enough. If someone acts on each payment (packing an order, confirming a booking), you want rows to appear within minutes.
+
+**3. One row per what?** One row per transaction is the standard. Use the Paystack **reference** as the unique ID for each row. Every transaction has one, and it's the column that stops duplicates.
+
+### The columns worth recording
+
+A sensible starting set:
+
+| Column | Paystack field | Notes |
+|---|---|---|
+| Reference | `reference` | Unique ID. Use it to prevent duplicates |
+| Paid at | `paid_at` | Date and time of payment |
+| Amount (₦) | `amount` ÷ 100 | Paystack returns kobo. See below |
+| Fees (₦) | `fees` ÷ 100 | Lets you calculate net amount |
+| Status | `status` | success, failed or abandoned |
+| Channel | `channel` | How the customer paid, e.g. `card` |
+| Customer email | `customer.email` | Personal data. Restrict access |
+| Metadata | `metadata` | Order ID, product or custom fields you sent at checkout |
+
+These field names appear in the sample responses in Paystack's [Transaction API reference](https://docs-v2.paystack.com/api/transaction). If you pass an order number or student ID in `metadata` when you create a payment, record it. It's how you'll match payments to orders later.
+
+### Why your amounts look 100 times too big
+
+Paystack works in the smallest unit of each currency. Its [supported currencies page](https://paystack.com/docs/v2/api/supported-currencies) says amounts are sent "in the subunit of that currency", which for naira means kobo: "multiplying the base amount by 100". So a ₦25,000 payment comes back as `2500000`. Some no-code tools convert this for you and some don't. Check your first rows against the Dashboard, and if they're 100 times too big, divide by 100 in the sheet or in the tool.
+
+## Method 1: Manual export (free, good for checking)
+
+Paystack lets you [export transactions from the Dashboard](https://support.paystack.com/en/articles/2124802) as a CSV file for a custom date range, or have the export emailed to you. You then import the CSV into Google Sheets (File > Import).
+
+**Good for:** a monthly reconciliation, a one-off clean-up, or checking that your automated setup is complete.
+**Limits:** it's still manual, and it's easy to import overlapping date ranges. If you keep doing this, use a separate tab for each import and a formula that flags duplicate references.
+
+Most businesses should start here anyway. One month's export shows you exactly which columns you have and which ones you care about.
+
+## Method 2: A no-code tool that adds a row for each payment (Zapier or Make)
+
+This is the most common setup, and it suits businesses that want rows to appear within minutes without writing code.
+
+### Zapier
+
+Zapier's [Paystack integration](https://zapier.com/apps/Paystack/integrations) lists 12 triggers, including **New Transaction**, **New Payment Page Transaction**, **New Refund**, **Abandoned Transaction**, **New Customer** and **New Order**. Zapier describes New Transaction as firing on a new successful *or* failed transaction, so add a filter step that only lets successful transactions through to your revenue tab.
+
+A basic Zap:
+
+1. **Trigger:** Paystack, New Transaction. Connect your Paystack account.
+2. **Filter:** only continue if status is "success".
+3. **Formatter (optional):** divide the amount by 100 if it arrives in kobo.
+4. **Action:** Google Sheets, Create Spreadsheet Row. Map reference, paid at, amount, fees, channel, customer email and any metadata to your columns.
+
+Zapier also publishes ready-made templates, such as [logging new Paystack transactions in Google Sheets](https://zapier.com/apps/google-sheets/integrations/paystack/1328820/log-new-paystack-transactions-and-update-rows-in-google-sheets). Check which action a template uses before you rely on it. That one, for example, uses "Update Spreadsheet Row", which edits an existing row, rather than creating a new one.
+
+### Make
+
+Make's [Paystack and Google Sheets page](https://make.com/en/integrations/paystack/google-sheets) lists Paystack triggers including **Watch Transactions**, **Watch Invoices**, **Watch Payment Requests**, **Watch Subscriptions**, **Watch Transfers** and **Watch Disputes**. The pattern is the same: Watch Transactions, a filter on status, then Google Sheets "Add a Row".
+
+### What to check with either tool
+
+- **Cost and plan.** Both are priced in US dollars, by usage (tasks or operations) and plan. Count how many payments you take a month, because each one uses at least one run. Our comparison of [Zapier vs Make vs n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) covers pricing models and paying from Nigeria.
+- **Whose account it runs on.** Connect Paystack and Google with a business account, not a staff member's personal login, so the automation doesn't stop when someone leaves.
+- **Test mode first.** Paystack gives you [separate test and live environments, each with its own API keys](https://paystack.com/docs/api/). Build and test against test mode, then switch to live and run one real payment end to end.
+
+## Method 3: A scheduled import with a connector (Coupler.io and similar)
+
+Some tools don't add one row per event. Instead, they refresh a whole table on a schedule. [Coupler.io's Paystack to Google Sheets connector](https://www.coupler.io/google-sheets-integrations/paystack-to-google-sheets) lists Transactions, Customers, Invoices, Disputes, Refunds, Settlements, Subscriptions and Transfers as data you can import. You enter your Paystack secret key, pick the data and a start date, and set a "lookback window" that reloads recent days to catch updates.
+
+**Good for:** reporting and reconciliation, especially if you want refunds and settlements next to transactions.
+**Limits:** the data is only as fresh as the last refresh, and you're giving a third party your live secret key (more on that below). Check the provider's current plans and refresh frequencies before you commit, because they aren't the same on every plan.
+
+Airbyte, Pipedream and similar platforms offer comparable Paystack connections. They're generally aimed at more technical users.
+
+## Method 4: A short Google Apps Script that pulls payments on a timer
+
+If you'd rather not pay for another subscription, and someone on your team is comfortable editing a short script, Google Apps Script can call the Paystack API directly and write the results into your sheet. Apps Script is built into Google Sheets (Extensions > Apps Script).
+
+The approach:
+
+1. Store your Paystack secret key in **Script Properties** (Project Settings > Script Properties), never in a cell.
+2. Call Paystack's List Transactions endpoint (`GET https://api.paystack.co/transaction`) with `status=success` and a `from` date, as described in the [Transaction API docs](https://paystack.com/docs/api/transaction/).
+3. Skip any reference already in the sheet, convert kobo to naira, and append new rows.
+4. Add a **time-driven trigger** so it runs every hour, or once a night.
+
+Here's a starting point. Test it with your *test* secret key first, and treat it as a template to adapt, not finished software:
+
+```javascript
+function importPaystackTransactions() {
+  const key = PropertiesService.getScriptProperties().getProperty('PAYSTACK_SECRET_KEY');
+  const sheet = SpreadsheetApp.getActive().getSheetByName('Payments');
+  const existing = new Set(sheet.getRange('A2:A').getValues().flat().filter(String));
+  const from = new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(); // last 2 days
+
+  let page = 1, pageCount = 1;
+  while (page <= pageCount) {
+    const url = 'https://api.paystack.co/transaction?status=success&perPage=50&page=' + page +
+                '&from=' + encodeURIComponent(from);
+    const res = UrlFetchApp.fetch(url, { headers: { Authorization: 'Bearer ' + key } });
+    const body = JSON.parse(res.getContentText());
+
+    body.data.forEach(function (t) {
+      if (existing.has(t.reference)) return; // already logged
+      sheet.appendRow([
+        t.reference, t.paid_at, t.amount / 100, (t.fees || 0) / 100,
+        t.currency, t.channel, t.customer ? t.customer.email : ''
+      ]);
+      existing.add(t.reference);
+    });
+
+    pageCount = body.meta.pageCount;
+    page++;
+  }
+}
+```
+
+The script looks back two days each time, so a missed run is caught on the next one, and the reference check stops anything being logged twice.
+
+Things to know about Apps Script:
+
+- **Timing is approximate.** Google's documentation for [time-driven triggers](https://developers.google.com/apps-script/guides/triggers/installable) says the exact run time is slightly randomised, and the trigger runs under the account of whoever created it. Use a business account.
+- **There are daily quotas.** Google's [quotas page](https://developers.google.com/apps-script/guides/services/quotas) lists 20,000 URL Fetch calls a day for a consumer account (100,000 for Google Workspace), 90 minutes of total trigger runtime a day on a consumer account (6 hours on Workspace) and 6 minutes per execution. An hourly import for a small business is well within these.
+- **Script Properties aren't a vault.** Anyone with edit access to the script can read them, so keep the list of editors short.
+
+### Why not use a webhook into Apps Script?
+
+You may see tutorials that publish an Apps Script "web app" and paste its URL into Paystack as a webhook, so every payment is pushed straight into the sheet. We don't recommend it for payments.
+
+Paystack signs every webhook. Its [webhooks guide](https://paystack.com/docs/payments/webhooks/) says to check the `x-paystack-signature` header, an HMAC SHA512 of the payload signed with your secret key, before you trust the event. But the event object an Apps Script web app receives, as listed in Google's [web apps guide](https://developers.google.com/apps-script/guides/web), includes the request body and query parameters and no request headers. So the script can't read the signature, which means anyone who finds the URL could post a fake "payment" into your sheet.
+
+If you want real-time webhooks, use a tool that can read headers. n8n's Webhook node can receive the request, and its [Crypto node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.crypto/) supports HMAC with SHA512 for checking the signature. A developer-built endpoint is the other option.
+
+Two more webhook details matter for a sheet. Paystack expects a `200 OK` response, and if it doesn't get one it retries: in live mode, every 3 minutes for the first 4 tries, then hourly for the next 72 hours. That's why every setup needs a duplicate check on the reference column.
+
+## Which method should you choose?
+
+| Your situation | Best fit |
+|---|---|
+| Monthly reconciliation, low volume | Manual export |
+| Someone acts on each payment within minutes | Zapier or Make, one row per transaction |
+| Reporting, refunds and settlements in one place | A scheduled connector such as Coupler.io |
+| No new subscriptions, someone can edit a script | Apps Script on a timer |
+| Real-time with signature checks, or several systems | n8n with webhooks, or a custom integration |
+
+Whichever you pick, run the manual export alongside it for the first month and compare totals. If the automated sheet and the export don't match, find out why before anyone relies on it.
+
+## Keep your secret key and customer data safe
+
+Every automated method needs access to your Paystack account. A Paystack secret key can do far more than read transactions: Paystack's [API reference](https://paystack.com/docs/api/) says every API request is authorised with it, and that includes refunds and transfers. Treat it like the keys to your till.
+
+- **Prefer connections that don't ask you to paste a key**, where available, and remove access for tools you stop using.
+- **Never store the key in a sheet cell**, an email or a WhatsApp message.
+- **Use test keys while building** and switch to live only once everything works.
+- **If a key is exposed, generate a new one** in your Paystack settings and update your tools.
+
+Your sheet will also hold customers' email addresses and payment history, which is personal data under the Nigeria Data Protection Act 2023. Share the payments sheet only with people who need it, give everyone else a summary tab or report without customer details, and don't copy the data into more places than you need. If you're unsure about your obligations, speak to a qualified data protection professional.
+
+## A real example of the pattern
+
+Paystack itself has promoted this use. When it launched its Zapier integration, its [announcement](https://paystack.com/blog/product/paystack-zapier-early-access) listed sending failed transaction details to Google Sheets as one of the example workflows, alongside sending successful transactions to Slack and adding new customers to a CRM. There are no published Nigerian case studies with measured results for a Paystack-to-Sheets setup that we can point to, so we won't quote any. The value comes from what the sheet lets you do next.
+
+## An illustrative walkthrough: an Abuja cake business
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A cake business in Abuja takes orders on Instagram and WhatsApp and sends customers a Paystack payment page link. Before automating, the owner checked the Paystack app every morning and copied each payment into a sheet of orders, sometimes the next day.
+
+With a Zap in place:
+
+1. Every successful payment on the payment page creates a row in a "Payments" tab within minutes, with reference, amount in naira, fees, time and customer email.
+2. The order number the customer typed on the payment page arrives in a metadata column, so a lookup formula marks the matching order "Paid".
+3. A separate Zap logs abandoned transactions to a "Follow up" tab, and a staff member calls those customers the same day.
+4. Every night, the sheet's totals feed the [daily sales report](/insights/automate-daily-sales-reports-nigeria), next to cash and transfer sales.
+5. At month end, the owner exports the month from the Dashboard and checks the totals match before sending the sheet to the accountant.
+
+The owner no longer copies payments by hand, and nobody bakes a cake for an order that hasn't been paid.
+
+## Mistakes to avoid
+
+- **Adding failed transactions to revenue.** Filter on status, or use separate tabs.
+- **Forgetting to divide by 100.** Check your first rows against the Dashboard.
+- **No duplicate check.** Retries, re-runs and overlapping imports all create duplicates. The reference column is your defence.
+- **Treating gross as net.** Record fees, and remember settlements, not transactions, are what reach your bank. If you reconcile with the bank, import settlements too.
+- **Ignoring refunds.** Refunds are separate records: Zapier's New Refund trigger, Coupler's Refunds data, or `refund.*` webhook events. Log them and subtract them.
+- **Building it on one person's account.** If the Zap or script belongs to a staff member's personal email, it stops when they leave.
+- **Automating before you know the data.** Do one manual export first, so you know which fields you need.
+
+Once payments arrive in a sheet on their own, the same setup can do more: confirm bank transfers automatically (our guide to [confirming bank transfer payments](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains dedicated account numbers), stop reminders when an invoice is paid (see [automating payment reminders](/insights/automate-payment-reminders-nigeria)), or update a deal in your [CRM](/insights/set-up-crm-small-business-nigeria). If you're not sure which process to automate first, our [step-by-step guide to automating business processes](/insights/how-to-automate-business-processes-nigeria) helps you choose.
+
+## Frequently asked questions
+
+### Can I connect Paystack to Google Sheets for free?
+
+Yes, in two ways: the manual CSV export from the Paystack Dashboard, and a Google Apps Script within Google's free quotas. Zapier and Make have free plans with usage limits, and paid plans are priced in US dollars, so check current limits against your monthly payment volume.
+
+### Does Paystack integrate directly with Google Sheets?
+
+Not as a built-in Dashboard switch: Paystack's documentation doesn't describe one. You connect the two through an automation tool (Zapier, Make, n8n), a data connector (such as Coupler.io), a script using the Paystack API, or the manual export.
+
+### Why are my Paystack amounts 100 times bigger in the sheet?
+
+Paystack returns amounts in kobo, the subunit of the naira. Divide by 100 to get naira. ₦25,000 appears as 2500000.
+
+### Can I get Paystack transactions into Excel instead?
+
+Yes. The Dashboard export is a CSV file that opens in Excel, and Paystack's Zapier announcement lists Microsoft Excel among the tools you can connect.
+
+### Can Google Sheets receive Paystack webhooks?
+
+Technically an Apps Script web app can receive the request, but it can't read the `x-paystack-signature` header, so it can't confirm the event really came from Paystack. For payment data, use a scheduled pull with the API, a no-code tool, or a webhook receiver that can check the signature.
+
+### Is it safe to give a third-party tool my Paystack secret key?
+
+Only to tools you trust and need. A secret key authorises any API request on your account, not just reading data. Use test keys while building, remove tools you no longer use, and generate a new key if you think one has been exposed.
+
+## Start with one tab
+
+Do one manual export, decide on your columns, then automate just successful transactions into one tab. Add a duplicate check, compare the totals with the Dashboard for a month, and only then add refunds, abandoned payments or a link to your orders.
+
+**Want to build it yourself?** In [No-Code & Low-Code Automation](/academy#interest) at TechieBreed Academy, you build workflows like this one, from Paystack triggers and filters to Google Sheets and follow-up steps, without writing code. It's four weeks of live weekend sessions, with weekday practice on your own business. Register your interest on the [Academy page](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+**Prefer to have it set up properly for you?** TechieBreed builds [integrations between Paystack, your sheets, CRM and other tools](/what-we-do#integrations), with signature checks, duplicate handling and reporting built in, and designs the [automations](/what-we-do#automation) that run on top. Not sure where payments fit in your wider operations? Start with an [AI Operations Audit](/contact#audit).
