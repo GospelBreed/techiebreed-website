@@ -1,0 +1,208 @@
+---
+title: >-
+  How to Do SMS Marketing in Nigeria: Sender IDs, DND Rules, Automation and
+  Measuring Sales
+summary: >-
+  How to do SMS marketing in Nigeria as a small business: register a sender ID,
+  understand DND 2442 and NDPA consent, write 160-character messages (and why ₦
+  costs more), automate triggered texts and measure sales, not "sent".
+date: '2026-12-10'
+author: TechieBreed team
+tags:
+  - Digital marketing
+  - Small business
+  - Automation
+  - Sales systems
+---
+
+A pharmacy in Ibadan sends a Friday text to 4,000 numbers: "Weekend offer! 15% off vitamins, today and tomorrow only." The dashboard says *sent*. A handful of people walk in. The owner concludes SMS "doesn't work anymore" and moves on.
+
+What actually happened is more useful to know. Some of those numbers were on the national Do-Not-Disturb list, so the networks quietly dropped the message. Some were collected years ago from people who never agreed to hear from the pharmacy. The message had no name people recognised, no reason to act today, and no way to tell which sales it caused.
+
+SMS still reaches people that WhatsApp and Instagram miss: customers on basic phones, customers with no data on them, and customers who simply read texts faster than they open apps. But in Nigeria it only works if you play by the rules the networks enforce, and if you treat it as a system rather than an occasional blast.
+
+This guide explains how to do SMS marketing in Nigeria as a small business: when SMS is the right channel, how sender IDs and DND really work, how to build a list people agreed to, how to write messages that fit (and cost what you expect), how to automate the useful ones, and how to measure sales instead of "sent".
+
+## When SMS is the right channel (and when it isn't)
+
+SMS is not a replacement for WhatsApp or email. It is good at a few specific jobs:
+
+- **Short, time-sensitive messages:** a sale ending tonight, a restock, a reminder that an appointment is tomorrow.
+- **Reaching customers without smartphones or data:** many customers outside the big cities, older customers, and anyone whose data has run out this week.
+- **Messages that must arrive even when apps don't:** payment confirmations, delivery codes, OTPs (these are transactional, not marketing, and follow different rules below).
+
+It is weaker for long explanations, pictures, catalogues and conversations. For those, WhatsApp or email does the job better. A sensible small business uses SMS for the short nudge and points people to WhatsApp, a call or a link for the rest. If you are weighing channels, our guides to [WhatsApp broadcast messages](/insights/whatsapp-broadcast-messages-business-nigeria) and [starting email marketing](/insights/email-marketing-small-business-nigeria) cover the other two.
+
+## The rules that decide whether your SMS arrives
+
+Most "SMS doesn't work" stories in Nigeria are really delivery stories. Three things decide whether a marketing text reaches a phone.
+
+### 1. A registered sender ID
+
+The sender ID is the name your customer sees instead of a phone number, for example *ADEPHARM*. In Nigeria, alphanumeric sender IDs are up to 11 characters and must be registered before use. Registration is done through your SMS provider, which submits it for approval to MTN, Airtel, Glo and 9mobile. Telerivet's [Nigeria compliance guide](https://www.telerivet.com/blog/nigeria-sms-sender-id-dnd-compliance) says approval is granted network by network and commonly takes three to five business days with complete documents, and that an unregistered ID may be rejected or shown as a number instead of your name.
+
+Pick a name customers will recognise at a glance. If you send both service messages (receipts, delivery updates) and marketing, register separate IDs for each, because operators judge both the ID and what you send through it.
+
+### 2. The DND (Do-Not-Disturb) list
+
+Since 2016 the Nigerian Communications Commission (NCC) has required networks to run a Do-Not-Disturb service on the short code 2442. According to the [NCC consumer portal](https://consumer.ncc.gov.ng/articles/33-rules-on-unsolicited-calls-and-sms), a subscriber who texts STOP to 2442 blocks promotional messages entirely (full DND). Partial DND lets them keep receiving selected categories, such as banking and finance (1), real estate (2), education (3), health (4), consumer goods and automobiles (5), tourism and leisure (7) or religion (9).
+
+What this means for you:
+
+- Promotional SMS to a number on full DND is dropped by the network, usually without a clear error. Your provider's dashboard may say "sent" while the customer receives nothing.
+- A legal analysis of the NCC's Value Added Services framework on [Mondaq](https://www.mondaq.com/nigeria/advertising-marketing-branding/994690/an-overview-of-the-regulation-of-value-added-service-vas-aggregators-in-nigeria) summarises the position plainly: ordinary information messages can go to everyone, but marketing messages sent through an SMS platform may only be delivered to people on the opt-in list.
+- **Don't use a transactional ("DND" or "corporate") route to push promotions.** Those routes exist so receipts and OTPs reach everyone. Sending offers through them breaks NCC rules and is a quick way to get your sender ID suspended.
+
+### 3. Consent under the Nigeria Data Protection Act
+
+Phone numbers are personal data. The Nigeria Data Protection Act 2023 gives people the right to object at any time to their data being used for direct marketing, and [section 36](https://www.lawglobalhub.com/?p=66789) says that once they object, you must stop using it for that purpose. In practice: collect consent clearly, record it, put an opt-out in your messages, and honour it everywhere, not just in one tool. Bought or scraped lists are a liability, not a shortcut.
+
+### A note on timing
+
+When it enforced the DND short code, the NCC set an 8am to 8pm window for operator-generated promotional SMS, as [reported by The Guardian](https://guardian.ng/news/ncc-enforces-2442-short-code-to-curb-unsolicited-sms/). Providers commonly apply the same window to business promotions. Even if your provider would let you send at 10pm, don't: a late-night offer is the fastest way to get someone to text STOP to 2442.
+
+*This section is general guidance, not legal advice. Rules and provider practices change, so confirm with your provider before a large campaign.*
+
+## How to do SMS marketing in Nigeria: seven steps
+
+### Step 1: Decide what SMS is for in your business
+
+Write down two or three jobs, not "promotions". For example:
+
+- a restock alert to customers who asked about an item that was out of stock;
+- a reminder the day before an appointment or class;
+- a monthly offer to customers who have bought before;
+- a "your order is ready for pickup" message (this one is transactional).
+
+Each job tells you who should get the message, what it should say and how you will measure it.
+
+### Step 2: Choose a provider and register your sender ID
+
+Most Nigerian businesses send through a bulk SMS provider with a web dashboard, and sometimes an API for automation. When comparing providers, ask:
+
+- Do you handle sender ID registration with all four networks, and how long does it usually take?
+- Do you filter DND numbers before charging me for promotional messages?
+- Do you give delivery reports per number, not just "sent"?
+- Can I schedule messages and add an opt-out keyword?
+- Is there an API or a connector for Zapier, Make or n8n?
+- Where is my contact data stored, and can I export it?
+
+Prices per message change often and depend on volume and route, so compare current quotes rather than relying on numbers in old blog posts. Nigerian providers generally ask you to state what a sender ID will be used for when you request one, so have a one-line description ready ("restock alerts and offers to opted-in customers").
+
+### Step 3: Build a list people actually agreed to
+
+Your best SMS list is made of people who bought from you or asked to hear from you. Ways to build it:
+
+- **At checkout or in-store:** a short line next to the phone field, unticked by default: "Text me offers and restock alerts. Reply STOP anytime."
+- **On your website or landing page:** a sign-up form for a specific benefit, such as early access to new stock.
+- **In WhatsApp or DM conversations:** ask before adding someone, and log that they said yes.
+- **With a keyword:** if your provider supports it, invite people to text a keyword to your number to join.
+
+Store, for each number: name, where they joined, the date, what they agreed to receive, and opt-out status. A simple CRM or Google Sheet is enough at first. Our guide to [setting up a CRM for a small business in Nigeria](/insights/set-up-crm-small-business-nigeria) shows how to keep these fields tidy.
+
+Segment from day one. "Bought in the last 90 days", "asked about baby products", "Abuja customers" and "never bought" should not all get the same text.
+
+### Step 4: Write messages that fit, sell and identify you
+
+A marketing SMS has to do four things in very little space: say who you are, give a reason to act now, tell people exactly what to do, and offer a way out.
+
+> ADEPHARM: Your vitamins are back in stock. 10% off for returning customers till Sat 7pm. Reply YES to reserve or call 0803 000 0000. STOP to opt out
+
+Watch the length, because it changes your cost. A standard SMS holds 160 characters. Once a message goes over that, it is split into parts of 153 characters each, and each part is billed. As [Twilio explains](https://www.twilio.com/docs/glossary/what-sms-character-limit), a single character outside the standard GSM-7 alphabet switches the whole message to Unicode, which drops the limit to 70 characters per message (67 per part).
+
+That matters more in Nigeria than most guides admit:
+
+- **The naira sign (₦) is not in the standard SMS alphabet.** Writing "₦5,000" can turn a one-part message into a three-part one. Write "N5,000" or "NGN 5,000" instead.
+- **Yorùbá, Igbo and Hausa letters** with dots or hooks, such as ẹ, ọ, ṣ, ị, ụ, ɓ and ƙ, also trigger Unicode. If you write in local languages (often a good idea), budget for shorter messages, or write a plain-letter version and check it with a native speaker. Our guide to [using AI to write marketing messages in Pidgin, Yorùbá, Hausa and Igbo](/insights/ai-marketing-messages-pidgin-yoruba-hausa-igbo) covers the review step.
+- **Emojis and "smart" curly quotes** copied from a document do the same. Paste messages into your provider's character counter before sending.
+
+AI tools are genuinely useful here. Give one your offer, your real terms and the 160-character limit, and ask for five versions in different tones. Then check every claim, date and price yourself, and test the shortlist on both an Android and an iPhone before you send.
+
+### Step 5: Send at the right time, at the right frequency
+
+- Stay inside 8am to 8pm. Mid-morning and early evening tend to suit retail, but your own results are the real guide.
+- Send fewer, better messages. One useful message a fortnight beats daily offers that train people to ignore you, or to text 2442.
+- Time messages to moments: payday weeks, the day before a sale ends, the morning stock arrives.
+
+### Step 6: Automate the messages that should send themselves
+
+The biggest gains rarely come from bigger blasts. They come from messages triggered by something a customer did. Common automations for small businesses:
+
+- **Back in stock:** when an item's stock goes from zero to available, text everyone who asked about it.
+- **Appointment or class reminders** the day before, with a reply-to-confirm option. Our guide to [automating appointment booking and reminders](/insights/automate-appointment-booking-reminders-nigeria) covers the full schedule.
+- **Payment reminders** for invoices that are due, stopping the moment payment lands. See [how to automate payment reminders in Nigeria](/insights/automate-payment-reminders-nigeria).
+- **Win-back:** a single text to customers who haven't bought in 90 days, part of a wider [win-back routine](/insights/win-back-lost-customers-nigeria).
+- **Fallback for WhatsApp:** if a WhatsApp message fails or the customer isn't on WhatsApp, send a short SMS instead.
+
+A no-code tool such as Zapier, Make or n8n connects the trigger (a new row in your sheet, a Paystack payment, a CRM stage change) to your SMS provider's API. Every automation should check opt-out status and the sending window before it sends, and log what it sent. Our comparison of [Zapier vs Make vs n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) helps you choose a tool. Planning campaigns like these and connecting them to follow-up is what you practise in TechieBreed Academy's [Business Growth with Digital Marketing & AI](/academy#interest) programme.
+
+### Step 7: Measure sales, not "sent"
+
+"Delivered" is the minimum. What you want to know is what the message earned. For each campaign, track:
+
+- **delivered** (from per-number delivery reports, not the send screen);
+- **responses:** replies, calls, link clicks or coupon uses;
+- **sales** you can tie to the message, and their value;
+- **cost:** message parts multiplied by your rate.
+
+Give each campaign something traceable: a short link with a tag such as `?src=sms_restock`, a unique coupon code like SMS10, or a reply keyword. Then compare revenue against cost. If a campaign's delivery rate is far below your test numbers, suspect DND or a sender ID problem before blaming the message. Our guide to [measuring marketing ROI for a small business in Nigeria](/insights/measure-marketing-roi-small-business-nigeria) shows how to tie messages to naira.
+
+## A real example: Creditville's countdown texts
+
+Yournotify, a Nigerian messaging platform, published a [customer story about Creditville](https://yournotify.com/blog/creditville-yournotify-sms-marketing-case-study/), a Nigerian finance company. For a time-limited discount promotion, Creditville scheduled a countdown sequence of SMS reminders starting five days before the offer closed, with messages along the lines of "2 days left to claim your offer". According to its brand and communications manager, the texts brought a wave of phone calls from customers asking to act straight away. The team also learned to test each message on both iPhone and Android, because punctuation can display differently.
+
+Two caveats: the story is published by the vendor and gives no figures, so treat it as an example of approach rather than proof of results. The principles still transfer to a small business: a clear deadline, a short sequence instead of one blast, scheduled in advance, and tested before it goes out.
+
+## An illustrative walkthrough: a fabric store in Aba
+
+*This is an illustrative example, not a client story.*
+
+A fabric and tailoring-supplies store sells in-store and through WhatsApp. Many of its regular buyers are tailors who use basic phones.
+
+The owner registers *ABATEXTILE* as a promotional sender ID and a separate ID for pickup alerts. At the counter, staff ask each customer whether they want restock texts and note it in a Google Sheet with the date. Over a few months the store builds a list of several hundred opted-in numbers, tagged by what each person buys.
+
+When a new shipment of lace arrives, the stock sheet changes and an automation texts only the customers tagged "lace", at 10am, in under 160 characters, with "N" instead of "₦" and a reply keyword to reserve. Replies create tasks for a salesperson. Pickup alerts go on the transactional ID. Each month the owner compares reservations and sales from each text with the cost of the parts sent, and drops message types that don't pay for themselves.
+
+## Mistakes to avoid
+
+- **Blasting an old or bought list.** It wastes money on DND numbers and ignores the NDPA.
+- **Sending promotions on a transactional route** to get around DND. It risks your sender ID.
+- **No sender name or opt-out.** People report what they can't identify.
+- **Using ₦, emojis or curly quotes** without checking the character count.
+- **Judging by the send screen.** Read delivery reports and measure sales.
+- **Texting too often or too late.** Both drive people to 2442, and a number on full DND is lost to every business's promotions, not just yours.
+- **Treating SMS as separate from everything else.** Replies, opt-outs and sales should land in the same customer record as your WhatsApp and email activity.
+
+## Frequently asked questions
+
+### Is SMS marketing legal in Nigeria?
+
+Yes, if you send to people who agreed to receive marketing, use a registered sender ID, respect DND and give a working opt-out. The NCC's rules govern delivery and the Nigeria Data Protection Act governs how you use people's numbers. This is general guidance, not legal advice.
+
+### Can I send promotional SMS to numbers on DND?
+
+Not to numbers on full DND: networks block promotional traffic to them. Partial DND subscribers may still receive the categories they chose. Transactional routes that reach DND numbers are for receipts, alerts and OTPs only, never offers.
+
+### How do I register a sender ID in Nigeria?
+
+Through your SMS provider. You choose a recognisable alphanumeric name of up to 11 characters, state what it will be used for and submit business details. The provider handles approval with each network, which commonly takes a few business days.
+
+### How many characters can an SMS have?
+
+160 characters in the standard alphabet, or 70 if the message contains any Unicode character (an emoji, the ₦ sign, or many accented Nigerian-language letters). Longer messages are split into parts of 153 or 67 characters, and each part is billed.
+
+### Is SMS better than WhatsApp for marketing in Nigeria?
+
+Neither is better everywhere. WhatsApp suits pictures, catalogues and conversations with smartphone users; SMS reaches basic phones and people without data, and suits short, urgent nudges. Many businesses use WhatsApp first and SMS as the fallback.
+
+### How do I measure SMS marketing results?
+
+Give every campaign a trackable short link, a unique coupon code or a reply keyword, then compare the sales it produced with the number of message parts you paid for. Use per-number delivery reports, not the "sent" count.
+
+## Make every text earn its place
+
+SMS rewards businesses that treat it with respect: a name people recognise, a list that said yes, messages that fit in 160 characters, sending at sensible hours, and automation that texts the right person at the right moment. Do that, and a channel many have written off becomes a dependable way to reach customers no app can.
+
+**Want to learn to do this yourself?** TechieBreed Academy's **Business Growth with Digital Marketing & AI** programme is four weeks of weekend live sessions and weekday practice on your own business: attracting customers, marketing effectively, using AI in everyday work and managing the growth that follows. An SMS restock campaign with proper consent and tracking makes a practical first project. [Register your interest](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+**Prefer to have it set up for you?** TechieBreed builds [sales systems](/what-we-do#sales) and [workflow automation](/what-we-do#automation) that connect your stock, payments, CRM, WhatsApp and SMS, with opt-outs and delivery checks built in. Not sure where to start? Book an [AI Operations Audit](/contact#audit).
