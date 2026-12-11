@@ -1,0 +1,236 @@
+---
+title: >-
+  How to Automate Short-Let Bookings in Nigeria: Calendars, Payments, Check-In
+  and Cleaning
+summary: >-
+  How to automate short-let bookings in Nigeria: one calendar across Airbnb,
+  Booking.com and WhatsApp, bookings confirmed by payment, guest ID within the
+  NDPA, automatic check-in messages, cleaning tasks, caution refunds and Lagos
+  tax records.
+date: '2026-12-11'
+author: TechieBreed team
+tags:
+  - Automation
+  - Real estate
+  - Small business
+  - WhatsApp
+---
+
+A guest sends a WhatsApp message at 10pm: "Is the two-bedroom free from Friday to Monday?" You check your notebook, then the Airbnb app, then call the caretaker to ask whether the last guest has actually left. You reply "Yes, it's available", share your account number, and wait for a screenshot. On Friday morning a Booking.com reservation for the same dates appears. Now you have two guests, one apartment and a very awkward phone call to make.
+
+Most short-let problems in Nigeria are not about the apartment. They are about the system around it: bookings arriving from four places, payments confirmed by screenshot, check-in instructions typed out by hand, cleaners told by phone call, and caution fees refunded whenever someone remembers.
+
+This guide shows you how to automate short-let bookings in Nigeria, from the first enquiry to the caution refund, so you can run more nights with fewer late-night messages. It is written for hosts and property managers running anything from one apartment in Lekki to a dozen units across Abuja and Port Harcourt.
+
+## What "automating a short-let" actually means
+
+Automation does not mean replacing the personal touch your guests expect. It means the routine parts of every booking happen the same way every time, without anyone having to remember them. For a short-let, that is usually seven jobs:
+
+1. **Availability:** one calendar that knows every booking, whether it came from Airbnb, Booking.com, Instagram or a repeat guest on WhatsApp.
+2. **Payment:** a booking is confirmed only when money has actually arrived, not when a screenshot does.
+3. **Guest details:** names, ID and arrival time collected once, stored safely and used only for the stay.
+4. **Messages:** confirmation, directions, check-in instructions, a mid-stay check and check-out reminders sent on schedule.
+5. **Access:** gate passes, keys or door codes released only for confirmed, verified guests.
+6. **Turnover:** cleaners and maintenance told what to do and when, with a checklist and photos.
+7. **Records:** caution refunds, taxes and the numbers that tell you whether the unit is making money.
+
+You don't need to automate all seven at once. But it helps to see the whole chain, because most double bookings, payment disputes and bad reviews come from a gap between two of these steps.
+
+## Why manual short-let management breaks as you grow
+
+With one apartment and a few guests a month, a notebook and WhatsApp can cope. Problems start when any of these happen:
+
+- **You list on more than one platform.** Each platform only knows its own bookings unless you connect them, and even connected calendars don't update instantly (more on that below).
+- **You take direct bookings by transfer.** Matching transfers to guests by reading bank alerts is slow, and fake alerts and edited screenshots are a known risk.
+- **Someone else does check-in.** The caretaker or cleaner becomes the only person who knows whether the unit is ready, which guest has the key and what state the apartment was left in.
+- **You collect a caution fee.** Without a written rule and an inspection record, every refund becomes a negotiation.
+
+The fix in every case is the same: one source of truth for each booking, and rules that move it from one stage to the next.
+
+## Step 1: Put every booking in one calendar
+
+Start by deciding where the "master" calendar lives. You have three realistic options.
+
+**Option A: a spreadsheet or booking sheet.** For one or two units with mostly direct bookings, a Google Sheet with one row per booking works: unit, guest, check-in, check-out, channel, amount, payment status, booking status. Add a simple formula or conditional formatting that flags overlapping dates for the same unit. It is cheap and easy to understand, but it won't talk to Airbnb or Booking.com on its own.
+
+**Option B: calendar sync between platforms (iCal).** Airbnb and Booking.com both let you export a calendar link and import another platform's link, so a booking on one blocks the dates on the other. It is free, but it has two limits you need to understand. First, it isn't instant. Airbnb's own [help page on connecting calendars](https://www.airbnb.com/help/article/99?topic=211) says an imported calendar automatically updates every three hours, with a manual refresh option that is itself rate-limited. Hostfully, a property management software company, makes the same point in a [November 2026 guide](https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/): that refresh gap is where double bookings happen, and you can't change it. Second, you must connect both directions. Importing Airbnb into Booking.com but forgetting to import Booking.com into Airbnb leaves a gap; Hostfully calls setting up only one side the most common mistake.
+
+**Option C: a channel manager or property management system (PMS).** Tools such as Beds24, Hospitable, Smoobu and Guesty (and Nigerian options such as Plistbooking) connect to the big platforms through their official integrations and keep one central calendar. They usually update availability much faster than iCal and often include guest messaging and cleaning schedules. They cost money, and you should check how each one handles naira payments and direct bookings before committing.
+
+A sensible rule of thumb: one unit, mostly direct bookings, use a sheet. One or two platforms and low volume, use iCal plus a sheet, and refresh manually whenever a booking lands. Several units or several platforms, use a channel manager.
+
+Whichever you choose, **direct bookings must go into the same calendar.** The double booking in our opening story happened because the WhatsApp booking lived in a notebook. A direct booking that doesn't block the platforms is the gap.
+
+## Step 2: Turn enquiries into structured bookings
+
+Direct bookings usually start as a chat. The aim is to turn that chat into a booking record quickly, without retyping.
+
+- **Use quick replies for the questions you answer every day:** price per night, minimum stay, caution fee, check-in time, location area. On the WhatsApp Business app these are built in.
+- **Send one booking link instead of asking questions one by one.** A short form (Google Forms, Tally or your website) collects the unit, dates, number of guests, full name and phone number. Each submission creates a row in your booking sheet with status "Enquiry".
+- **Show availability honestly.** If your calendar is in a sheet, a simple automation can check for overlapping dates and reply "available" or "not available" before you quote.
+
+If you get enquiries round the clock, a WhatsApp assistant can answer the routine questions and hand over to a person for anything unusual. Our guide to [WhatsApp AI assistants for Nigerian businesses](/insights/whatsapp-ai-assistant-for-business-nigeria) covers what Meta's rules allow and how to set one up safely.
+
+## Step 3: Confirm the booking only when payment confirms
+
+This is where many hosts lose money. A booking should move from "Enquiry" to "Held" when you send a payment link, and from "Held" to "Confirmed" only when your payment provider says the money has arrived.
+
+The practical pieces:
+
+- **A payment link or payment page per booking**, carrying the booking reference, so the payment identifies itself.
+- **A dedicated account number per booking or guest** for those who prefer transfers, so the transfer confirms automatically instead of someone reading bank alerts. Our guide to [confirming bank transfer payments automatically in Nigeria](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how this works and how it stops fake alerts.
+- **A hold time.** If the guest hasn't paid within, say, three hours, the hold is released and the dates go back on sale.
+- **A clear deposit and cancellation policy**, shown before payment. We cover how to set a fair amount and write a policy that respects the Federal Competition and Consumer Protection Act in [How to take booking deposits online in Nigeria](/insights/take-booking-deposits-online-nigeria).
+
+When the payment provider confirms the money, the automation should do three things at once: mark the booking "Confirmed", block the dates on every platform (or in your channel manager), and send the guest a confirmation. No screenshots involved.
+
+## Step 4: Collect guest details and ID safely
+
+Many Nigerian hosts ask for a valid ID before releasing access, and many estates require visitor details at the gate. That is reasonable, but how you collect and keep that information matters.
+
+The Nigeria Data Protection Act 2023 expects you to collect personal data for a clear purpose, collect only what you need, keep it secure and not keep it longer than necessary. In practice, for a short-let:
+
+- **Collect ID through a secure form, not the WhatsApp chat.** A form that uploads to a restricted folder is easier to control than photos scattered across staff phones.
+- **Collect only what you will use:** name, phone number, ID for verification, number of guests, arrival time and, if your estate requires it, the details security needs.
+- **Limit who can see it.** The caretaker may need the guest's name and arrival time, not a copy of their passport.
+- **Set a retention rule** and stick to it, for example deleting ID images a set period after check-out unless there is an open dispute.
+- **Tell guests why** you need it in one plain sentence on the form.
+
+This is also where automation protects you: the booking can't move to "Ready for check-in" until the ID step is complete, so nobody is tempted to "just send the code" to an unverified guest.
+
+## Step 5: Automate the guest messages
+
+Once a booking is confirmed and verified, the messages are predictable. That makes them perfect for automation. A schedule many hosts use:
+
+- **On confirmation:** booking summary, amount paid, balance (if any), cancellation terms in one line and a link to house rules.
+- **Three days before arrival:** directions, landmark, parking, estate gate procedure and a request for arrival time.
+- **On the morning of arrival:** check-in time, the caretaker's name and number, and (if you use them) access instructions.
+- **First morning of the stay:** "Is everything working?" This catches problems such as power, water or Wi-Fi before they become a one-star review.
+- **Day before check-out:** check-out time, what to do with keys, and how the caution refund works.
+- **After check-out:** thank you, the refund timeline and, for direct guests, an invitation to book again.
+
+A real example of this rhythm: Hospitable, a short-term rental software company, publishes a [customer story by Oli Walsh of Revilo Properties](https://hospitable.com/success-stories/from-admin-headaches-to-short-term-rental-automation) in Liverpool, UK, who runs a property listed on Airbnb and Booking.com. He describes automating the booking confirmation, check-in instructions three days before arrival, a "how is everything going" message on the first morning, check-out instructions the day before departure and a thank-you with a review request four hours after check-out, plus alerts to his cleaning team for each new booking. It is vendor-published and gives no revenue figures, but the structure transfers well to a Lagos or Abuja apartment.
+
+If you send these on WhatsApp through the WhatsApp Business Platform, remember the rules: you can reply freely within 24 hours of the guest's last message, but messages you start outside that window need an approved template. Booking confirmations and check-in details are transactional, so keep promotions out of them. Our guide to [automating appointment booking and reminders](/insights/automate-appointment-booking-reminders-nigeria) covers templates and confirm or reschedule buttons in more detail.
+
+## Step 6: Tie access to the booking status
+
+Keys and door codes are where security and convenience meet. Whatever you use (a caretaker handing over keys, a key box, or a smart lock with codes), the rule should be the same: access is released only when the booking is confirmed, paid and verified, and only for the booked dates.
+
+With a caretaker, that means the caretaker gets an automatic message on the morning of arrival: guest name, number of guests, expected arrival time and "ID verified: yes". Without that message, no keys.
+
+With a smart lock that supports time-limited codes, some channel managers and automation tools can create a code that works only between check-in and check-out. If you go that route, check how the lock behaves when power or internet drops, and always keep a manual fallback.
+
+## Step 7: Automate turnover and cleaning
+
+A late or skipped clean is one of the fastest ways to get a bad review. Turnover is also very easy to automate, because it follows the calendar.
+
+- **When a booking is confirmed,** the cleaner gets a task for the check-out date: unit, time window, next guest's arrival time.
+- **The evening before,** the cleaner gets a reminder.
+- **After cleaning,** the cleaner completes a short checklist (linen changed, toiletries restocked, appliances working, damage noted) and uploads a few photos. A form does this well.
+- **If damage or missing items are reported,** the booking is flagged before the caution refund is processed, and you get an alert.
+- **Consumables** (toilet roll, soap, gas, water, airtime for the router) can be tracked from the same checklist so you restock before you run out.
+
+This also gives you an inspection record, which matters for the next step.
+
+## Step 8: Handle caution fees fairly and automatically
+
+Caution fees are a common source of disputes between hosts and guests. The [Nigeria Property Centre glossary](https://nigeriapropertycentre.com/glossary/short-let) lists "a caution deposit with no written refund terms" as one of the warning signs guests should watch for, which tells you how guests see it.
+
+Make the rules visible and automatic:
+
+- **State the amount, what it covers and the refund timeline** in the booking confirmation, not after check-out.
+- **Link the refund to the inspection.** When the cleaner's checklist shows no damage, the refund task is created automatically for the stated timeline.
+- **If there is a deduction,** send the guest the photo and the amount, with the reason, before you deduct.
+- **Record every refund and deduction** against the booking, so you can answer any question months later.
+
+Legally, a short-let guest is generally treated as a licensee rather than a tenant, as this [Law Corridor explainer](https://lawcorridor.org/5588-2/) sets out, so your house rules and booking terms do a lot of the work. Write them clearly. This is general information, not legal advice.
+
+## Step 9: Keep tax and registration records from day one
+
+Short-lets sit closer to hospitality than to ordinary renting, and your records should reflect that.
+
+In Lagos, the Hotel Occupancy and Restaurant Consumption Law 2009 imposes a 5% consumption tax, and a [July 2025 explainer by SimmonsCooper Partners on Mondaq](https://www.mondaq.com/article/1646430) lists accommodation in "short-let apartments" among the transactions it covers. The same explainer says businesses collect it as agents of the state, register with the Lagos State Internal Revenue Service and remit monthly by the 20th. The relationship between this tax and federal VAT has been contested in court (see this [KPMG Nigeria note](https://assets.kpmg.com/content/dam/kpmg/ng/pdf/vat-affirmed-as-the-principal-tax-on-goods-and-services-in-hotels-restaurants-and-event-centers-%28002%29.pdf)), so confirm your own position with a tax adviser before you add it to your bills.
+
+Separately, in June 2025 the Lagos State Ministry of Tourism, Arts and Culture [launched an online registration platform](https://nairametrics.com/2025/06/04/lagos-govt-begins-registration-of-beach-operators-rolls-out-licensing-scheme-for-hotels-bars) for hotels, nightclubs, bars, lounges and beach resorts, issuing a 30-day provisional certificate and then a one-year certificate after verification. Short-lets aren't named in that announcement, so ask the ministry in writing whether your operation needs to register. Other states have their own rules, and some estates and leases ban short-letting outright, so check those too.
+
+Automation helps here mostly by keeping clean records: every booking with its amount, channel, payment reference, any tax collected and the date it was remitted. If those live in one sheet or system, tax time stops being a scramble.
+
+## Step 10: Measure what matters
+
+Once bookings flow through one system, a weekly report can build itself. Track a small set of numbers per unit:
+
+- **Occupancy:** nights booked divided by nights available.
+- **Average nightly rate:** revenue from stays divided by nights booked.
+- **Revenue per available night:** revenue divided by nights available, which combines the two.
+- **Channel mix:** how many nights came from Airbnb, Booking.com and direct, and what each cost you in fees.
+- **Problems:** double bookings, late cleans, caution disputes and complaints.
+
+Direct bookings don't carry a platform commission (you still pay payment fees), so the channel mix is worth watching. A [Google Business Profile](/insights/google-business-profile-nigeria) and a simple repeat-guest message are two of the cheapest ways to grow it. If you already have a daily sales report for another business, the same approach works here; our guide to [automating daily sales reports](/insights/automate-daily-sales-reports-nigeria) shows how.
+
+## An illustrative example: two apartments in Lekki
+
+*This is an illustrative example, not a client story.*
+
+Funmi runs two short-let apartments in Lekki, listed on Airbnb and Booking.com, plus direct bookings from Instagram and returning guests. Her caretaker handles check-ins and a cleaner comes after each stay. Last December she had one double booking and two arguments about caution refunds.
+
+She moves everything into one booking sheet and connects both platforms with iCal in both directions, refreshing manually whenever a booking lands. Direct enquiries get a quick reply with a booking form. Each form submission creates a row, an automation checks the dates, and a payment link with the booking reference goes out with a three-hour hold.
+
+When Paystack confirms payment, the booking turns "Confirmed", she blocks the dates on both platforms, and the guest gets a confirmation and an ID form. Once the ID is in, the caretaker gets the guest's name and arrival time. The cleaner gets a task for the check-out date and fills in a checklist with photos afterwards. If the checklist is clean, a refund task is created for the caution fee.
+
+On Monday mornings she gets a short report: occupancy and revenue per unit, nights by channel, refunds pending and anything flagged. After two months, she plans to move to a channel manager because she is adding a third unit.
+
+The skills behind Funmi's setup (mapping a process, choosing triggers, and building the rules that move a booking from stage to stage) are what Business Automation Fundamentals at [TechieBreed Academy](/academy#interest) is designed to teach.
+
+## Tools and approaches compared
+
+- **Spreadsheet plus forms plus a no-code tool (Zapier, Make or n8n):** cheapest and most flexible for one to three units with many direct bookings. Needs someone to set it up and maintain it. Our comparison of [Zapier vs Make vs n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) helps you choose.
+- **iCal calendar sync:** free, but delayed and availability-only. Fine for low volume if you refresh manually.
+- **Channel manager or PMS:** best for several units or platforms, with faster sync, messaging and cleaning tools built in. Check naira payment support, direct-booking features and support hours before you sign up.
+- **Custom system:** worth it for property managers running many units for different owners, who need owner statements, multiple caretakers and integration with their own payment and accounting setup.
+
+If you manage long-let property too, the same thinking applies to tenants; see [How to automate rent collection in Nigeria](/insights/automate-rent-collection-nigeria).
+
+## Mistakes to avoid
+
+- **Keeping direct bookings outside the calendar.** That is exactly how the double booking in our opening story happened.
+- **Connecting iCal in only one direction.** Both platforms need each other's link.
+- **Confirming bookings from screenshots.** Wait for your payment provider to confirm.
+- **Collecting ID on WhatsApp and keeping it forever.** Use a secure form and a retention rule.
+- **Sending door codes before verification.** Tie access to the booking status.
+- **Vague caution terms.** State the amount, what it covers and the refund timeline before payment.
+- **Automating the personal bits.** A real person should still handle complaints, special requests and anything that goes wrong during a stay.
+
+## Frequently asked questions
+
+### How do I avoid double bookings on Airbnb and Booking.com?
+
+Keep every booking, including direct ones, in one calendar. Connect the platforms in both directions with iCal, and refresh manually when a booking lands, because Airbnb says imported calendars update automatically only every three hours. For several units or platforms, a channel manager with official integrations updates faster.
+
+### Can I automate short-let bookings without Airbnb?
+
+Yes. Many Nigerian hosts take most bookings directly through WhatsApp and Instagram. A booking form, a payment link or dedicated account per booking, and automated confirmation and check-in messages give you most of the benefits of a platform without the commission.
+
+### Is it legal to ask short-let guests for ID in Nigeria?
+
+Asking for ID to verify a guest is common, but the Nigeria Data Protection Act 2023 expects you to collect only what you need, explain why, keep it secure and delete it when you no longer need it. Collect it through a secure form rather than chat. This is general information, not legal advice.
+
+### Do short-let apartments pay consumption tax in Lagos?
+
+Lagos's Hotel Occupancy and Restaurant Consumption Law imposes a 5% consumption tax, and legal commentary lists short-let apartments among the accommodation it covers. Its interaction with federal VAT has been contested in court, so confirm your position with a tax adviser.
+
+### What is the best software for managing short-lets in Nigeria?
+
+It depends on how many units and platforms you have. A spreadsheet with forms and a no-code tool suits one to three units with mostly direct bookings. A channel manager suits several units across platforms. Check naira payment support and direct-booking features before you choose.
+
+### How should I handle caution fees?
+
+Put the amount, what it covers and the refund timeline in writing before payment, link the refund to a post-stay inspection with photos, and tell the guest about any deduction with evidence before you make it.
+
+## Start with the calendar
+
+If you change only one thing this week, make it this: put every booking, including the ones that start on WhatsApp, into one calendar, and connect your platforms in both directions. Then add payment-confirmed bookings, then the guest messages, then turnover. Each step removes a category of late-night problems.
+
+**Want to build this yourself?** In **Business Automation Fundamentals** at TechieBreed Academy, you spend four weeks learning to spot repetitive work and automate it step by step, with weekend live sessions and weekday practice on your own business. A booking-to-check-in-to-cleaning flow for your short-let makes a practical first project. [Register your interest](/academy#interest) or go straight to the [student hub](https://academy.techiebreed.org) to enrol.
+
+**Would you rather have it set up for you?** TechieBreed builds [workflow automation](/what-we-do#automation) and [system integrations](/what-we-do#integrations) for [property and real estate businesses](/industries#property), connecting your booking channels, payments, WhatsApp, caretakers and cleaners into one system. To see where automation would save you the most time, book an [AI Operations Audit](/contact#audit).
