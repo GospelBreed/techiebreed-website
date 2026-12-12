@@ -1,0 +1,223 @@
+---
+title: >-
+  How to Manage Dispatch Riders for a Small Business in Nigeria: Assignment,
+  Proof of Delivery and Cash
+summary: >-
+  How to manage dispatch riders for a small business in Nigeria: vet riders and
+  agree terms, keep one delivery log, assign by zone, prove every drop-off,
+  remit pay-on-delivery cash daily and track riders within the NDPA.
+date: '2026-12-12'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - Sales systems
+  - Getting started
+---
+
+It's 4pm and three customers are asking where their orders are. One rider isn't picking up. Another says he delivered, but the customer says he never arrived. A third came back with ₦38,000 in cash for orders that should have brought in ₦45,000, and nobody can say which delivery the difference belongs to. You spend the evening on the phone piecing it together, and tomorrow it starts again.
+
+If you deliver your own orders in a Nigerian city, this will sound familiar. Dispatch riders are the last person your customer meets, and often the person holding your money. Yet in many small businesses, the whole delivery operation runs on phone calls, WhatsApp voice notes and memory.
+
+This guide shows you how to manage dispatch riders for a small business in a way that's fair to riders and safe for you: how to choose between your own riders and a logistics company, how to vet and agree terms with riders, how to assign deliveries, how to prove each delivery happened, how to handle pay-on-delivery cash, how to track riders within the Nigeria Data Protection Act, and which parts to automate. It's written for owners and operations managers. Most of it works with a Google Sheet and a phone.
+
+## Why rider problems are really system problems
+
+It's tempting to blame individual riders when things go wrong. Sometimes that's fair. But look at what most small businesses give their riders to work with: a list of addresses sent on WhatsApp, a customer's phone number, a bag of parcels and an instruction to "bring the money back".
+
+With that setup, nothing is recorded at the moment it happens. Nobody knows which parcel left with which rider, what was promised to each customer, what cash should come back, or when each drop-off took place. When there's a dispute, it's your memory against the rider's, and the customer is caught in the middle.
+
+The risks are real. In a March 2026 report on trust in Nigeria's logistics sector, [The Guardian](https://guardian.ng/?p=2811595) described a Lagos camera-rental owner who sent a camera worth about ₦5 million with a dispatch rider. The rider allegedly diverted the delivery, disabled the tracking app and switched off his phone, and recovering the items took eight days. The same report quoted a rider saying his pay "barely covers fuel, maintenance, data and living", and a logistics operator who recommended training, background checks and up-to-date rider profiles.
+
+That combination, real risk plus thin pay plus no records, is why the fix is a system rather than closer supervision. A good system protects honest riders too, because it gives them a clean record of everything they did right.
+
+## Step 1: Decide who should do your deliveries
+
+Before you manage riders, decide whether you should have your own at all. There are three common set-ups, and many businesses use more than one.
+
+**Your own riders (employed or on a regular contract).** You control the service, the riders know your products and customers, and they can collect payment the way you want. You also carry the bike costs, fuel, maintenance, idle time and the management work this guide describes. This usually makes sense when you have steady daily volume within one city.
+
+**A dispatch or logistics company.** You pay per delivery and they handle riders, bikes and routing. You lose some control over timing and how your customers are treated, and pay-on-delivery cash comes back to you on their schedule. It suits uneven volume or deliveries outside the areas your own riders cover. Agree in writing how they confirm deliveries, how and when they remit cash, and who pays if a parcel is lost or damaged.
+
+**On-demand riders booked per trip.** Useful for overflow and urgent trips, but you know little about the rider, so keep high-value items and large cash collections off these trips.
+
+DHL's Nigeria guide for small businesses makes a sensible point about matching the provider to the trip: riders for short, same-day trips within a city, and a nationwide network for interstate orders. Its advice to give every order one clear owner applies whichever route you choose ([DHL Discover Nigeria](https://www.dhl.com/discover/en-ng/ship-with-dhl/start-shipping/Local-or-Interstate-Choose-the-Right-Delivery-Option)).
+
+The rest of this guide focuses on your own riders, but steps 3 to 7 work just as well with a logistics partner. You simply agree that they'll report deliveries and cash in the format you need.
+
+## Step 2: Vet riders and agree the terms in writing
+
+Most rider disputes start with something that was never agreed. Before a rider carries anything for you, settle these points and write them down.
+
+**Who they are.** Collect a valid ID, a current address, a recent photo and a phone number you've confirmed by calling it. Many Nigerian businesses also ask for a guarantor who can be reached. Collect only what you genuinely need, keep it secure, and tell riders why you're collecting it and who will see it. That's what the Nigeria Data Protection Act 2023 expects of any business handling personal data.
+
+**Their paperwork.** Riders should carry the permits and documents your state requires for commercial delivery motorcycles. In Lagos, the police said in 2022 that the state's okada ban didn't apply to genuine delivery and courier riders, who must not carry passengers ([The Guardian, May 2022](https://guardian.ng/news/delivery-riders-power-bikes-exempted-from-lagos-okada-ban-police/)). Rules change and enforcement varies by area, so check the current position with your state's transport authorities rather than relying on an old news report. In June 2026, the Federal Ministry of Works also announced a ban on commercial motorcycles and tricycles on the Lagos-Calabar Coastal Highway and all bridges in Lagos State ([Premium Times](https://www.premiumtimesng.com/news/top-news/891372-fg-bans-okada-keke-marwa-on-lagos-calabar-coastal-highway.html)). The reports we read didn't say whether courier bikes were treated differently, so plan routes that don't depend on those roads until you've confirmed the position.
+
+**How they're paid.** A fixed monthly amount, a per-delivery rate, or a base plus a per-delivery rate. Whatever you choose, write down who pays for fuel, data, repairs and the bike itself. Pay that leaves a rider out of pocket after fuel is a risk to your business, not just a hardship for them.
+
+**What happens when things go wrong.** A lost or damaged parcel, a cash shortage, a customer complaint. Agree a fair process in advance: how a shortage is investigated, what evidence counts, and what the consequence is. Don't make up deductions on the day. If riders are your employees, get advice on what employment law allows before you deduct anything from wages.
+
+**Insurance.** The Guardian report noted that many logistics firms don't carry goods-in-transit insurance. Ask your insurer what cover is available for goods carried by your own riders, and ask any logistics partner what they carry.
+
+If you're onboarding riders as staff, the same checklist approach in our guide to [automating employee onboarding](/insights/automate-employee-onboarding-nigeria) applies: one form, documents stored in one place, and a first-week plan.
+
+## Step 3: Keep one delivery log
+
+Everything else depends on this. Every delivery should live as one row in one place, created before the parcel leaves, not reconstructed afterwards from chats.
+
+A Google Sheet is enough to start. These columns cover most businesses:
+
+- Order number and date
+- Customer name, phone number and delivery address, with a landmark
+- Items and declared value
+- Payment status: paid already, or amount to collect on delivery
+- Rider assigned and time handed over
+- Delivery status: assigned, out for delivery, delivered, failed, returned
+- Time of delivery and proof of delivery (photo link or confirmation code)
+- Cash or transfer collected, and remittance status
+- Notes on failed attempts
+
+Whoever packs the order creates the row. The dispatcher fills in the rider. The rider updates the status (more on how in Step 5). Nobody else has to ask "Which rider has this?" again.
+
+If your orders already live in a store platform such as Shopify or WooCommerce, keep the order there and use the sheet, or a delivery tool, for the dispatch side. The point is one record per delivery that everyone trusts.
+
+## Step 4: Assign deliveries with simple rules
+
+Random assignment is where delays start. Write down a few rules your dispatcher follows every day:
+
+- **Group by area.** Split your city into zones you actually use (for example, Lekki-Ajah, Ikeja-Maryland, Yaba-Surulere) and give each rider a zone per run, so one rider isn't crossing the city twice.
+- **Set dispatch times.** Fixed run times, such as 10am and 2pm, let you promise customers a delivery window and let riders plan their day.
+- **Cap the cash per run.** Decide the maximum pay-on-delivery cash a rider should carry at once. When a run would exceed it, split it or ask customers to pay by transfer before dispatch.
+- **Confirm before dispatch.** Only send pay-on-delivery orders that the customer has confirmed. Our guide to [WhatsApp order confirmations and delivery updates](/insights/whatsapp-order-confirmation-automation-nigeria) shows how to automate that confirmation and the messages customers receive.
+- **Hand over against the log.** When parcels leave, the rider and dispatcher check them against the rider's rows in the sheet. That moment, recorded with a time, is when responsibility passes to the rider.
+
+Each rider then gets a run sheet: their deliveries in order, with addresses, landmarks, customer numbers and the amount to collect. It can be a filtered view of the sheet or a message generated from it, so nobody types it by hand.
+
+## Step 5: Prove every delivery
+
+"I delivered it" isn't proof. Agree what counts as proof of delivery and record it every time. Three methods work well for small businesses, and you can combine them.
+
+**A photo at the door.** The rider takes a photo of the parcel at the delivery point, or of the customer receiving it if they agree. Uploading it through a form keeps it attached to the right order.
+
+**A delivery code.** Send the customer a short code when the order goes out for delivery. The rider enters it when they hand over the parcel. A correct code means the customer, or someone they trusted with the code, received it. This is especially useful for high-value items.
+
+**A status update with a time.** The rider marks each delivery as delivered, failed or returned the moment it happens, with a reason for failures ("customer not available", "wrong address", "customer refused").
+
+The easiest way to make this happen is to give riders a short form per delivery, or a simple app built on your sheet. Google's AppSheet can turn a Google Sheet into a phone app with photo capture, and you can test an app with up to 10 users free while you build it. Deploying it to your team for business use needs a paid plan ([AppSheet help](https://support.google.com/appsheet/answer/10104499)). Dedicated delivery-management software does the same job with more features. Compare a few on price, offline use and whether the rider app works well on low-cost Android phones.
+
+## Step 6: Handle pay-on-delivery cash properly
+
+Pay on delivery is still part of how Nigerians shop. Back in 2019, Jumia told SupplyChainBrain that up to 75% of its business in Africa was pay on delivery ([SupplyChainBrain](https://www.supplychainbrain.com/articles/30250-amazon-of-africa-van-drivers-battle-hardships-on-lagos-streets)). That figure is old and covers a large marketplace, not small businesses, but cash collection is clearly still a big part of rider work. It's also where most shortages and disputes come from.
+
+Here's how to reduce the risk:
+
+**Prefer transfers at the door.** Ask pay-on-delivery customers to transfer when the parcel arrives, rather than pay cash. Better still, give each order its own account number so the payment confirms itself. Our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how dedicated virtual accounts and payment webhooks work, and why riders shouldn't accept screenshots or SMS alerts as proof.
+
+**Never let transfers go to a rider's personal account.** Every transfer goes to the business, every time. Write it into the rider agreement.
+
+**Record cash at the moment of collection.** When a rider collects cash, they record the amount against the order straight away, on the form or app. At the end of the run, what they hand over should match the total on their rows.
+
+**Remit the same day.** Agree that cash is paid in or deposited before the rider goes home, or by a fixed time the next morning at the latest. The longer cash stays with a rider, the more likely a genuine mistake becomes a dispute.
+
+**Reconcile daily, by rider.** Compare expected collections with cash received and confirmed transfers, rider by rider. A ₦500 gap found on the day is easy to explain. A ₦25,000 gap found at month end isn't. The same habit of a daily check by formula is the core of our guide to [automating daily sales reports](/insights/automate-daily-sales-reports-nigeria).
+
+## Step 7: Track riders without crossing the line
+
+Knowing where riders are helps you answer customers, spot delays and respond quickly when something goes wrong. It also means collecting location data about a person, which the Nigeria Data Protection Act 2023 covers.
+
+Lawyers at DLA Piper Africa, writing in June 2025 about workplace monitoring under the Act and the Nigeria Data Protection Commission's [General Application and Implementation Directive](https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf), said legitimate interest is usually the most relevant lawful basis for monitoring staff, but that it has to be balanced against employees' privacy rights. They also said monitoring should be limited to what's necessary for its purpose, that employees must be told about it clearly, and that organisations should assess the privacy impact before introducing new monitoring systems ([DLA Piper Africa](https://www.dlapiperafrica.com/en/nigeria/insights/2025/workplace_surveillance_and_employee_rights)). This isn't legal advice, but in practice that points to a few rules:
+
+- **Track during delivery runs only.** Not on days off, not after hours.
+- **Tell riders in writing** what you track, why, who can see it and how long you keep it.
+- **Use location for the job.** Customer updates, delays and safety, not to judge riders on every stop.
+- **Keep it for a short, set period**, then delete it.
+
+The simplest option needs no new software. WhatsApp's Live Location lets a rider share their location in a chat for 15 minutes, 1 hour or 8 hours, and they can stop sharing at any time ([TechRadar](https://www.techradar.com/how-to/how-to-share-location-on-whatsapp)). Sharing it with a dispatch group at the start of each run is enough for many small teams. Delivery-management apps offer continuous tracking and customer tracking links if you need more.
+
+## Step 8: Measure rider performance fairly
+
+Once every delivery is logged, you can manage by numbers instead of impressions. Track these weekly, by rider and by zone:
+
+- **On-time delivery rate:** deliveries completed within the promised window.
+- **Failed-delivery rate, with reasons:** separate rider-caused failures (late, didn't call ahead) from customer-caused ones (not available, refused).
+- **Cash variance:** expected collections minus amount remitted. This should be zero most days.
+- **Deliveries per run and per day:** helps you plan how many riders you need.
+- **Customer complaints about delivery.**
+
+Share each rider's numbers with them. Riders who are doing well deserve to see it, and it makes conversations about problems factual rather than personal. If your failed-delivery rate is high across all riders, the problem is probably upstream: unconfirmed orders, vague addresses or unrealistic promises.
+
+## Where automation and AI help
+
+Once the log exists, a lot of the routine work can run on its own. Typical automations for a small delivery operation include:
+
+- Creating a delivery row automatically when an order is paid or confirmed.
+- Sending each rider their run sheet when the dispatcher assigns a batch.
+- Sending the customer the rider's name and delivery code when the status changes to "out for delivery".
+- Alerting the dispatcher when a delivery has been "out for delivery" for longer than your promised window.
+- Creating a reschedule task when a rider marks a delivery as failed.
+- Producing an end-of-day summary per rider: deliveries, failures, cash expected and cash remitted.
+
+No-code tools such as Zapier, Make and n8n can connect your store, sheet, payment provider and WhatsApp provider to do this. Our comparison of [Zapier, Make and n8n for Nigerian businesses](/insights/zapier-vs-make-vs-n8n-nigeria) explains how to choose.
+
+AI is useful in smaller, specific ways: turning the day's failed-delivery notes into a short summary of patterns, drafting a polite reschedule message for a person to check before it's sent, or cleaning up messy addresses typed by customers into a consistent format. Keep decisions about riders, such as discipline or deductions, with a person. AI shouldn't be the one deciding whether a rider owes you money.
+
+## An illustrative example: a Yaba food and pastry business
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A food and pastry business in Yaba has four riders and delivers 40 to 60 orders a day across Lagos Mainland and the Island. About half are pay on delivery. Before changing anything, the owner spends every evening matching cash to orders and answering customers who want to know where their food is.
+
+With a simple system:
+
+1. Every paid or confirmed order becomes a row in the delivery log. Pay-on-delivery orders get a dedicated account number for transfer at the door.
+2. The dispatcher assigns orders by zone for fixed runs at 11am, 1pm and 4pm. Each rider gets their run sheet on WhatsApp, generated from the log.
+3. Riders share Live Location with the dispatch group for each run, under a written policy they've signed.
+4. At each drop-off, the rider enters the customer's delivery code and records any cash on a short form. Transfers to the order's account confirm themselves.
+5. Before going home, each rider hands over cash. The sheet shows expected cash, cash received and any gap, rider by rider.
+6. Every Monday, the owner reviews on-time rates, failures by reason and cash variance, and shares each rider's figures with them.
+
+The owner's evenings now go on the handful of exceptions the system flags, not on reconstructing the whole day.
+
+## Mistakes to avoid
+
+- **Managing by phone calls.** If it isn't in the log, it didn't happen. Calls are for exceptions.
+- **No written terms.** Pay, costs, shortages and losses should all be agreed before the first run.
+- **Letting cash pile up.** Same-day remittance and daily reconciliation prevent most disputes.
+- **Accepting screenshots as payment proof.** Confirm transfers through your bank or payment provider, not a picture.
+- **Tracking everything, all the time.** Track what you need, tell riders, and delete it on schedule.
+- **Blaming riders for upstream problems.** Unconfirmed orders and vague addresses cause failed deliveries before the rider leaves.
+- **Automating a messy process.** Get the log and the rules right first, then automate them.
+
+## Frequently asked questions
+
+### How do I stop dispatch riders from running away with goods?
+
+You can't remove the risk completely, but you can reduce it a lot. Vet riders properly, including ID, address and a guarantor, keep a record of every parcel handed over, use delivery codes for valuable items, cap the value and cash a rider carries per run, share location during runs, and remit cash daily. For very high-value items, consider a logistics partner with insurance cover or require payment before dispatch.
+
+### Should I hire my own dispatch riders or use a logistics company?
+
+Your own riders make sense when you have steady daily volume in one city and want control over customer experience. A logistics company suits uneven volume, wider coverage or interstate orders. Many small businesses use both: their own riders for core areas and a partner for everything else.
+
+### How do I track my dispatch riders?
+
+The simplest option is WhatsApp Live Location shared with a dispatch group during each run. Delivery-management apps offer continuous tracking, customer tracking links and proof of delivery. Whichever you use, tell riders in writing what you track and why, track only during working runs and keep the data for a limited time.
+
+### How should dispatch riders remit pay-on-delivery cash?
+
+Ideally, customers pay by transfer to a business account at the door, so there's less cash to remit. For cash, riders should record each collection against the order immediately and hand over or deposit the total the same day. Reconcile expected and received amounts rider by rider every day.
+
+### What should a dispatch rider agreement include?
+
+Identity and guarantor details, pay structure, who pays for fuel, data and repairs, working hours, how cash and transfers are handled, what counts as proof of delivery, how losses and shortages are investigated, and how location data is used. If riders are employees, take advice on employment law before including deductions.
+
+### Do I need software to manage dispatch riders?
+
+Not to start. A Google Sheet and a short form for riders cover most needs for a small team. Move to an app or delivery-management software when volume, the number of riders or the need for customer tracking links makes the sheet hard to manage.
+
+## Where to start
+
+Start with the log. For the next week, make sure every delivery has a row before it leaves, with the rider, amount to collect and final status filled in. Then add same-day cash reconciliation by rider. Those two habits alone will show you where deliveries fail and where money goes missing. After that, add proof of delivery, written tracking rules and the automations that save your dispatcher the most typing.
+
+**Want to build this system yourself?** In [Business Automation Fundamentals](/academy#interest) at TechieBreed Academy, you learn to spot repetitive work like rider run sheets, delivery updates and cash reconciliation, and automate it step by step. It's four weeks of live weekend sessions, with weekday practice on your own business. Register your interest on the [Academy page](/academy#interest), or enrol on the [student hub](https://academy.techiebreed.org).
+
+**Prefer to have it set up for you?** TechieBreed designs and builds [delivery and operations workflows](/what-we-do#automation) that connect your orders, riders, payments and customer messages, and [reporting](/what-we-do#data) that shows performance by rider and zone. If you're not sure where your delivery process is leaking time or money, start with an [AI Operations Audit](/contact#audit).
