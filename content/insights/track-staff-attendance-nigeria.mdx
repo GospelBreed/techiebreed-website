@@ -1,0 +1,226 @@
+---
+title: >-
+  How to Track Staff Attendance in Nigeria: Clock-Ins, Lateness, Overtime and
+  Payroll
+summary: >-
+  How to track staff attendance in Nigeria: write an attendance policy, pick a
+  clock-in method that fits, avoid unlawful lateness fines, handle biometric
+  data under the NDPA and send clean hours to payroll.
+date: '2026-12-14'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+Most small businesses in Nigeria track attendance the same way: a register book by the door, a WhatsApp message saying "I'm on my way, traffic is crazy", and a manager who remembers roughly who came late this month. It works until payroll day. Then someone disputes a deduction, a supervisor swears a staff member was absent on a day the book says otherwise, and nobody can prove anything.
+
+This guide shows you how to track staff attendance in Nigeria properly: the policy to write first, the clock-in method that fits your business, the legal lines you shouldn't cross (lateness fines and biometric data are the big two), and a low-cost system in Google Forms and Sheets that flags lateness, alerts you to no-shows and hands clean hours to payroll.
+
+## What attendance tracking looks like when it's broken
+
+You'll recognise at least some of these:
+
+- **Buddy signing.** One person signs the book for a colleague who's still in Ojota traffic.
+- **Records that don't add up.** The register says 8:00 for everyone, because people write the time they were meant to arrive.
+- **Absence reported in five places.** One person calls, another sends a WhatsApp to the supervisor, a third tells a colleague. HR finds out at month end.
+- **Overtime nobody approved.** Staff stay late, claim overtime, and there's no record of who asked them to.
+- **Payroll built from memory.** Someone types attendance into the payroll sheet by hand, so mistakes and arguments follow.
+
+The fix isn't a better notebook. It's a simple system where each clock-in is recorded once, with a time the person can't edit, and where the totals flow to payroll without retyping.
+
+## Step 1: Write a one-page attendance policy before you choose any tool
+
+Software can't enforce a rule you haven't written. Before you pick an app or a device, agree these points in writing and share them with your team:
+
+1. **Normal working hours.** Section 13 of the Labour Act leaves normal hours to be fixed by mutual agreement, collective bargaining or an industrial wages board. In a small business that usually means the employment contract. Write the start time, the finish time and the working days.
+2. **Breaks and rest.** Under the same section, a worker on duty for six hours or more in a day is entitled to rest intervals totalling at least one hour, and to at least 24 consecutive hours of rest every seven days. Your rota and your tracker should reflect both.
+3. **What counts as late.** Pick a grace period (for example, 15 minutes) and state it. Be realistic about Lagos and Abuja traffic, but be consistent.
+4. **How absence is reported.** One channel, one person, one deadline. For example: "Message your supervisor on WhatsApp before 7:30am. The supervisor logs it in the attendance sheet."
+5. **Overtime.** Overtime is approved in advance by a named person, or it isn't overtime. Write how it's paid or compensated.
+6. **Remote and field staff.** How do sales reps, riders or staff working from home clock in?
+7. **What happens to the data.** Who can see attendance records, how long you keep them, and that staff can ask to see their own.
+8. **Consequences.** Warnings, coaching conversations, and how persistent lateness feeds into performance reviews. Read the next section before you write "fines".
+
+If you use AI to draft this policy, give it your actual hours, branches and roles, then have a person read every line. AI tools often produce generic policies that assume UK or US law.
+
+## The lateness fine trap: what section 5 of the Labour Act says
+
+Many Nigerian businesses run a "₦500 for every late day" rule. Under the Labour Act, that's a problem. Section 5(1) says that, except where the Act or another law expressly allows it, an employer must not make any deduction from a worker's wages for or in respect of fines, or make an agreement with a worker to do so. A staff member signing a policy that allows lateness fines doesn't make the fine lawful.
+
+There's one narrow exception: with the prior written consent of an authorised labour officer, an employer may make a reasonable deduction for injury or loss caused by the worker's wilful misconduct or neglect. Lateness doesn't fit that. Section 5 also caps the total of all permitted deductions at one-third of a worker's wages in any month.
+
+Two practical points:
+
+- The Labour Act protects "workers" as the Act defines them (broadly manual and clerical staff). Senior and executive staff are usually governed by their contracts instead, so check how each role is classified.
+- Not paying someone for a day they agreed was unpaid leave is a different question from fining them for arriving late. If you plan to link attendance to pay in any way, speak to an employment lawyer first.
+
+Your attendance system should still record lateness accurately. Use it for honest conversations, rota changes and performance reviews, not for automatic deductions.
+
+## Step 2: Choose a clock-in method that fits your business
+
+There's no single best attendance method. The right one depends on how many people you have, whether they work in one place, and how much you're willing to spend and manage.
+
+| Method | Best for | Watch out for |
+|---|---|---|
+| Paper register | One small site, very short term | Buddy signing, made-up times, retyping into payroll |
+| Google Form with a QR code at the door | Up to about 20 staff on one or two sites, tight budget | No location check by default; a photo of the QR code can be used from anywhere |
+| Time-clock app (for example Jibble or Connecteam) | Shops, branches, field teams, remote staff | Needs smartphones and data; check which features sit on the free plan |
+| Fingerprint or face device at the entrance | Factories, warehouses, schools, larger single sites | Biometric data is sensitive under the NDPA; devices need power and maintenance |
+| HR and payroll suite with attendance (for example SeamlessHR) | Growing companies that want attendance, leave and payroll in one system | Cost, set-up time, and paying for features you may not use yet |
+
+A few notes on the apps, checked this month (plans change, so check again before you commit):
+
+- **Jibble** advertises a free plan for unlimited users, with mobile and web clock-ins. Review sites list face recognition, GPS and kiosk mode on the free plan, with limits on locations and geofences and more advanced features on paid tiers.
+- **Connecteam** offers a free Small Business Plan for up to 10 users (active and archived users both count), with its time clock included.
+- **Some fingerprint machines** sold on Jumia export reports to Excel through a USB flash drive. That's better than paper, but someone still has to collect the file and move the data, so plan that step.
+
+If you're under about 20 people and mostly in one place, start with the Google Form system below. It costs nothing, teaches you what you actually need, and you can move to an app later without changing your policy.
+
+## Step 3: Treat biometric data as sensitive (because the NDPA does)
+
+Fingerprint and face clock-ins solve buddy signing, but they come with legal duties. The Nigeria Data Protection Act 2023 defines sensitive personal data to include genetic and biometric data used to uniquely identify a person. Section 30 restricts the processing of sensitive personal data to specific conditions, and consent is the one most small businesses will rely on. Section 28 requires a data protection impact assessment before processing that's likely to pose a high risk to people's rights.
+
+In practice:
+
+- **Offer an alternative.** If staff can't realistically say no to a fingerprint scanner, their consent is weak. A PIN, QR code or supervisor sign-in for anyone who objects makes consent more genuine.
+- **Tell people what you collect and why.** Put it in the attendance policy and a short privacy notice: what's captured, who sees it, where it's stored and for how long.
+- **Keep only what you need.** For attendance you need a name, a time and a place. You don't need continuous location tracking or photos kept forever.
+- **Delete templates when people leave.** Add "remove biometric record" to your offboarding checklist.
+- **Do the impact assessment.** Even a two-page DPIA that lists the risks and your safeguards is far better than none.
+
+The same thinking applies to GPS. Capturing location at the moment someone clocks in is proportionate. Tracking a person's phone all day, or outside working hours, is much harder to justify. Our guide to [managing dispatch riders](/insights/manage-dispatch-riders-small-business-nigeria) covers location tracking for field staff in more detail.
+
+This isn't legal advice. If you're processing biometric data for many staff, talk to a data protection professional.
+
+## Step 4: Build a low-cost attendance system in Google Forms and Sheets
+
+This set-up works for a shop, clinic, school office or small team. It takes an afternoon to build.
+
+### Create the clock-in form
+
+Create a Google Form with four questions:
+
+1. **Name**: a dropdown list of staff (not a text box, so spellings stay consistent).
+2. **Clocking in or out?**: two options, "In" and "Out".
+3. **Location or branch**: a dropdown if you have more than one site.
+4. **Note**: optional, for "came straight from client visit" and similar.
+
+In the form settings, turn on "Collect email addresses" and restrict responses to your Google Workspace domain if you have one. That ties each response to an account and stops casual faking. Link the form to a new Google Sheet. Google records the timestamp of every response automatically, and staff can't change it.
+
+Print the form's QR code and put it at the entrance. Staff scan it on arrival and departure. Because Google Forms doesn't check location, add a light control: a supervisor spot-checks a few clock-ins each week, or you replace the QR code with a new form link every month.
+
+### Add helper columns to the responses sheet
+
+Your responses tab will have Timestamp in column A, Name in B, In/Out in C, Branch in D and Note in E. Add two helper columns that fill themselves for every new response. In F1:
+
+`={"Date";ARRAYFORMULA(IF(A2:A="","",INT(A2:A)))}`
+
+In G1:
+
+`={"Time";ARRAYFORMULA(IF(A2:A="","",MOD(A2:A,1)))}`
+
+Format column F as a date and column G as a time.
+
+### Build a daily summary tab
+
+Create a tab called **Daily** with one row per staff member per working day: Name in column A, Date in column B. Then:
+
+- **First clock-in (C2):** `=MINIFS(Responses!G:G,Responses!B:B,A2,Responses!F:F,B2,Responses!C:C,"In")`
+- **Last clock-out (D2):** `=MAXIFS(Responses!G:G,Responses!B:B,A2,Responses!F:F,B2,Responses!C:C,"Out")`
+- **Status (E2):** `=IF(C2=0,"No clock-in",IF(C2>TIME(8,15,0),"Late","On time"))`
+- **Hours on site (F2):** `=IF(OR(C2=0,D2=0),"Check",ROUND((D2-C2)*24,2))`
+
+Replace the sheet tab name if yours isn't called "Responses", and change `TIME(8,15,0)` to your start time plus grace period. Format C and D as times. If you have more than one shift, add a "Start time" column per person and compare against that instead.
+
+### Automate the alerts
+
+The sheet is now your single record. Next, make it tell you things instead of waiting for someone to look:
+
+- **No-show alert.** At 9:00 each working day, send the manager a list of anyone with "No clock-in". You can do this with a short Google Apps Script on a time-driven trigger, or with a scheduled scenario in Make or Zapier that reads the Daily tab and sends an email or WhatsApp message. Our [Zapier vs Make vs n8n guide](/insights/zapier-vs-make-vs-n8n-nigeria) compares the options for Nigerian businesses.
+- **Missing clock-out.** At closing time, flag anyone who clocked in but not out, so it's fixed the same day rather than argued about at month end.
+- **Weekly summary.** Every Friday, send each supervisor a table of lateness, absences and hours for their team. If you already send a [daily sales report automatically](/insights/automate-daily-sales-reports-nigeria), this uses the same pattern.
+
+### Where AI helps, and where it shouldn't decide
+
+AI is useful for the weekly summary. Paste the week's Daily tab (without personal phone numbers or anything you don't need) into your AI assistant and ask for a plain-English summary: who was late more than twice, which branch had the most absences, whether Monday lateness is a pattern. It can also help you draft the policy and the staff announcement.
+
+Don't let AI or an automation make disciplinary decisions on its own. The NDPA gives people the right not to be subject to decisions based solely on automated processing, and it's bad management anyway. A traffic jam on Third Mainland Bridge, a sick child or a power cut that killed someone's phone all look the same in a spreadsheet. A person should review every case before it becomes a warning. Our guide to [implementing AI in a small business](/insights/implement-ai-small-business-nigeria) covers writing a simple AI policy for your team.
+
+## Step 5: Send clean hours to payroll
+
+Attendance data earns its keep at month end. Once a month, create a **Payroll** tab that totals, per person:
+
+- days present, days absent (and whether each absence was approved leave)
+- approved overtime hours, taken from an overtime approval log, not from late clock-outs alone
+- any weekly rest day worked: section 13(7) of the Labour Act says that where weekly rest is reduced, the employer gives corresponding time off within 14 days or pays overtime rates instead.
+
+Lock the Payroll tab after review, and send it to whoever runs payroll. If you've followed our guide to [automating payroll in Nigeria](/insights/automate-payroll-nigeria), this tab becomes the attendance input to that system, and nobody types attendance figures by hand again. New starters should be added to the staff dropdown as part of your [employee onboarding checklist](/insights/automate-employee-onboarding-nigeria), and removed when they leave.
+
+## Remote, hybrid and field staff
+
+For staff who don't start at your premises:
+
+- **Sales reps and field staff:** use an app that records location at clock-in only, and allow a "first visit" clock-in at a client site.
+- **Remote staff:** attendance matters less than output. A simple daily check-in form ("What are you working on today?") plus agreed response times for customer channels like WhatsApp or the shop inbox is usually more useful than a clock.
+- **Staff who handle customer messages:** if someone covers your WhatsApp Business line from 8am, attendance is also a customer-service issue. The same alert that catches a no-show can reassign the inbox so enquiries from your ads don't go unanswered.
+
+## A real example: Gombe State's biometric attendance system
+
+A March 2024 best-practice case study on Gombe State's civil service, published with the support of the Nigeria Governors' Forum, describes how the state installed fingerprint and facial recognition machines at health facilities, linked to a central database tied to the payroll. The pilot started in Yamaltu Deba LGA in 2020 and was later extended across public institutions.
+
+The case study reports that about 60,000 state personnel were verified and captured, and about 500 ghost workers were identified and stopped. It's just as candid about the problems, and those are the lessons for any business:
+
+- **Too few machines.** Clustering several facilities around one device meant staff had to travel to sign in. It was resolved by putting a machine at each location.
+- **Errors hit pay.** Some staff on approved leave had salaries suspended because of system inaccuracies.
+- **No grievance process.** The study notes weak change management and no grievance redress mechanism.
+
+The scale is different from a 15-person business, but the lessons transfer. Make clock-in easy where people actually work, reconcile approved leave before anything touches pay, and give staff a simple way to dispute a record.
+
+## Mistakes to avoid
+
+- **Buying a device before writing the policy.** The machine records times. It doesn't decide what "late" means.
+- **Automatic lateness fines.** See section 5 above.
+- **Collecting fingerprints with no alternative and no notice.** That's a weak consent position under the NDPA.
+- **Tracking location all day.** Location at clock-in is usually enough.
+- **No way to correct mistakes.** Phones die and networks fail. Give staff a named person and a same-day deadline for corrections, and log every change.
+- **Leaving attendance in a silo.** If the data doesn't reach payroll and rotas, you've just built a more expensive register book.
+
+## Frequently asked questions
+
+### Is it legal to deduct money from salary for lateness in Nigeria?
+
+For workers covered by the Labour Act, section 5(1) prohibits deductions from wages for fines, and an agreement with the worker doesn't change that. The only exception in that subsection needs the prior written consent of an authorised labour officer and is limited to loss or injury caused by wilful misconduct or neglect. Manage lateness through conversations, warnings and performance reviews, and take legal advice before linking attendance to pay.
+
+### Is biometric attendance legal in Nigeria?
+
+Yes, but biometric data used to identify someone is sensitive personal data under the NDPA 2023, so you need a lawful condition (usually consent), a clear privacy notice, proper security and, where the risk is high, a data protection impact assessment. Offering a non-biometric option makes consent more meaningful.
+
+### What is the best free attendance app for a small business in Nigeria?
+
+It depends on team size and how you work. Jibble advertises a free plan for unlimited users, and Connecteam's Small Business Plan is free for up to 10 users. Check what's on the free plan before you roll it out, and make sure it exports data in a format your payroll process can use.
+
+### Can I track staff attendance with Google Forms?
+
+Yes. Google Forms timestamps every response automatically, and a linked Google Sheet can calculate lateness, hours and absences with formulas. It doesn't check location, so add spot checks or change the form link periodically.
+
+### Do I have to tell staff I'm tracking their attendance?
+
+Yes. Put it in your attendance policy and privacy notice: what you record, why, who sees it and how long you keep it. The NDPA expects people to be told how their personal data is used, and transparency also prevents disputes.
+
+## Learn to build it yourself, or have it built for you
+
+If you'd like to build this yourself, the [No-Code & Low-Code Automation](/academy#interest) programme at TechieBreed Academy is a good fit. Over four weeks of weekend live sessions and weekday practice on your own business, you build working tools like the form, the summary sheet and the scheduled alerts in this guide, without writing code. [Register your interest](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+If you'd rather have it done for you, with attendance connected to your rota, leave and payroll and with the alerts and data protection handled, that's the kind of [workflow automation](/what-we-do#automation) and [systems integration](/what-we-do#integrations) TechieBreed builds. Start with an [AI Operations Audit](/contact#audit) and we'll map how attendance moves through your business today.
+
+## Sources
+
+- [Labour Act, section 5 (deductions)](https://jurist.ng/labour_act/sec-5), jurist.ng
+- [Labour Act, section 13 (hours of work and overtime)](https://jurist.ng/labour_act/sec-13), jurist.ng
+- [Nigeria's New Data Protection Act, Explained](https://fpf.org/blog/nigerias-new-data-protection-act-explained/), Future of Privacy Forum
+- [Deloitte International Employment Law Guide: Nigeria](https://www.deloitte.com/global/en/services/legal/analysis/international-employment-law-guide/international-employment-law-guide-nigeria.html)
+- [Gombe State HR biometric case study (March 2024)](https://ngfrepository.org.ng:8443/bitstream/123456789/6420/1/Final_HRBiometric%20.pdf), Nigeria Governors' Forum repository
+- [Jibble plans](https://www.jibble.io/upgrade-plans) and [Connecteam Small Business Plan](https://help.connecteam.com/en/articles/6410944-the-small-business-plan)
