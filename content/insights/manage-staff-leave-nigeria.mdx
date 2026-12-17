@@ -1,0 +1,211 @@
+---
+title: >-
+  How to Manage Staff Leave in Nigeria: Leave Policy, Requests, Approvals and
+  Balances on Autopilot
+summary: >-
+  How to manage staff leave in Nigeria: what the Labour Act requires, a one-page
+  leave policy, one request form, a Google Sheets tracker that counts working
+  days, automatic approvals and balances, and leave that flows into attendance
+  and payroll.
+date: '2026-12-17'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+In most small Nigerian businesses, leave is managed by memory. A staff member mentions in the morning meeting that they'll be away "sometime in December", the owner says "no problem", and nobody writes it down. Then two people from the same shop are off in the same week, nobody can say how many days the cashier has left, and a payroll officer docks someone's salary for an absence that had, in fact, been approved.
+
+None of that is a people problem. It's a missing system. This guide shows how to manage staff leave in Nigeria properly: what the law actually requires, how to write a one-page leave policy, and how to build a low-cost setup where requests, approvals, balances, the team calendar and payroll all stay in step without anyone chasing paper forms.
+
+*This is practical guidance, not legal advice. Employment terms vary by contract and sector, so take advice for your situation.*
+
+## What Nigerian law says about leave
+
+Start with the rules, because your policy can be more generous than the law but never less.
+
+**Who the Labour Act covers.** The Labour Act applies to people it defines as "workers", which [excludes staff in administrative, executive, technical or professional roles](https://businessday.ng/?p=692008) under section 91. For those staff, leave depends on their contract. In practice, many employers simply apply one policy to everyone, and Nigerian practice guides note that the National Industrial Court [often treats the Act's provisions as a benchmark](https://practiceguides.chambers.com/practice-guides/employment-2025/nigeria/trends-and-developments) anyway.
+
+**Annual leave (section 18).** Under [section 18 of the Labour Act](https://jurist.ng/labour_act/sec-18), a worker is entitled to at least six working days of paid holiday after twelve months of continuous service, or at least twelve working days for workers under sixteen, including apprentices. Three details matter for your system:
+
+- Leave can be **deferred by agreement**, but the earning period can't stretch beyond **twenty-four months** of continuous service.
+- It is **unlawful to pay wages instead of the holiday** while the worker is still employed. "Sell your leave back to us" arrangements are a problem.
+- A worker who leaves after **six to twelve months** is due a **pro-rata payment** for the leave earned.
+
+**Sick leave (section 16).** A worker can be paid for up to **twelve working days** a year of absence due to temporary illness **certified by a registered medical practitioner**, and the employer may ask the worker to see a doctor it nominates ([Labour Act sections 13–20](https://www.lawglobalhub.com/?p=4459)). Note: working days, not calendar days, and a certificate is part of the rule.
+
+**Maternity leave (section 54).** [Section 54](https://jurist.ng/labour_act/sec-54) gives a woman the right to leave work on a medical certificate that her confinement will probably take place within six weeks, bars her from working for six weeks after the birth, and requires at least **50% of her wages** during that absence if she has six months' continuous service. Nursing mothers are allowed half an hour twice a day to nurse. The six weeks before and six weeks after the birth make up the twelve weeks most guides quote. Many employers pay more; the law sets the floor.
+
+**Paternity leave.** There is [no statutory paternity leave for the private sector](https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2024/employee-leave-frequently-asked-questions.html). Federal civil servants get 14 days. Private employers decide for themselves, so if you offer it, write it into the policy.
+
+**Public holidays.** These are declared by the Federal Government, sometimes at short notice, and public holidays that fall during annual leave [don't count against the leave](https://practiceguides.chambers.com/practice-guides/employment-2025/nigeria/trends-and-developments). Your system needs a holiday list you can update in a minute.
+
+Two more things worth knowing: the Labour Standards Bill and other amendments to the Labour Act have been under discussion for years but, as of December 2026, the Labour Act is still the law to follow. And sick notes are health information, which is [sensitive personal data under the Nigeria Data Protection Act](https://www.legal500.com/intelligence/nigeria/privacy/privacy-digest-june-2025). We'll come back to that.
+
+## Why leave goes wrong in small businesses
+
+The common failures are predictable:
+
+- **Requests are verbal or buried in WhatsApp.** Nobody can prove what was approved or when.
+- **Balances live in someone's head.** Staff argue about how many days they have left, and the owner can't check.
+- **No one sees the whole team.** Two of three cashiers get approved for the same week because different managers said yes.
+- **Leave never reaches payroll or attendance.** Approved leave gets recorded as absence, or unapproved absence gets paid.
+- **Sick notes get passed around.** A photo of a medical report sits in a group chat for months.
+
+A real public example shows how costly the last two can be. A [March 2024 case study by the Nigeria Governors' Forum](https://ngfrepository.org.ng:8443/bitstream/123456789/6420/1/Final_HRBiometric%20.pdf) on Gombe State's biometric attendance system for health workers lists, among its lessons, "salary suspension for staff on approved leave due to system inaccuracies", and separately notes that some trainees had "extended their leave without proper authorization" until the system flagged them. Attendance and pay were connected; leave records weren't connected tightly enough. That's exactly the gap a small business should close from day one.
+
+## Step 1: Write a one-page leave policy
+
+Before any tool, put the rules on one page. Cover:
+
+1. **Leave types you offer:** annual, sick, maternity, and any paternity, compassionate, study or unpaid leave.
+2. **Entitlements:** days per year for each type and each staff grade, at or above the legal minimum.
+3. **When it starts:** for example, annual leave earned after 12 months, as the Act sets out, or pro-rata from day one if you want to be more generous.
+4. **How to request:** through one form only, with notice periods (say, two weeks for annual leave, same day for sickness).
+5. **Who approves:** a named person per team, with a backup when they are away.
+6. **Blackout and cover rules:** for example, no more than one cashier off at a time, and limited annual leave in your busiest weeks.
+7. **Carry-over:** what happens to unused days, within the 24-month limit.
+8. **Sick leave evidence:** when a medical certificate is needed and who sees it.
+9. **Public holidays:** they don't count as leave days.
+
+Share it with staff, ask each person to acknowledge it, and store the signed copy with their staff record. If you've already built [an employee onboarding process](/insights/automate-employee-onboarding-nigeria), add the policy acknowledgement as one of its steps.
+
+## Step 2: Set up one request form
+
+Every request should come through one channel that records the same fields every time. A free Google Form works well:
+
+- Staff name (from a dropdown, so spellings don't vary)
+- Leave type
+- Start date and end date
+- Half day? (yes/no)
+- Reason (optional for annual leave)
+- Who will cover your work?
+- For sick leave: a note that the certificate goes to the HR contact directly, not into the form
+
+Put the form link on staff phones and in your WhatsApp staff group description. The rule is simple: if it didn't come through the form, it isn't a request.
+
+## Step 3: Build the leave tracker in Google Sheets
+
+The form feeds a Google Sheet. Add three more tabs:
+
+**Staff tab.** One row per person: name, team, approver's email, start date, annual entitlement and any carried-over days.
+
+**Holidays tab.** A single column of public holiday dates for the year. When the Federal Government declares a new holiday, add it here once and every calculation updates.
+
+**Requests tab (the form responses).** Add helper columns:
+
+- **Working days:** use `NETWORKDAYS.INTL(start, end, "0000011", Holidays!A:A)` for a Monday-to-Friday business. The seven digits run Monday to Sunday and a 1 marks a non-working day, so a shop that opens on Saturdays would use `"0000001"`. Public holidays in the Holidays tab drop out automatically.
+- **Status:** a dropdown with Pending, Approved, Declined and Cancelled.
+- **Decided by** and **Decided on**.
+
+**Balances tab.** For each person: entitlement plus carry-over, minus approved annual leave this year. A `SUMIFS` across the Requests tab (matching name, leave type "Annual", status "Approved" and the year) does it. Add a similar column for sick days used against the 12-day statutory allowance, so you can see when someone's paid sick leave is running out.
+
+Then protect the sheet. Staff never see it. Only HR and approvers can edit, and only the Status columns. Give each staff member their balance through a message instead (Step 5).
+
+## Step 4: Route approvals automatically
+
+This is the part that saves the owner from being a human switchboard.
+
+When a form arrives:
+
+1. **Look up the approver** for that staff member from the Staff tab.
+2. **Check the rules before a person sees it:** does the request exceed the balance? Does it fall in a blackout week? Is someone else from the same team already approved for any of those days? Flag clashes in a column so the approver can see them.
+3. **Notify the approver** by email (or a WhatsApp message through a tool your team already uses) with the dates, working days, current balance, any clash and a link to the row.
+4. **The approver sets the Status** to Approved or Declined.
+5. **The decision triggers the rest:** the staff member gets a message with the outcome and their new balance, and approved leave goes onto a shared Google Calendar called "Team leave", visible to managers.
+
+You can build this with Google Apps Script or with a no-code tool such as Make or Zapier. One technical detail catches people out with Apps Script: a *simple* on-edit trigger [can't send email](https://developers.google.com/apps-script/guides/triggers), because email needs authorisation, so set up an *installable* trigger instead. If you haven't picked an automation tool yet, our comparison of [Zapier, Make and n8n for Nigerian businesses](/insights/zapier-vs-make-vs-n8n-nigeria) covers costs and paying from Nigeria.
+
+Keep a person on every decision. Automation should gather the facts and flag conflicts, not approve or decline leave by itself. Leave decisions affect people's pay and family plans, and the NDPA gives individuals rights around decisions made solely by automated means (our guide to [implementing AI in a small business in Nigeria](/insights/implement-ai-small-business-nigeria) explains those rules), so a human approver is the safer design as well as the kinder one.
+
+## Step 5: Keep staff informed without extra admin
+
+Most leave questions are "how many days do I have left?" Answer them before they're asked:
+
+- **After every decision**, the staff member's message includes their remaining balance.
+- **On the first working day of each month**, an automatic message gives each person their balance, and reminds anyone close to losing carried-over days.
+- **A week before approved leave starts**, a reminder goes to the staff member and their cover person to agree a handover.
+- **The day before they return**, a short "welcome back on Monday" note goes out, and the approver gets a reminder to check in.
+
+A small AI step can help here, used carefully. Once a month, you can have an AI tool read the Requests tab (names removed or replaced with staff IDs) and draft a short summary for the owner: who is away next month, which teams are thin, and who hasn't taken any leave this year. A person reads and acts on it. Don't feed sick notes or medical details into AI tools at all.
+
+## Step 6: Connect leave to attendance and payroll
+
+This is the step that closes the gap the Gombe example exposed.
+
+- **Attendance:** if you track clock-ins, approved leave should show as "On leave", not "Absent". Have your attendance sheet look up the Requests tab for each person and date before marking an absence. Our guide to [tracking staff attendance in Nigeria](/insights/track-staff-attendance-nigeria) shows how to build the daily attendance tab this plugs into.
+- **Payroll:** each month, produce a short leave summary per person: annual days taken, sick days taken (against the 12-day paid limit), maternity leave and the pay rate that applies, and any unpaid leave. Feed it to whoever runs payroll before salaries are calculated. If you've followed our guide to [automating payroll in Nigeria](/insights/automate-payroll-nigeria), this becomes one more input on the payroll changes form.
+- **Exits:** when someone leaves after six to twelve months, flag the pro-rata payment section 18 requires so it doesn't get missed at final settlement.
+
+## Step 7: Handle sick notes and personal data properly
+
+Leave records hold personal data, and sick notes hold health data, which the NDPA treats as sensitive. Practical rules:
+
+- **Collect only what you need.** For most sick leave, you need the dates and confirmation that a valid certificate exists, not the diagnosis.
+- **Keep certificates out of the main tracker.** Store them in a restricted folder that only HR can open, and record "certificate received: yes" in the sheet.
+- **Never share medical details in group chats** or with the wider team. "Ada is off sick until Thursday" is enough.
+- **Set a retention period** in your policy and delete old certificates when it ends.
+- **Tell staff** in the policy how leave data is used, who sees it and how long it's kept.
+
+## Step 8: Plan around your busy seasons, marketing included
+
+Leave planning isn't only an HR task; it protects revenue. Look at the year ahead and mark the weeks when you can't afford gaps: Christmas and Easter for retailers, resumption for schools, month-end for anyone who invoices.
+
+Don't forget the people behind your marketing. If you run ads in December, someone has to answer the WhatsApp chats and Instagram DMs those ads produce, fast. Approving the only person who handles enquiries for the week your Christmas campaign peaks is a quiet way to waste an ad budget. Put a cover rule in the policy for customer-facing and sales roles, and make the automation flag clashes with your campaign calendar too.
+
+## An illustrative example
+
+*This is an illustrative walkthrough, not a TechieBreed client or a real result.*
+
+A pharmacy group in Ibadan has 14 staff across two branches, open Monday to Saturday. Requests used to arrive on WhatsApp and the owner approved them from memory.
+
+They write a one-page policy: 10 working days' annual leave after the first year (above the legal minimum), 12 days' paid sick leave with a certificate, 12 weeks' maternity at full pay, 5 days' paternity, and no more than one pharmacist off per branch at a time. A Google Form collects requests. The tracker uses `NETWORKDAYS.INTL` with `"0000001"` because Saturday is a working day. When a request arrives, the script checks the branch's pharmacist cover and emails the branch manager with any clash. Approved leave lands on a shared calendar, the attendance sheet reads it before marking anyone absent, and a monthly leave summary goes to the accountant before payroll.
+
+Nothing in that setup costs more than the Google account the business already has.
+
+## Mistakes to avoid
+
+- **Paying cash instead of leave** for staff who are still employed. Section 18 says that's unlawful.
+- **Counting public holidays or weekends as leave days.** Use working days and a holiday list.
+- **Calling 12 sick days "calendar days".** The Act says working days.
+- **Letting leave pile up indefinitely.** Deferral is by agreement and capped at 24 months of earning.
+- **Approving leave outside the system** "just this once". It breaks the balances for everyone.
+- **Automating the decision itself.** Let the system flag; let a person decide.
+- **Leaving payroll and attendance disconnected** from approved leave.
+- **Storing sick notes in WhatsApp or the main sheet.**
+
+## Frequently asked questions
+
+### How many days of annual leave is an employee entitled to in Nigeria?
+
+Under section 18 of the Labour Act, a worker gets at least six working days of paid annual leave after twelve months of continuous service, or at least twelve for workers under sixteen, including apprentices. Staff outside the Act's definition of "worker" get what their contract says. Many employers give more than the minimum.
+
+### Is sick leave paid in Nigeria?
+
+Yes, for up to twelve working days a year under section 16, if the illness is certified by a registered medical practitioner. Your contract or policy can give more.
+
+### Can an employer pay staff instead of letting them take leave?
+
+Not while the worker is still employed; section 18 makes that unlawful. Pay in place of leave is only allowed when employment ends with leave due.
+
+### Is paternity leave compulsory for private businesses?
+
+No. There is no statutory paternity leave for the private sector. Federal civil servants get 14 days, and some private employers offer paternity leave by policy.
+
+### Do I need software to manage leave?
+
+Not at first. For up to about 20 staff, a Google Form, a Google Sheet, a shared calendar and a few automated messages are enough. HR platforms used in Nigeria, such as SeamlessHR and Talstack (which [launched a Time Off module in August 2026](https://www.premiumtimesng.com/promoted/905710-talstack-expands-people-management-platform-with-new-time-off-module.html)), make sense when you have several approvers, branches or leave types, or want leave, attendance and payroll in one place. Whatever you choose, check it calculates working days and handles Nigerian public holidays.
+
+### Can AI approve leave requests?
+
+It shouldn't. Use automation and AI to collect requests, check balances, spot clashes and draft summaries, and keep a person on every approval.
+
+## Start with the form, then automate the rest
+
+Good leave management isn't complicated: a clear policy, one request form, a tracker that counts working days, automatic routing to a named approver, and records that flow into attendance and payroll. Build it in that order and you'll stop arguing about balances, stop two people disappearing in the same week, and stop paying, or docking, the wrong people.
+
+**Learn to build it yourself.** Mapping a messy process like leave, then automating it one step at a time, is exactly what you practise in **Business Automation Fundamentals** at TechieBreed Academy: four weeks of live weekend sessions and weekday practice on your own business, so you can build processes like this leave tracker for your own team while you learn. [Register your interest](/academy#interest), or enrol through the [Academy student hub](https://academy.techiebreed.org).
+
+**Or have it built and connected for you.** If leave, attendance and payroll sit in separate places today, TechieBreed can [design and build the workflow](/what-we-do#automation) and [connect it to the systems you already use](/what-we-do#integrations). Not sure where to start? Book an [AI Operations Audit](/contact#audit) and we'll map where your team's time is going.
