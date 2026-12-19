@@ -1,0 +1,185 @@
+---
+title: >-
+  How to Automate Staff Expense Claims and Reimbursements in Nigeria: Receipts,
+  Approvals, Petty Cash and Payouts
+summary: >-
+  How to automate staff expense claims and reimbursements in Nigeria: a one-page
+  policy, receipts that meet the Nigeria Tax Act 2025, one claim form and log,
+  automatic approvals and reminders, batch payouts and petty cash in the same
+  system.
+date: '2026-12-19'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+A driver buys diesel for the generator. A sales rep pays for a client lunch. Someone in the office runs to the market for printer ink. They all paid with their own money, and now they want it back.
+
+In most small Nigerian businesses, that is where things go wrong. Receipts arrive as blurry WhatsApp photos, or not at all. The request sits in the owner's chat between fifty other messages. Accounts pays it two weeks later, or pays it twice. At month end nobody can say what the business spent on fuel, transport or entertainment, and the accountant asks for documents that were never kept.
+
+This guide shows how to fix that: write simple rules, capture every claim the same way, let approvals and payouts run on a schedule, and keep the records your accountant and the tax authority expect. You can build most of it with tools you already have.
+
+## What a good expense claim system does
+
+Before choosing any tool, be clear about the job. A working system should:
+
+- give staff one place to submit a claim, with the receipt attached
+- check the claim against your rules before a person looks at it
+- send it to the right approver, and chase them if they sit on it
+- pay approved claims on a fixed day, without retyping bank details
+- record what was paid, when, and why, so month-end takes minutes
+
+Automation handles the moving and checking. People still decide what is reasonable. That split is what makes the system trustworthy.
+
+## Step 1: Write a one-page expense policy
+
+Automation can only enforce rules that exist. Most of the disputes in small teams come from things nobody wrote down. Your policy can fit on one page:
+
+- **What can be claimed.** For example: transport for client visits, fuel for company vehicles or generators, approved client entertainment, small office purchases, data bundles for field staff.
+- **What cannot.** Personal travel, fines, alcohol unless approved, anything bought for yourself.
+- **Limits.** A cap per category (say, a daily transport limit) and a level above which a claim needs pre-approval before the money is spent.
+- **Evidence.** A receipt or invoice for every claim. For genuine no-receipt spending, such as a keke fare or a market purchase, allow a short written declaration with a low cap and a photo where possible.
+- **Deadline.** Claims submitted within, say, 14 days of spending, so nothing turns up three months later.
+- **Who approves.** Line manager up to one amount, owner or finance above it. Nobody approves their own claim.
+- **When you pay.** One or two fixed payout days a month, so staff know when to expect their money.
+
+Share it with staff, get them to acknowledge it, and keep it with your other HR documents. If you already have a staff handbook from [onboarding](/insights/automate-employee-onboarding-nigeria), add it there.
+
+## Step 2: Understand why receipts matter for tax
+
+Receipts are not just for internal control. Two points from the Nigeria Tax Act 2025, which took effect on 1 January 2026, are worth knowing:
+
+- **Deductibility.** Section 20(1) allows a business to deduct expenses that are "wholly and exclusively" incurred in producing income. The old tests of "reasonably" and "necessarily" were dropped, as [KPMG's summary of the Act](https://assets.kpmg.com/content/dam/kpmg/ng/pdf/2025/06/The%20Nigeria%20Tax%20Act%20(NTA),%202025.pdf) notes. You still have to show what was spent and why, and a claim with a receipt and a business purpose does exactly that.
+- **Unpaid VAT.** According to [EY's highlights of the Act](https://www.ey.com/en_gl/technical/tax-alerts/nigeria-tax-act-2025-has-been-signed-highlights), section 21(p) disallows deductions where VAT or import duty was applicable but not paid. Supplier invoices that show VAT help here.
+
+There is also the staff side. [PwC's Nigeria tax summary](https://taxsummaries.pwc.com/nigeria/individual/income-determination) explains that reimbursements supported by third-party invoices or receipts are not taxed as employment income, as long as there is no element of profit to the employee. A flat monthly "transport allowance" paid without receipts is different: allowances are generally treated as employment income and go through PAYE.
+
+So the practical rule is simple: reimburse actual, documented spending through the claims process, and run fixed allowances through [payroll](/insights/automate-payroll-nigeria). This is general information, not tax advice. Agree the treatment with your accountant, especially for per diems and travel.
+
+## Step 3: Give staff one way to submit a claim
+
+Pick one channel and stick to it. Three options work well in Nigeria:
+
+**A form.** Google Forms or Microsoft Forms, with fields for date, amount, category, business purpose, client or project, payment method and a receipt upload. One catch: Google Forms requires anyone answering a file-upload question to sign in to a Google account, so this suits teams with company Google accounts. If your staff use personal phones without Google sign-in, use a form tool that accepts uploads without it.
+
+**WhatsApp.** Many field staff will only ever use WhatsApp. You can give claims their own number on the WhatsApp Business Platform and have a short flow ask for the amount, category and photo. That needs an API provider and a little setup, so it makes most sense once you have more than a handful of claimants.
+
+**An expense app.** Tools such as Zoho Expense give staff a mobile app that scans receipts and builds a claim report. At the time of writing, [Zoho's pricing page](https://www.zoho.com/expense/pricing-comparison) listed a free plan for up to three users with a limited number of receipt autoscans, and paid plans charged per active user. Check the current price for your region before you commit.
+
+Whichever you choose, every claim should get its own ID the moment it is submitted. That ID follows it through approval, payment and accounting.
+
+## Step 4: Keep one expense log and let it check the basics
+
+All claims should land in one log, usually a Google Sheet or the expense app's own records. Useful columns are: claim ID, date submitted, staff name, date spent, category, amount, purpose, receipt link, status, approver, approval date, payment date and transfer reference.
+
+Then let the log do the first round of checking:
+
+- **Over-limit flags.** A formula compares each amount with the category cap and marks anything above it.
+- **Late claims.** Anything submitted after your deadline gets flagged.
+- **Possible duplicates.** Same staff member, same amount, same date or same vendor: flag it for a person to look at. Duplicate claims are rarely fraud. Usually someone submitted twice after hearing nothing back. Either way, you catch it before paying.
+- **Missing evidence.** No receipt and no declaration means the claim goes back to the sender automatically.
+
+AI can save more typing here. A receipt-reading tool can pull the vendor, date and amount from a photo and fill the row, so staff only confirm. We covered how to set that up safely, including checks for misread figures, in our guide to [automating data entry with AI](/insights/automate-data-entry-with-ai-nigeria). Keep a person in the loop for anything the AI is unsure about.
+
+## Step 5: Automate approvals, and the chasing
+
+This is where most claims die: the approver never opens the message. Automation fixes the routing and the reminders, not the decision.
+
+A simple setup:
+
+1. When a claim passes the basic checks, the system looks up the approver from your policy table, using department and amount.
+2. The approver gets an email or chat message with the claim details, the receipt and two buttons or links: approve or reject with a reason.
+3. If nothing happens in 48 hours, a reminder goes out. After a second reminder, it escalates to the owner or finance.
+4. The staff member is told the outcome either way, with the reason if it was rejected.
+
+You can build this with Zapier, Make or n8n on top of a sheet, or with Google Apps Script if you prefer to keep everything inside Google. If you are not sure which to pick, our [Zapier vs Make vs n8n comparison](/insights/zapier-vs-make-vs-n8n-nigeria) walks through cost and fit for Nigerian small businesses. Expense apps such as Zoho Expense have approval workflows built in; multi-level approval is listed on its paid plans.
+
+Two rules to build in from day one: a person can never approve their own claim, and claims above your pre-approval level are checked against the pre-approval record before payment.
+
+## Step 6: Pay approved claims on a fixed day
+
+Paying claims one by one, whenever someone remembers, is slow and error-prone. Pay them in a batch instead.
+
+On payout day, the system collects every approved, unpaid claim, adds them up per staff member and produces a payment file. If your business uses Paystack, its dashboard supports bulk transfers: you download Paystack's sample CSV from the Transfers page, fill it in and upload it to pay everyone at once. Transfers are only available to registered businesses on Paystack. According to [Paystack's support page](https://support.paystack.com/en/articles/7573314), last edited in September 2026, transfer fees in Nigeria are ₦10 for transfers of ₦5,000 and below, ₦25 from ₦5,001 to ₦50,000 and ₦50 above that, with a separate ₦50 stamp duty on transfers of ₦10,000 or more. Many banks' business platforms also offer bulk payments, so check with yours.
+
+Batching each person's claims into one transfer keeps fees down. Once the payment goes through, write the transfer reference back into the log, mark the claims as paid and send each person a short note: what was paid, for which claims and on what date.
+
+Keep staff bank details in one protected place, not typed fresh each time. A wrong account number typed into a transfer is very hard to recover.
+
+## Step 7: Bring petty cash and advances into the same system
+
+Many businesses keep a petty cash box alongside reimbursements. The two should share one record.
+
+Run petty cash as an imprest float: a fixed amount, say ₦50,000, held by one named custodian. Every payment out is logged with a receipt, just like a claim. When the box runs low, the custodian submits the receipts and the top-up equals exactly what was spent. If cash plus receipts doesn't add up to the float, you find out that week, not at year end.
+
+Cash advances (money given before a trip or a purchase) need the same discipline. Log the advance, set a date by which it must be "retired" with receipts, and let the system send reminders as that date approaches. Any unspent balance comes back, or is netted off the next claim.
+
+If your riders or field staff carry cash, our guide to [managing dispatch riders](/insights/manage-dispatch-riders-small-business-nigeria) covers daily remittance in more detail.
+
+## Step 8: Close the month in minutes
+
+With every claim logged, approved and paid in one place, month-end becomes an export. Send the paid claims, with categories and receipt links, to your accounting software or your accountant in a fixed format. A small summary, spend by category and by team compared with last month, shows the owner where money is going. If you already [automate daily sales reports](/insights/automate-daily-sales-reports-nigeria), add an expense line to the same report.
+
+If you are preparing for e-invoicing, clean supplier records help there too. See our [e-invoicing readiness plan](/insights/prepare-for-e-invoicing-nigeria).
+
+## Which setup fits your business?
+
+- **Up to about 10 claimants:** a form, a Google Sheet with formulas, an approval automation and a monthly bulk transfer. Low cost, and you control everything.
+- **A growing team, many receipts:** a dedicated expense app with a mobile receipt scanner, approval rules and accounting integration. You pay per active user but save setup time.
+- **Several branches or existing systems:** a connected setup where claims, payroll, accounting and payments share data, built around how your business already works.
+
+## What this looks like in practice
+
+Two documented examples show the problem is the same in much larger firms. Both are vendor-published customer stories from Zoho, so read them as such.
+
+[East-West Seed](https://www.zoho.com/expense/case-study/east-west-seed.html), a seed company with about 5,000 staff, reported that before the change "employees weren't receiving their reimbursements until 30-45 days even after the approved reimbursements." It moved to location-based policies, multi-level approvals and automated emails. The story does not publish measured results afterwards.
+
+[Optasia](https://www.zoho.com/expense/case-study/optasia.html), a fintech operating in emerging markets, used to pass paper receipts to accounting for manual entry into SAP. It digitised claims, set up custom approval workflows and connected approved reports to SAP so nothing was typed twice.
+
+**An illustrative walkthrough (not a real client).** Picture a 12-person events company in Lagos. Staff submit claims through a form on their company Google accounts. The sheet flags anything over the ₦20,000 transport cap and any duplicate. Team leads approve from an email link; a reminder fires after 48 hours. On the 15th and the last working day of the month, a Make scenario builds the Paystack bulk transfer file for the finance officer to check and upload, then records the references and sends each person a WhatsApp note. Petty cash sits in the same sheet with its own float.
+
+## Protect staff data
+
+Expense claims carry personal data: names, bank details and sometimes receipts with addresses or phone numbers. The [Nigeria Data Protection Act 2023](https://ndpc.gov.ng) expects you to collect only what you need, keep it secure and limit access. In practice: restrict the log to finance and approvers, keep bank details in a separate protected sheet or in your payment platform, and don't share receipt folders with "anyone with the link."
+
+## Mistakes to avoid
+
+- **Automating before writing the rules.** You end up encoding everyone's different assumptions.
+- **Letting claims arrive in five places.** One channel, or nothing gets tracked.
+- **Paying allowances as reimbursements.** Fixed amounts without receipts belong in payroll.
+- **No duplicate check.** It costs nothing to add and pays for itself quickly.
+- **No deadline.** Old claims with faded receipts cause arguments.
+- **Approver as bottleneck.** Without reminders and escalation, automation just moves the delay.
+
+## Frequently asked questions
+
+### Are staff expense reimbursements taxable in Nigeria?
+
+Genuine reimbursements of business spending, backed by third-party receipts and with no profit to the employee, are generally not treated as employment income, according to PwC's summary of current rules. Fixed allowances are generally taxable through PAYE. Confirm the treatment for your business with your accountant.
+
+### Can we reimburse a claim without a receipt?
+
+You can, if your policy allows a written declaration for small, genuinely receipt-less spending, with a low cap. Without evidence, the expense may be hard to support as deductible, so keep these rare.
+
+### How quickly should we reimburse staff?
+
+That is your choice, but put it in writing. One or two fixed payout days a month works for most small businesses and lets you batch transfers.
+
+### Is Google Forms good enough for expense claims?
+
+For a small team with company Google accounts, yes. The file-upload question needs respondents to sign in to Google, so if your staff don't have Google accounts, use a form tool that accepts uploads without sign-in, or an expense app.
+
+### Do we need expensive software?
+
+No. A form, a sheet, an approval automation and bulk transfers cover most small teams. A dedicated app makes sense once receipt volume or the number of approvers grows.
+
+## Getting started
+
+Start with the one-page policy this week. Then set up the form and log, run it manually for a month, and add the approval reminders and batch payouts once the rules hold up. Each step on its own saves time.
+
+**Want to build it yourself?** In the **No-Code & Low-Code Automation** programme at TechieBreed Academy, you build working workflows like this one, from form to approval to payment record, over four weeks of live weekend sessions and weekday practice on your own business. [Register your interest](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+**Prefer to have it built for you?** TechieBreed designs and builds [workflow automation](/what-we-do#automation) that connects your claims, payroll, payments and accounting. If you're not sure where to start, [book an AI Operations Audit](/contact#audit) and we'll map where your team's time and money are leaking.
