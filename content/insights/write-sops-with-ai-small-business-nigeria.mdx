@@ -1,0 +1,233 @@
+---
+title: >-
+  How to Write SOPs with AI for a Small Business in Nigeria: Prompts, Testing
+  and Keeping Them Used
+summary: >-
+  How to write SOPs with AI for a small business in Nigeria: pick the first five
+  processes, capture how work is really done, keep customer data out, use a
+  prompt that stops AI guessing, test with a new hire and turn SOPs into
+  automation.
+date: '2026-12-20'
+author: TechieBreed team
+tags:
+  - AI operations
+  - Small business
+  - Getting started
+  - Automation
+---
+
+In many small businesses, the owner is the operations manual. A new sales assistant doesn't know how to confirm a transfer, so she calls you. The rider doesn't know which orders go first, so he waits for you. Your store manager resigns, and the way stock was counted, the supplier who gives credit and the password to the POS terminal leave with her.
+
+Standard operating procedures (SOPs) fix this, but most owners never write them. It feels slow, it feels like paperwork, and there is always a customer to attend to. AI changes that. With a voice note, a good prompt and one honest test, you can turn a task that lives in someone's head into a clear, followable procedure in under an hour.
+
+This guide shows you how to write SOPs with AI for a small business in Nigeria: which processes to document first, how to capture how the work is really done, a prompt you can copy, how to keep customer data safe, how to test the draft, and how a good SOP becomes the foundation for automation later.
+
+## What an SOP is (and what it isn't)
+
+An SOP is a short, step-by-step description of how one recurring task is done in your business: who does it, when it starts, what they need, the steps in order, what to do when something goes wrong, and how they know it's finished.
+
+It is not:
+
+- **A policy.** A policy says what you allow ("refunds within 7 days with receipt"). The SOP says how a staff member actually processes that refund.
+- **A job description.** A job description lists responsibilities. An SOP covers one task inside them.
+- **A 40-page manual.** If nobody reads it, it doesn't exist. Most small-business SOPs should fit on one or two screens of a phone.
+
+## Why AI helps, and where it goes wrong
+
+Writing the first draft is the slow part. It means structuring messy explanations, putting steps in order, spotting missing information and formatting it all consistently. AI tools like ChatGPT, Claude and Gemini are very good at exactly that.
+
+They are bad at knowing your business. If you type "write an SOP for processing a refund" into a blank chat, you will get a generic document full of steps you don't do, approvals you don't have and software menus that don't exist. It looks professional and it's useless.
+
+The rule that runs through this whole guide: **you supply the reality, AI supplies the structure.** The quality of your SOP depends on what you feed in, not on which AI tool you use.
+
+## Step 1: Choose the first five processes to document
+
+Don't try to document the whole business. Start with five tasks that score high on at least two of these:
+
+- **Done often.** Daily or weekly tasks, such as confirming payments, packing orders, opening and closing the shop, or end-of-day cash reconciliation.
+- **Costly when done wrong.** Releasing goods before payment confirms, issuing a refund to the wrong account, or quoting an old price.
+- **Known by only one person.** If one staff member is the only one who can do it, you have a resignation risk.
+- **Done by new staff.** Anything you explain to every new hire.
+
+A practical way to find them: scroll through your WhatsApp chats with staff for the last two weeks. Every question you answered more than twice ("Madam, how do I…?") is an SOP waiting to be written.
+
+For each process, name an **owner**. This is the person who does the task best today. They will be your source, and they will review the draft.
+
+## Step 2: Capture how the work is really done
+
+AI needs raw material. The best raw material is the real process, captured once, as it happens. Choose whichever is easiest:
+
+- **A voice note.** Ask the owner to walk through the task out loud, step by step, as they do it. English, Pidgin, Yorùbá or a mix is fine. Ask them to mention what they check, what can go wrong and what they do then. Transcribe it with a transcription tool, or with voice typing in Google Docs.
+- **A screen recording.** For computer tasks such as raising an invoice, updating the stock sheet or posting in your accounting software, record the screen while they narrate. Tools like Loom record and narrate. Capture tools like Scribe or Tango log each click and generate step-by-step guides with screenshots.
+- **Existing messages.** Long WhatsApp explanations you've already sent, emails to staff and notes from past mistakes all contain process knowledge. Copy them into one document.
+- **Photos.** For physical tasks such as packing, labelling or setting up the shop display, take photos of each stage.
+
+Before you start, ask the owner three questions and add the answers to your notes:
+
+1. What usually goes wrong with this task?
+2. What do you do when it does?
+3. How do you know the task is properly finished?
+
+These answers become the most valuable part of the SOP, and AI cannot invent them.
+
+## Step 3: Remove customer data before you paste anything
+
+Your raw notes will often contain customer names, phone numbers, account numbers, addresses or staff salaries. Strip them out before anything goes into an AI tool:
+
+- Replace real details with placeholders such as [CUSTOMER NAME], [PHONE] and [ACCOUNT NUMBER].
+- Never paste passwords, POS PINs, internet banking details or API keys. An SOP should say *where* credentials are kept and *who* holds them, never the credentials themselves.
+- Check your AI tool's data settings. OpenAI, for example, says that on personal ChatGPT Free, Plus and Pro accounts, chats can be used to improve its models by default. You can turn this off under Settings → Data controls → "Improve the model for everyone" ([OpenAI Help Centre](https://help.openai.com/en/articles/7730893-data-controls-faq)). OpenAI also says it does not train on data from ChatGPT Business, Enterprise or its API by default ([OpenAI business data](https://openai.com/business-data/)). Other providers have similar settings, so check yours.
+
+This matters legally as well as practically. The Nigeria Data Protection Act 2023 applies to the personal data your business holds about customers and staff, including when you share it with outside tools. Our guide to [implementing AI in a small business in Nigeria](/insights/implement-ai-small-business-nigeria) explains how to write a short AI policy that covers this for the whole team.
+
+## Step 4: Use a prompt that forces a useful structure
+
+Paste your cleaned notes into the AI tool with a prompt like this one. Replace everything in square brackets.
+
+```
+You are helping a small business in [CITY], Nigeria write a standard operating procedure (SOP) for staff.
+
+Business: [what you sell, how many staff, how customers order and pay]
+Process: [name of the task]
+Done by: [role, not name]
+Tools used: [e.g. WhatsApp Business app, Google Sheets, Paystack, POS terminal]
+
+Below are notes and a transcript from the person who does this task today. Use ONLY what is in the notes. Do not add steps, tools or approvals that are not mentioned. Where something is unclear or missing, list it as a question at the end instead of guessing.
+
+Write the SOP in plain English that a new staff member can follow on a phone, using this structure:
+1. Purpose (one sentence)
+2. When this starts (the trigger)
+3. Who does it and who approves (roles)
+4. What you need before you start
+5. Steps (numbered, one action per step, starting with a verb)
+6. Decision points (if X, then do Y)
+7. Common problems and what to do
+8. How to know it's done (a short checklist)
+9. Records to keep and where
+10. SOP owner and review date: [leave blank]
+
+Then list: "Questions for the process owner".
+
+Notes:
+[paste your cleaned notes / transcript]
+```
+
+Three instructions in that prompt do most of the work. "Use only what is in the notes" stops the AI inventing steps. "List questions instead of guessing" brings gaps to the surface. "One action per step, starting with a verb" keeps steps short enough to follow.
+
+This is the kind of hands-on work practised in **Practical AI Tools for Business Operations** at [TechieBreed Academy](/academy#interest). In that programme you take real tasks from your own business, draft and test SOPs with AI, and build a small library your team actually uses.
+
+## Step 5: Add the Nigerian reality the AI can't know
+
+Go through the "Questions for the process owner" list with the owner, then add the exceptions that make an SOP work in your business. In Nigeria these often include:
+
+- **Payment problems.** What to do when a customer sends a debit alert screenshot but the money hasn't arrived, when a transfer is pending, or when they pay part of the amount. If transfer confirmation is a recurring problem, our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) covers it in depth.
+- **Power and network.** What to do when the POS has no network, the internet is down or there's no light at closing time.
+- **People not available.** Who approves when the manager is unreachable, and what the staff member is allowed to decide alone.
+- **Cash.** Who counts it, who countersigns, and where it is kept overnight.
+- **Customer escalation.** At what point a complaint goes to a manager, and what staff must never promise.
+
+Then ask the AI to merge these answers into the draft, again using only the information you gave it.
+
+## Step 6: Test it with someone who has never done the task
+
+This is the step most people skip, and it's the one that matters most. Give the SOP to a staff member who doesn't normally do the task. Ask them to follow it exactly, without asking anyone for help, while the owner watches silently.
+
+Note every place where they hesitate, ask a question or do something different. Each one is a missing or unclear step. Fix it, then test again. Two rounds is usually enough.
+
+A few signs the SOP is ready:
+
+- A new person can complete the task without phoning anyone.
+- Every step fits on one line of a phone screen.
+- The "how to know it's done" checklist catches the mistakes you used to see.
+
+## Step 7: Publish it where people work, and keep it alive
+
+An SOP that sits in a folder nobody opens is wasted effort. Make it easy to find at the moment of need:
+
+- **One shared folder** (Google Drive, Notion or similar), with a simple naming pattern such as "SOP – Sales – Confirm payment v1.2".
+- **A pinned message in the team's WhatsApp group** linking to the SOPs each team uses most.
+- **A printed one-page checklist** at the point of work: the packing table, the till, the store.
+- **An owner and a review date** on every SOP. Review whenever a tool, price or policy changes, and at least every six months.
+- **Short version notes**, so staff know what changed ("v1.3 – added steps for partial payments").
+
+When a mistake happens, ask "did the SOP cover this?" before you ask "who did it?". If it didn't, update the SOP. Over time, that habit is what turns a stack of documents into a reliable operation.
+
+New staff should meet these SOPs on day one. If you're building a proper first-week plan, our guide to [automating employee onboarding](/insights/automate-employee-onboarding-nigeria) shows how to attach SOPs to each role's checklist.
+
+## Step 8: Use your SOPs as the blueprint for automation and AI assistants
+
+Once an SOP has been tested and followed for a few weeks, it becomes something more valuable than a training document. It's a precise specification of how work flows through your business, which is exactly what you need to automate it.
+
+Read through the steps and mark the ones that are:
+
+- **Copying information** from one place to another, such as from WhatsApp to a sheet or from a sheet to an invoice.
+- **Sending a standard message**, such as a confirmation, reminder or receipt.
+- **Checking a rule**, such as "if paid in full, release goods".
+
+These are your automation candidates. Our guide on [how to automate business processes in Nigeria](/insights/how-to-automate-business-processes-nigeria) walks through choosing the first one, and [Zapier vs Make vs n8n](/insights/zapier-vs-make-vs-n8n-nigeria) helps you pick a tool.
+
+Your SOPs can also become the knowledge an AI assistant works from. A [WhatsApp AI assistant](/insights/whatsapp-ai-assistant-for-business-nigeria) that answers staff or customer questions is only as good as the written procedures behind it. Clear, current SOPs are what make its answers accurate, and outdated ones are what make it confidently wrong.
+
+## An illustrative example: confirming a WhatsApp order at a fashion store
+
+*This is an illustrative walkthrough, not a real client.* A three-person fashion store in Lagos takes most orders on WhatsApp. The owner records a five-minute voice note explaining how she confirms an order, removes customer details from the transcript, and uses the prompt above. The AI produces a draft with 11 steps and four questions:
+
+- "What happens if the size is out of stock after payment?"
+- "Who can approve a discount?"
+- "Is delivery paid separately?"
+- "Where is the order recorded?"
+
+She answers them. Her newest staff member tests the SOP and gets stuck at step 6, because "check stock" doesn't say *where*. The owner adds "check the Stock sheet, tab 'Available', column D", and the second test runs cleanly. The finished SOP fits on one phone screen and is pinned in the staff WhatsApp group. A month later, steps 8–10 (record the order, send the confirmation message, notify the rider) become her first automation.
+
+## What documented processes have done for other businesses
+
+Two publicly documented examples show what documented, searchable procedures can do. Both are customer stories published by the software vendors involved, so read them as vendor case studies, not independent research.
+
+- **Trailstone Insurance (US).** In a Trainual customer story published in February 2026, Trailstone moved its procedures from scattered Google Drive and Dropbox files into one searchable system with short embedded videos. The agency says onboarding went from 3–5 days to about a day and a half, and it nearly doubled its team over the period described ([Trainual](https://trainual.com/manual/providing-searchable-sops-and-self-sufficient-onboarding)).
+- **Crosscard (Luxembourg).** Crosscard's sales operations and enablement manager used Scribe to capture process steps automatically and embed them in the company knowledge base. According to Scribe's case study, writing one how-to article dropped from 10–15 minutes to one or two minutes, a 93% cut in documentation time. Standardised procedures also made it easier for auditors to understand the company's processes ([Scribe](https://scribe.com/library/case-study-crosscard)).
+
+The lesson for a small Nigerian business isn't the software. It's the pattern: capture the process once, make it searchable, and attach it to how people are trained.
+
+## Mistakes to avoid
+
+- **Prompting from a blank page.** Without real notes, AI writes fiction. Always start from a voice note, a recording or existing messages.
+- **Pasting customer or staff data.** Use placeholders, and never include passwords or banking details.
+- **Writing for the owner, not the new hire.** "Confirm as usual" means nothing to someone on their first day.
+- **Skipping the test.** An untested SOP is a guess.
+- **Documenting a broken process.** If the process itself is wasteful, fix it before you write it down. Otherwise you lock in the waste.
+- **No owner, no review date.** SOPs go stale quickly when prices, tools or staff change.
+- **Too many at once.** Five SOPs that are used beat fifty that aren't.
+
+## Frequently asked questions
+
+### Can ChatGPT write an SOP for my business?
+
+It can write an excellent first draft, provided you give it real information about how the task is done. On its own, it will invent generic steps. Treat AI as the writer and your staff as the experts.
+
+### Is it safe to paste business information into AI tools?
+
+Keep personal data, passwords and financial details out entirely. Check your tool's data settings, and consider a business plan for team use. For example, OpenAI says it does not use ChatGPT Business or Enterprise data for training by default.
+
+### How long should an SOP be?
+
+As short as it can be while a new person can still follow it. For most small-business tasks that means 8–15 steps plus a short checklist. Split longer processes into separate SOPs.
+
+### What's the difference between an SOP and a checklist?
+
+An SOP explains the full procedure, including who does it, what to do when things go wrong and what records to keep. A checklist is the short version used at the point of work. Write the SOP first, then pull the checklist from it.
+
+### How often should SOPs be updated?
+
+Whenever a tool, price, policy or role changes, and at least every six months. Put the owner's name and next review date on every SOP.
+
+### Which AI tool is best for writing SOPs?
+
+For drafting from notes and transcripts, any capable general assistant (ChatGPT, Claude or Gemini) works well. Capture tools such as Scribe or Tango suit computer tasks, because they record clicks and screenshots automatically. Choose based on where your team already works and what data settings you need.
+
+## Start with one SOP this week
+
+Pick the task you've explained most often this month. Record the owner doing it, clean the notes, run the prompt, test it with a new person and pin it where the team works. One good SOP will show you how much time the next twenty can save.
+
+**Want to build this skill in your team?** The **Practical AI Tools for Business Operations** programme at TechieBreed Academy is four weeks of live weekend sessions plus weekday practice on your own business. You'll leave with working SOPs and the prompts to write the rest. [Register your interest](/academy#interest) or [enrol on the student hub](https://academy.techiebreed.org).
+
+**Prefer it done for you?** TechieBreed can document your key processes and turn them into [working automations and AI assistants](/what-we-do#automation). Start with an [AI Operations Audit](/contact#audit) and we'll show you which processes to document and automate first.
