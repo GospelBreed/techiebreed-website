@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMeta({
 });
 
 /** Change this date whenever the policy below changes. */
-const UPDATED = "20 November 2026";
+const UPDATED = "22 December 2026";
 
 function policy(): string {
   const email = site.contact.email;
@@ -22,7 +22,7 @@ This website, ${site.url.replace(/^https?:\/\//, "")}, is run by TechieBreed. Wh
 
 Questions about this policy or your information: email [${email}](mailto:${email}).
 
-This policy covers this website only. The TechieBreed Academy learning hub at [academy.techiebreed.org](${site.academyHubUrl}) is a separate service with its own terms.
+This policy covers this website and **PostEleos**, our social media scheduler at [eleos.techiebreed.org](https://eleos.techiebreed.org) (see "PostEleos" below). The TechieBreed Academy learning hub at [academy.techiebreed.org](${site.academyHubUrl}) is a separate service with its own terms. Our [terms of use](/terms) explain the rules for using our services.
 
 ## What we collect, and why
 
@@ -45,6 +45,25 @@ The booking calendar is provided by [Cal.com](https://cal.com/privacy). When you
 - **Google Analytics** tells us which pages people visit, how they arrive (for example from Google or LinkedIn), roughly which country and device they use, and how long they stay. It uses cookies and gives us totals, not names. We use it to improve the website.
 - **Google AdSense** shows adverts on some public pages. Google and its partners use cookies to show ads, measure them, and, where allowed, personalise them based on your visits to this and other websites. See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 - **Our hosting provider** ([Vercel](https://vercel.com/legal/privacy-policy)) keeps short-lived technical logs, such as IP address, browser type and the page requested, to keep the website secure and working. We also use your IP address briefly to stop a single source from sending too many forms.
+
+## PostEleos
+
+PostEleos lets invited users plan, schedule and publish posts to their own social media accounts.
+
+### What PostEleos collects
+
+- **Your PostEleos account**: your name, email address and password (stored only as a secure hash).
+- **The content you create**: post text, images and videos you upload, schedules and settings.
+- **Connected social accounts**: when you connect LinkedIn, Facebook, Instagram or TikTok, you approve access on that platform's own sign-in page. We then receive and store an access token, and basic profile details of the account or Page, such as its ID, name, username and profile picture. From TikTok, with your approval, this can include your display name, avatar, profile link, follower and video counts, and the list of your public videos. We never receive your password for those platforms.
+- **Post results**: where you allow it, insights such as views, likes and comments on posts published through PostEleos.
+
+### How PostEleos uses it
+
+Only to run the service for you: to show your connected accounts, publish your posts at the time you chose, and show you how they performed. We do not sell this information, use it for advertising, or share it with anyone except the platform you are posting to and the providers that host PostEleos.
+
+### Where it is stored, and for how long
+
+PostEleos runs on a private server rented from Hostinger. Access tokens are kept only while the account stays connected. When you disconnect an account, or remove PostEleos's access in the platform's own settings, PostEleos stops using its token; it is deleted with the rest of your data when you ask us to delete your account. You can ask us to delete your PostEleos account and everything in it by emailing [${email}](mailto:${email}).
 
 ## Cookies
 
