@@ -1,0 +1,268 @@
+---
+title: >-
+  How to Automate Purchase Orders in Nigeria: Requests, Approvals, Supplier
+  Payments and the 2027 WHT Rules
+summary: >-
+  How to automate purchase orders in Nigeria: write purchasing rules, build a
+  supplier register, route requests and approvals automatically, record
+  deliveries, match invoices, pay suppliers safely and handle the 2027
+  withholding tax changes.
+date: '2026-12-23'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+The kitchen manager sends a WhatsApp voice note to the supplier: "Bring the usual, plus ten more crates." The supplier delivers on Thursday, and someone at the back door signs for it without counting. On Friday the accountant transfers the money from an account number she found in an old chat, and the owner approves a second transfer on Saturday because the supplier calls to say he hasn't been paid. Nobody can say what "the usual" was, whether ten crates or eight arrived, or which of the two payments was right.
+
+That is how purchasing works in a lot of Nigerian small businesses. It's quick, it's personal, and it leaks money. The fix isn't a big procurement system. It's a short chain of steps that runs the same way every time: request, approve, order, receive, check the invoice, pay, record. Once those steps are written down, most of them can run themselves.
+
+This guide shows you how to automate purchase orders in Nigeria step by step, using tools a small business can afford. It covers the rules to set first, a supplier register, request and approval flows, receiving, matching invoices, paying suppliers safely, the withholding tax changes that start on 1 January 2027, and where AI helps. It's written for owners, operations managers and finance leads in restaurants, retail, construction, schools, clinics and any business that buys regularly from suppliers.
+
+## What purchase order automation actually means
+
+A purchase order (PO) is your written instruction to a supplier: what you're buying, how many, at what price, by when and on what payment terms. It carries a unique number that follows the purchase all the way to payment.
+
+Purchase order automation means that each step after a staff member asks for something happens without someone chasing it:
+
+1. A staff member submits a **purchase request** through one form.
+2. The request goes to the **right approver** automatically, based on the amount.
+3. An approved request becomes a **numbered PO**, sent to the supplier.
+4. When goods arrive, someone records **what actually arrived**.
+5. The supplier's invoice is **matched** against the PO and the delivery record.
+6. Only a matched invoice is **queued for payment**, and the payment is recorded against the PO.
+
+You don't need all six steps on day one. But you do need to know the whole chain, because the money is usually lost in the gaps between the steps, not inside them.
+
+## Why purchasing goes wrong in growing Nigerian businesses
+
+The problems are rarely dishonesty alone. They come from how buying is set up:
+
+- **Orders are verbal or buried in chats.** A voice note isn't a record. When the delivery is short or the price changes, there's nothing to check it against.
+- **The owner is the only approver.** Every purchase waits for one person. When they're travelling, staff either stop buying or buy without asking.
+- **Suppliers are paid in advance with no clear trigger.** Deposits are common in Nigeria, and that's fine, but a [Blueprint piece on purchase orders](https://blueprint.ng/?p=840533) makes the point well: if the order doesn't state what evidence releases each payment, businesses end up paying because a date has passed or a supplier says the goods are ready.
+- **Nobody records what arrived.** Without a goods received record, you pay for the invoice, not the delivery.
+- **Bank details travel by WhatsApp.** A changed account number in a chat message is one of the easiest ways for money to go to the wrong place.
+- **Spending is invisible until month-end.** You only find out what was spent on a category when the bank balance is lower than expected.
+
+Each of these has an automation fix, but only after you've set a few rules.
+
+## Before you automate: write one page of purchasing rules
+
+Automation follows rules. If the rules live in the owner's head, the system will either be too loose or block everything. Agree these first and write them on one page:
+
+- **Who can request.** Usually any staff member, through the form only.
+- **Approval levels by amount.** For example (illustrative figures, set your own): up to ₦100,000 approved by the department head; ₦100,001 to ₦1,000,000 by the operations manager; above ₦1,000,000 by the owner or a director.
+- **When a PO is required.** Many businesses require one for any supplier purchase above a small amount, and for every purchase from a new supplier.
+- **Approved suppliers.** Who you buy from by default, and what happens when someone wants to use a new one.
+- **Quotes.** When staff need more than one quote, such as above a set amount or for one-off items.
+- **Deposits and advance payments.** The maximum deposit, and what evidence releases each further payment.
+- **Who can change supplier bank details.** One named person, with a verification step (covered in Step 7).
+
+If you've never written a process down before, our guide to [writing SOPs with AI](/insights/write-sops-with-ai-small-business-nigeria) shows a quick way to turn "how we do it" into a document people actually follow.
+
+## Step 1: Build a supplier register
+
+Every purchase should point to a supplier record, not to a name someone types freshly each time. A simple Google Sheet or the supplier list in your accounting software works. Keep these fields for each supplier:
+
+- Legal or trading name, and CAC registration number if it's a company
+- Tax ID (you'll need it for withholding tax decisions; see Step 7)
+- Whether the supplier has declared itself a small company, with the date of the declaration
+- Bank name, account number and account name, plus who verified them and when
+- Contact person and the phone number you'll use to verify changes
+- Payment terms (deposit, on delivery, 30 days) and usual delivery time
+- Status: approved, on trial or blocked
+
+Collect these through a short supplier onboarding form rather than by chat, so the details land in the register exactly as the supplier entered them. Many small suppliers are sole traders, so the register holds personal data. Under the Nigeria Data Protection Act, collect only what you need, restrict who can see bank details, and don't share the sheet widely.
+
+## Step 2: Put every purchase request through one form
+
+The single biggest improvement is simple: no request, no purchase. Give staff one form (Google Forms, Microsoft Forms, Jotform or the request screen in your accounting tool) with these fields:
+
+- Who is asking, and for which department, branch or project
+- What is needed, quantity and unit
+- Preferred supplier, picked from the register
+- Estimated cost, and a quote attached if your rules require one
+- Date needed and delivery location
+- Reason, in one line
+
+Each submission adds a row to a purchase log with a status column: *Requested*, *Approved*, *Rejected*, *Ordered*, *Partly received*, *Received*, *Invoiced*, *Paid*. That one column is what turns scattered chats into something you can manage.
+
+## Step 3: Route approvals automatically
+
+With the amount captured, the approval route can be worked out by the system, not by the requester. A no-code tool such as Zapier, Make or n8n (our [comparison of the three for Nigerian businesses](/insights/zapier-vs-make-vs-n8n-nigeria) explains the trade-offs) can:
+
+1. Read the new request and look up the approval level for that amount.
+2. Send the right approver an email or message with the details and two buttons or links: approve or reject.
+3. Update the status in the purchase log and tell the requester the decision.
+4. Send a reminder if the request hasn't been decided within an agreed time, such as one working day, and escalate to a deputy after that.
+
+Add a **budget check** if you can. If each department has a monthly purchasing budget, the flow can add up approved requests for the month and warn the approver when a request would take the department over. The approver still decides; the system just makes sure they decide with the numbers in front of them.
+
+## Step 4: Turn approved requests into numbered purchase orders
+
+Once a request is approved, the system can create the PO from a template:
+
+- **A unique number** in one sequence, such as PO-2027-0001, so branches never run their own series.
+- **Supplier details** pulled from the register, not retyped.
+- **Items, quantities, agreed prices and VAT** where it applies.
+- **Delivery date and address.**
+- **Payment terms, including what releases each payment.** For a deposit arrangement, that might be "40% on PO acceptance; balance on delivery of the full quantity, confirmed on our goods received note."
+- **An instruction to quote the PO number on the delivery note and invoice.**
+
+The template can be a Google Doc or Word file filled in automatically, or the PO screen in your accounting software. Send it to the supplier by email or WhatsApp, and ask the supplier to confirm. A reply of "confirmed" on the PO beats a voice note every time.
+
+If you already send quotations to customers, this is the same pattern in reverse. Our guide to [automating quotations](/insights/automate-quotations-small-business-nigeria) covers the selling side.
+
+## Step 5: Record what actually arrived
+
+The person who receives goods should record the delivery against the PO number, not just sign the supplier's paper. A short mobile form is enough:
+
+- PO number (picked from a list of open POs)
+- Quantity received for each item, and any damaged or wrong items
+- A photo of the delivery note and, for valuable items, of the goods
+- Who received it, and when
+
+The flow then marks the PO as *Received* or *Partly received*, and tells the requester. Partial deliveries are where many businesses lose track, so the open quantity should stay visible until the balance arrives or the order is closed.
+
+If you hold stock, this is the moment to update stock levels. Our guide to [automating inventory management](/insights/automate-inventory-management-small-business-nigeria) shows how deliveries and sales keep one stock record accurate, and how reorder points can trigger new purchase requests on their own.
+
+## Step 6: Match the invoice before anyone pays
+
+Before money leaves, check three documents against each other. This is called a three-way match:
+
+1. **The PO:** what you agreed to buy and at what price
+2. **The delivery record:** what actually arrived
+3. **The supplier's invoice:** what the supplier is asking you to pay
+
+If all three agree, or differ by less than a small tolerance you've set, the invoice goes to the payment queue. If they don't, it goes to a named person with the difference highlighted: "Invoiced 50 cartons; received 46" or "Unit price ₦8,500; PO price ₦8,000."
+
+Supplier invoices don't need to be typed in. AI document-extraction tools can read a PDF or photographed invoice and pull out the supplier, invoice number, PO number, lines and totals. Our guide to [automating data entry with AI](/insights/automate-data-entry-with-ai-nigeria) explains how to do that with checks, so an AI misread never goes straight to payment.
+
+### What e-invoicing changes for buyers
+
+Nigeria's e-invoicing rollout adds another check. Large taxpayers are already issuing invoices through the Nigeria Revenue Service's Merchant Buyer Solution, and medium taxpayers face enforcement from early 2027. Validated invoices carry an Invoice Reference Number and a QR code, and buyers generally need validated invoices to claim input VAT. If your bigger suppliers are on the system, add "invoice carries an IRN" to your matching checklist. Our guide to [preparing for e-invoicing in Nigeria](/insights/prepare-for-e-invoicing-nigeria) explains the phases and what buyers should ask their suppliers.
+
+## Step 7: Pay suppliers safely, and get withholding tax right
+
+Payment is where a weak process costs the most. Build these controls into the flow:
+
+- **Pay only from the queue.** Only matched, approved invoices are paid, so nobody pays from a phone call or a forwarded chat.
+- **Two people for each payment.** One prepares the payment batch and another releases it in the bank or payment platform. Many business banking platforms support this maker-checker setup, and bulk transfer features let you pay several suppliers in one batch.
+- **Verify every bank-detail change.** If a supplier "changes account", call the contact on the number already in your register, not the number in the message, before updating anything. Log who verified it and when. A changed account number in a chat or email is a classic way for payments to be redirected.
+- **Record the payment against the PO.** The status becomes *Paid*, with the date, amount and reference. If you use Paystack for payouts or collections, our guide to [connecting Paystack to Google Sheets](/insights/connect-paystack-to-google-sheets) shows how to log transactions automatically.
+
+### Withholding tax on supplier payments from 1 January 2027
+
+Withholding tax (WHT) is tax a payer deducts from certain payments and remits to the tax authority. Under the 2024 withholding regulations, the rate for supply of goods by someone other than the manufacturer or producer is 2%, according to [EY's summary](https://taxnews.ey.com/news/2024-1347-nigeria-issues-deduction-of-tax-at-source-withholding-regulations-2024), and small companies were exempt from deducting only where the supplier had a valid Tax ID and the monthly transaction value was ₦2 million or less.
+
+That changes on 1 January 2027. The Deduction of Tax at Source (Withholding) Regulations 2026, signed on 30 November 2026, replace the 2024 rules. As [Ecofin Agency](https://www.ecofinagency.com/news-finances/0212-61410-nigeria-quadruples-small-business-withholding-tax-threshold) and [Pulse](https://www.pulse.ng/story/nigeria-new-tax-rules-january-2027-explained-2026120108563665787) report:
+
+- A **qualifying small company** doesn't need to deduct WHT when paying a supplier that has a valid Tax ID, as long as transactions with that supplier don't exceed **₦8 million a month**.
+- Payments **to** a small company with a valid Tax ID and the required self-declaration are also exempt.
+- Some purchases are exempt from deduction altogether, including purchases directly from manufacturers.
+
+This is exactly the kind of rule a system handles better than a person's memory. The ₦8 million limit is per supplier and per month, so your purchase log can add up what you've paid each supplier this month and flag the payment that would cross the line. Your supplier register already holds the Tax ID and any small-company declaration, so the flow can show the payer whether a deduction is likely to apply. Keep the decision with your accountant: a [Guardian commentary on the new rules](https://guardian.ng/business-services/capital-market/new-tax-rules-start-on-1-january-five-things-to-do-before-then/) stresses that the threshold isn't a blanket cancellation of WHT for every small business or transaction. This section is general information, not tax advice.
+
+## Step 8: Use AI where it actually helps
+
+AI is useful around purchasing, but it shouldn't be the one approving spending. Good uses:
+
+- **Reading supplier invoices and delivery notes** into structured data, with a person checking exceptions.
+- **Comparing quotes.** Paste in three quotes and ask for a side-by-side summary of price, delivery time and terms, then check it against the originals.
+- **Drafting POs and supplier messages** from an approved request.
+- **Summarising spend.** A weekly summary of what was bought, from whom and against which budget, written in plain English for the owner.
+
+Keep customer and staff personal data out of public AI tools, and never let an AI tool change bank details or release payments.
+
+## Which tools to use
+
+There are three sensible levels for a Nigerian SME:
+
+**1. Google Forms, Google Sheets and a no-code tool.** The request form, purchase log, supplier register and PO template all live in Google Workspace, with Zapier, Make or n8n handling approvals, numbering and reminders. It's cheap and flexible, and it suits businesses raising a few dozen POs a month. The weakness is that it's only as tidy as the sheet, so lock down who can edit what.
+
+**2. Accounting software with purchase orders.** Many packages used in Nigeria, such as Zoho Books, QuickBooks Online and Sage, include purchase orders, bills and supplier records, often only on certain plans. This keeps purchasing and accounting in one place. Check the plan before you buy, and check whether approvals can be set by amount.
+
+**3. Dedicated procurement software.** Tools such as Precoro or Procurify handle requests, multi-level approvals, budgets, receiving and invoice matching, and connect to accounting software. They make sense with several branches, many requesters or a high volume of POs.
+
+Whichever level you choose, the design work is the same: the rules, the statuses, the approval levels and the controls on payment. If you're still deciding which process to automate first, our step-by-step guide to [automating business processes in Nigeria](/insights/how-to-automate-business-processes-nigeria) helps you choose.
+
+## Real examples from African businesses
+
+These are vendor-published case studies, so read them as one supplier's account, not independent research.
+
+**Cropnuts (Kenya).** Cropnuts, an agricultural testing laboratory in Kenya, ran purchasing on Excel templates emailed to finance. In [Precoro's case study](https://precoro.com/blog/cropnuts-case-study/), it describes errors, missing details and requisition emails that got lost, so some goods were never ordered. After moving to a procurement system, requisitions are tracked from creation to delivery and POs go to vendors automatically. The company reports fewer wrong or delayed orders and "a significant decrease in downtime" in its labs. The case study gives the scale as 14 users and about 50 POs a month, but no before-and-after figures.
+
+**I&M Bank (Kenya).** Before digitising procurement, [I&M Bank needed printed, signed hard copies](https://precoro.com/blog/how-a-major-kenyan-bank-went-from-approving-hard-copies-to-fully-digitalized-procurement/) for every purchasing transaction, and a typical PO took at least a week from issue to payment. According to Precoro's October 2024 case study, standard approved orders are now processed and paid in two to three days, and handling partial deliveries fell from two to six weeks to a few days. The bank processes at least 150 POs a month across more than 50 branches.
+
+Neither is a small shop, but the pattern holds at any size: one route for requests, approvals that don't depend on paper or one person's desk, and payments tied to a matched record.
+
+## An illustrative example: a restaurant group in Abuja
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A restaurant group with two branches in Abuja buys food, drinks, gas and cleaning supplies from about 25 suppliers. Kitchen managers order by WhatsApp, the owner approves everything by phone, and the accountant pays from chat screenshots.
+
+Its plan:
+
+1. **Week 1:** The owner and operations manager agree a one-page purchasing policy with three approval levels and a rule that bank details change only after a call-back.
+2. **Week 2:** Suppliers fill in an onboarding form with their Tax ID, bank details and, where relevant, a small-company declaration. Duplicates are merged.
+3. **Week 3:** Kitchen managers switch to a request form on their phones. Approvals go to the operations manager by email with approve and reject links; anything over the owner's limit goes to the owner.
+4. **Week 4:** Approved requests generate numbered POs sent to suppliers by WhatsApp. Receiving staff log deliveries with a photo of the delivery note.
+5. **Week 5:** The accountant pays only matched invoices, in a twice-weekly batch released by the owner. The log adds up monthly payments per supplier for the WHT check from January 2027.
+6. **Ongoing:** A Monday summary shows spend by branch and category, open POs and late deliveries.
+
+Most of the effort is in weeks 1 and 2. The automation is the easy part once the rules and supplier data are clean.
+
+## Mistakes to avoid
+
+- **Automating before agreeing the rules.** A fast flow with unclear approval levels just moves the confusion faster.
+- **Letting "urgent" bypass the form.** Allow emergency purchases, but record them in the same log within 24 hours.
+- **Skipping the receiving step.** Without it, you're matching an invoice against a promise.
+- **Accepting bank details from chats.** Always verify through a number you already hold.
+- **One person doing everything.** The same person shouldn't request, approve, receive and pay for the same purchase.
+- **Ignoring partial deliveries.** Keep open quantities visible until the order is complete or closed.
+- **Letting AI make the decision.** Use it to read, compare and summarise, not to approve or pay.
+
+## Frequently asked questions
+
+### What is a purchase order?
+
+A purchase order is a document a buyer sends to a supplier that states what is being bought, the quantity, the agreed price, the delivery date and the payment terms. It has a unique number that links the request, the delivery and the invoice.
+
+### Does a small business really need purchase orders?
+
+If you buy from suppliers regularly, have more than one person ordering or pay deposits in advance, yes. A PO gives you something to check deliveries and invoices against. A business with one owner buying occasionally may not need them yet.
+
+### Can I automate purchase orders with Google Sheets?
+
+Yes. A Google Form for requests, a Sheet for the purchase log and supplier register, a Doc template for POs, and Zapier, Make or n8n for approvals and reminders work well for low to moderate volumes. Move to accounting or procurement software as volumes and branches grow.
+
+### What is the difference between a purchase order and an invoice?
+
+You send a purchase order to a supplier before they deliver, to say what you want to buy. The supplier sends you an invoice after delivery, or at an agreed stage, to request payment. Matching the two, together with your delivery record, is how you avoid paying for what you didn't receive.
+
+### What is a three-way match?
+
+It's a check that the purchase order, the delivery record and the supplier's invoice agree on items, quantities and prices before you pay. Differences go to a person to resolve.
+
+### Do I deduct withholding tax when paying suppliers in 2027?
+
+It depends on who you are, who the supplier is, what you're buying and how much you pay that supplier in the month. From 1 January 2027, a qualifying small company doesn't need to deduct WHT when paying a supplier with a valid Tax ID, as long as transactions with that supplier stay within ₦8 million a month, and payments to self-declared small companies with a valid Tax ID are also exempt. Confirm your position with your accountant.
+
+### How do I stop staff from buying without approval?
+
+Make the form the only route to a PO, make the PO the only route to payment, and tell suppliers you'll only pay invoices that quote a PO number. When unapproved purchases can't be paid, they stop.
+
+## Learn to build it, or have it built
+
+Purchasing is one of the clearest places to start with automation: the steps are predictable, the rules can be written down, and every leak you close shows up in cash.
+
+**If you'd like to build this yourself,** TechieBreed Academy's **Business Automation Fundamentals** programme teaches you to spot repetitive work and automate it step by step. Over four weeks of weekend live sessions, you'd practise on your own business, which could mean mapping your purchasing process, building the request form and purchase log, and setting up the approval and reminder flows described here. [Register your interest](/academy#interest) for the next cohort, or enrol on the [student hub](https://academy.techiebreed.org).
+
+**If you'd rather have it designed and connected for you,** TechieBreed builds [workflow automation](/what-we-do#automation) for approvals, reminders and exceptions, and [business systems and integrations](/what-we-do#integrations) that connect your forms, accounting software and payment tools. Not sure where your purchasing leaks most? Start with an [AI Operations Audit](/contact#audit).
+
+*This article is general information, not tax, legal or accounting advice. Tax rules change; check current guidance and speak to a qualified adviser about your business.*
