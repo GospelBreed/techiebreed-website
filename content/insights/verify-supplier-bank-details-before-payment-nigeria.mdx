@@ -1,0 +1,230 @@
+---
+title: >-
+  How to Verify Supplier Bank Details Before Payment in Nigeria: Stop
+  Payment-Redirection Fraud
+summary: >-
+  How to verify supplier bank details before payment in Nigeria: one route for
+  changes, call-backs to known numbers, automatic name checks with your bank or
+  Paystack, holds and two-person approval, alerts that run themselves, and what
+  to do if you've paid a fraudster.
+date: '2026-12-25'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+The email looks exactly like the last twenty from your cement supplier. Same name, same signature, same invoice layout, even the same thread you've been replying to for months. Near the bottom, one line is new: "Kindly note we have changed our bank. Please pay this and all future invoices into the account below." Your accountant updates the details and sends ₦4.2 million before lunch. Two weeks later the real supplier calls to ask when you plan to pay.
+
+That's payment-redirection fraud, and it's one of the most expensive mistakes a growing business can make, because the money usually leaves through your own normal, approved payment process. The good news is that it's also one of the most preventable. The fix isn't expensive software. It's a short set of rules for how bank details are allowed to change, a call-back to a number you already trust, an automatic name check, and a system that flags anything new before money moves.
+
+This guide shows you how to verify supplier bank details before payment in Nigeria, step by step: how the scam works, what a name check does and doesn't prove, the controls to put in place, how to automate them with tools a small business can afford, and what to do in the first hours if money has already gone. It's written for owners, finance leads and operations managers in any business that pays suppliers, contractors or landlords by transfer.
+
+## Why this matters more than it looks
+
+Payment redirection rarely looks like crime. It looks like admin: a supplier "changing banks", an updated invoice, a polite reminder. That's why it works.
+
+- In the United States, where reporting is most complete, the FBI's 2025 Internet Crime Report put business email compromise losses at just over **$3 billion** for the year, second only to investment fraud, as the [ABA Banking Journal reported](https://bankingjournal.aba.com/2026/04/fbi-cybercrime-losses-increased-26-in-2025/). Business email compromise is the category that covers hijacked or imitated supplier emails asking for payment to a new account.
+- In Nigeria, the Nigeria Inter-Bank Settlement System (NIBSS) reported that electronic payment fraud losses fell to **₦25.85 billion** in 2025, down 51% from 2024, according to [The Guardian](https://guardian.ng/?p=2769916). Social engineering, where people are tricked into acting, remained the biggest threat, at 47% of fraud volume and ₦17.84 billion in losses, according to [allAfrica's report of the same NIBSS data](https://allafrica.com/stories/202601230595.html).
+- When a buyer pays the wrong account, the debt to the real supplier usually doesn't disappear. In a South African case reported by [IOL in November 2024](https://www.iol.co.za/pretoria-news/news/company-falls-victim-to-fraudsters-but-must-pay-debt-74ef38d1-d373-43c7-858d-eb3f77e8d5d6), a buyer that paid a R886,726 invoice into a fraudster's "new" account was ordered by the Western Cape High Court to pay the supplier again. The judge noted that a simple phone call would have exposed the fraud.
+
+That last point is the one to remember. The controls that stop this are simple. The businesses that lose money are usually the ones that never wrote them down.
+
+## How supplier bank-detail fraud works
+
+The details vary, but the pattern is consistent:
+
+1. **The fraudster gets into the conversation.** Either they break into the supplier's email (or yours), or they register a lookalike address, such as one extra letter in the domain or a free email account using the supplier's name. Sometimes it arrives as a WhatsApp message from a "new number" for a contact you know.
+2. **They wait for a real payment.** Many attackers read the mailbox quietly until an invoice is due. Some time their move for when key staff are away: New Zealand's online safety organisation [Netsafe](https://netsafe.org.nz/?p=723) warns that attackers may wait until someone is on holiday or travelling. Year-end and festive periods are a risk.
+3. **They change only one thing.** The invoice, logo, amounts and thread all look genuine. Only the account number changes, often with a believable reason: "our old account is under review", "we've moved to a new bank for faster settlement".
+4. **They hide the trail.** In the Australian government's [Scamwatch case story](https://www.scamwatch.gov.au/node/565), a business paid A$190,000 to scammers who had got into a supplier's email; the business's replies never reached the real supplier, and the fraud only surfaced when the supplier phoned about the missing payment. The changed bank details were the only sign.
+
+So the question isn't "does this email look real?" It almost always will. The question is: **did this bank-detail change come through the one route we allow, and has it been confirmed by someone we reached ourselves?**
+
+## What a name check proves, and what it doesn't
+
+Nigeria has a useful safeguard built into transfers. When you enter an account number in your banking app, your bank runs a **name enquiry** through NIBSS Instant Payments and shows you the account name before you send. [NIBSS describes Name Enquiry](https://nibss-plc.com.ng/name-enquiry) as letting a payer confirm the account details "before initiating a credit". If you pay suppliers through Paystack, its free [Resolve Account Number endpoint](https://paystack.com/docs/v2/disbursements/transfers/verify-account) returns the account name for an account number and bank code, and Paystack's own guidance is to confirm that name before you save a transfer recipient.
+
+Always look at that name. But be clear about its limits:
+
+- It confirms the account **exists** and **what it's called**. It doesn't confirm the account **belongs to your supplier**.
+- Fraudsters often use accounts with names close enough to pass a quick glance: a personal name that matches the supplier's director, a business name with one word changed, or "XYZ Ventures" when your supplier is "XYZ Enterprises Ltd".
+- A busy accountant reading the name on a phone screen at month-end will miss small differences. A system comparing it to the name on file won't.
+
+So treat the name check as one control in a chain, never the only one.
+
+## Step 1: Write a one-page bank-detail change rule
+
+Before any tool, agree a short rule and share it with everyone who touches payments. For example:
+
+- **Bank details change only through our supplier change form.** Never from an invoice, email, letter, WhatsApp message or phone call alone.
+- **Every change is confirmed by a call-back** to the contact number already in our supplier register, made by someone other than the person who received the request.
+- **Changed details are on hold** for a set period, such as two working days, and can't be paid until a second person approves them.
+- **The first payment to new details** needs owner or finance-lead approval, whatever the amount.
+- **Nobody is punished for delaying a payment to verify it.** Say this out loud. Fraudsters rely on urgency and on junior staff being afraid to slow down a "VIP" supplier.
+
+Tell your suppliers the rule too. A short line on every purchase order ("We never change payment details based on email. If your bank details change, we'll confirm by phone before paying") sets expectations and makes a fraudster's job harder. If you don't yet have written processes, our guide to [writing SOPs with AI](/insights/write-sops-with-ai-small-business-nigeria) shows a quick way to turn this into a document people follow.
+
+## Step 2: Keep one supplier register with verified details
+
+You can't spot a change if bank details live in chats, old invoices and people's memories. Keep one supplier register (a locked Google Sheet, or the supplier list in your accounting software) with, for each supplier:
+
+- Legal or trading name, CAC registration number if it's a company, and Tax ID
+- Bank name, account number and the account name exactly as the name check returns it
+- **Verified by, verified on, and how** (for example, "call-back to Mr Okon on 0803…, 12 Jan")
+- The contact name and phone number you'll use for call-backs, collected at onboarding
+- Status: approved, on hold, blocked
+
+Restrict who can edit the bank columns to one or two people, and keep the sheet's edit history switched on. Many small suppliers are sole traders, so the register holds personal data; under the Nigeria Data Protection Act, keep access tight and don't share it widely.
+
+If you're setting up purchasing from scratch, the supplier register is the same one described in our guide to [automating purchase orders in Nigeria](/insights/automate-purchase-orders-nigeria), which covers requests, approvals, invoice matching and withholding tax around it.
+
+## Step 3: Accept changes through one form only
+
+Give suppliers a simple form (Google Forms, Microsoft Forms or Jotform) for bank-detail changes. It should ask for:
+
+- Supplier name and the person submitting
+- Old account details (so you can match the record) and new account details
+- Reason for the change
+- A supporting document on the supplier's letterhead, signed by someone you can call
+
+The form doesn't prove anything on its own; a fraudster could fill it in. Its value is that it gives every change **one entry point**, so nothing slips into the register from a forwarded email, and it starts the verification flow automatically.
+
+## Step 4: Call back on the number you already hold
+
+This is the control that stops most redirection fraud, and the one the court in the South African case pointed to.
+
+- **Use the number in your register**, not the number in the email, letter or WhatsApp message asking for the change.
+- **Ask open questions** rather than reading out the new details for a yes. For example: "We've had a request to change your bank details. Can you tell me which bank and the last four digits of the new account?"
+- **Speak to someone you know**, or to the supplier's accounts contact you recorded at onboarding. If you can't reach them, the change stays on hold.
+- **Log the call** in the register: who called, who answered, when, and what was confirmed.
+
+If the request claims to come from your own boss ("pay this supplier today, I'm in a meeting"), the same rule applies: confirm on a known number before paying.
+
+## Step 5: Check the account name automatically
+
+Now confirm the account name against what you expect. There are three practical levels:
+
+1. **Manual, every time.** When the payer keys in the account number, they compare the name shown in the banking app with the name in the register, character by character. This works but depends on attention.
+2. **Automatic, through Paystack.** If you use Paystack for transfers, a no-code tool such as Zapier, Make or n8n (our [comparison for Nigerian businesses](/insights/zapier-vs-make-vs-n8n-nigeria) explains the trade-offs) can call Paystack's Resolve Account Number endpoint whenever a change form is submitted, write the returned name into the register and flag it if it doesn't match the supplier's registered name. Keep your Paystack secret key in the tool's secure settings, never in the sheet.
+3. **Through your bank or a payments provider.** Some business banking platforms and payment providers run name checks inside bulk-payment uploads. NIBSS also offers Name Enquiry to institutions through an API and its NIBSSPAY portal, including checks on payment files before they're sent. Ask your bank what's available on your account.
+
+Whichever level you use, write the rule for a mismatch: **a name that doesn't match the supplier's legal or trading name goes on hold until the supplier explains it through the call-back route.** A director's personal account is a common "explanation". Decide in advance whether you'll ever accept it; many businesses won't.
+
+## Step 6: Hold, approve and pay in two hands
+
+Once a change is verified, it still shouldn't be paid on the same breath.
+
+- **Hold period.** New details wait a short period before they can be used. Fraudsters push urgency; a hold removes it.
+- **Second approver.** A different person approves the change in the register. Many Nigerian business banking platforms support a maker-checker setup, where one person prepares a payment and another releases it. Use it.
+- **First payment flag.** The first payment to new details gets an extra approval and, for large amounts, a confirmation call after payment: "We've sent ₦X to your new account at Y bank. Please confirm you've received it."
+- **Small test payments help only alongside a call-back.** A ₦100 test proves the account receives money, not who owns it. It's useful when the real supplier confirms, on your known number, that the test arrived.
+
+## Step 7: Automate the warnings so nobody has to remember
+
+This is where a little automation does a lot of work. With your register in Google Sheets or accounting software, a no-code workflow can:
+
+1. **Alert on any change.** When the bank columns for a supplier change, send an instant email or WhatsApp alert to the owner or finance lead, and an email to the supplier's contact on file saying "Your bank details were updated in our records today. If you didn't request this, call us."
+2. **Block unverified details.** Add a "verified" column that only the approver can tick. Your payment batch sheet can refuse to include any supplier whose details changed in the last few days or aren't marked verified.
+3. **Compare invoices to the register.** If you use AI to read supplier invoices (our guide to [automating data entry with AI](/insights/automate-data-entry-with-ai-nigeria) shows how to do it with checks), add one more check: if the bank details printed on the invoice don't match the register, the invoice goes to a person, not the payment queue. This catches the classic "please pay into the account on this invoice" trick.
+4. **Watch for warning words.** A simple rule can flag supplier emails or messages that contain phrases such as "new account", "change of bank", "updated bank details" or "kindly pay into" for a person to review.
+5. **Keep a monthly report.** A short summary of every bank-detail change, who verified it and the first payment made to it gives the owner a five-minute review that catches anything odd.
+
+Keep AI in a supporting role. It can read invoices, compare names and flag risky messages. It should never approve a change or release a payment.
+
+## Step 8: Protect your own email and your staff's bank details
+
+Redirection works in both directions. Fraudsters also hijack **your** email to send your customers fake bank details, and they target **payroll** by asking HR to change a staff member's salary account.
+
+- **Turn on two-step verification** for every email account that handles invoices or payments.
+- **Check for forwarding rules** you didn't set up; attackers often add them to copy invoices quietly.
+- **Set up SPF, DKIM and DMARC** on your domain so others can tell genuine email from spoofed email. Our [email marketing setup guide](/insights/email-marketing-small-business-nigeria) walks through all three.
+- **Use the same change rule for staff bank details.** Our guide to [automating payroll in Nigeria](/insights/automate-payroll-nigeria) covers keeping one clean employee record; add a call-back step for any salary account change.
+- **Tell your customers how you'll get paid.** If you collect by transfer, giving each customer or order its own account number (covered in our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria)) also makes it obvious when someone tries to redirect them.
+
+## If you've already paid the wrong account: the first hours
+
+Speed matters more than anything else here.
+
+1. **Call your bank immediately** through its official fraud line, report the transfer as fraud and ask for a recall. Get a case reference number.
+2. **Ask about a hold on the receiving account.** In Nigeria, when a transfer is disputed, the receiving bank commonly places a Post No Debit (PND) on the beneficiary account while it investigates, as [this Mondaq explainer](https://www.mondaq.com/nigeria/fund-finance/1588934/erroneous-bank-transfer-how-to-recover-mistakenly-transferred-funds-legally) describes. It only helps if the money hasn't been moved on.
+3. **Report within 72 hours.** The CBN's [draft Guidelines for Handling Authorised Push Payment Fraud](https://www.cbn.gov.ng/Out/2025/CCD/Exposure%20draft%20of%20the%20Guidelines%20for%20Handling%20Authorised%20Push%20Payment%20Fraud.pdf) (November 2025) expect customers to report within 24 hours, with up to 72 hours where there's reasonable justification, and exclude customers who acted negligently from reimbursement. The guidelines were still described as a draft in December 2026, so check their current status with your bank, but the message is clear: report fast, and show you followed sensible checks.
+4. **Preserve the evidence.** Keep the emails with full headers, the invoice, screenshots of messages and the transfer receipt. Don't delete the thread.
+5. **Secure the mailbox.** Change passwords, sign out all sessions, turn on two-step verification and remove unknown forwarding rules, in case the breach was on your side.
+6. **Tell the real supplier** on their known number, and report the fraud to the police.
+
+Then fix the gap that let it through, and add the missing control to your one-page rule.
+
+## Real examples worth learning from
+
+These are publicly reported cases, not TechieBreed clients.
+
+**Gripper & Company v Ganedhi Trading (South Africa).** As reported by [IOL](https://www.iol.co.za/pretoria-news/news/company-falls-victim-to-fraudsters-but-must-pay-debt-74ef38d1-d373-43c7-858d-eb3f77e8d5d6), a buyer received an email saying its supplier had changed to a new bank. The sender's address differed from the real one by one letter. The buyer paid R886,726.25 into the new account. The Western Cape High Court ordered the buyer to pay the supplier the debt with interest, noting that it never phoned to confirm the change.
+
+**Scamwatch business email compromise story (Australia).** In this [government-published case story](https://www.scamwatch.gov.au/node/565), scammers inside a supplier's email system sent perfect copies of familiar invoices with new bank details, and the business paid A$190,000. Scamwatch's advice: verify bank-detail changes through a known, reliable channel and require more than one person to approve larger payments.
+
+The lesson from both is the same: the invoice looked right, the email looked right, and a phone call to a known number would have saved the money.
+
+## An illustrative example: a building materials distributor in Port Harcourt
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A distributor buys cement, rods and roofing sheets from about 30 suppliers and pays roughly 60 invoices a month. Suppliers send account details by WhatsApp and email, and two staff members can initiate transfers.
+
+Its plan:
+
+1. **Week 1:** The owner and finance lead agree a one-page change rule and add a line about it to every purchase order.
+2. **Week 2:** Each supplier confirms its bank details through a short form and a call-back. The finance lead records the account name returned by the bank's name check and who verified it.
+3. **Week 3:** A Make scenario watches the supplier register. Any bank-detail change triggers an alert to the owner and an email to the supplier's contact on file, and sets the supplier to "on hold" for two working days.
+4. **Week 4:** The payment batch sheet only pulls suppliers marked verified. AI invoice reading adds a check that flags any invoice whose printed bank details differ from the register.
+5. **Ongoing:** A monthly one-page report lists every change and the first payment made to it.
+
+Most of the work is in weeks 1 and 2. The automation is small once the rule and the register are clean.
+
+## Mistakes to avoid
+
+- **Trusting the thread.** A reply in an existing email chain proves nothing if the mailbox is compromised.
+- **Calling the number in the message.** It will be answered by the fraudster.
+- **Relying on the name check alone.** It confirms an account name, not ownership by your supplier.
+- **One person doing everything.** The same person shouldn't receive the request, update the details and release the payment.
+- **Letting urgency win.** "Pay today or we stop supply" is exactly what a fraudster would say. A genuine supplier will wait for a call-back.
+- **Forgetting staff and landlords.** Salary accounts and rent accounts are redirected the same way.
+- **Waiting to report.** Hours matter. Call the bank first, then investigate.
+
+## Frequently asked questions
+
+### How do I verify a supplier's bank details before paying in Nigeria?
+
+Take bank-detail changes only through one form, call the supplier back on the number already in your records, check the account name your bank or Paystack returns against the supplier's registered name, have a second person approve the change, and flag the first payment to new details for extra approval.
+
+### Is the account name shown in my banking app enough?
+
+No. The name enquiry confirms the account exists and what it's called. It doesn't prove the account belongs to your supplier. Use it together with a call-back to a known number.
+
+### What should I do if a supplier emails new bank details?
+
+Don't reply to that email and don't update anything yet. Call the supplier on the number you already hold, confirm the change in their words, record who confirmed it, and only then update your register through your normal approval step.
+
+### Can I check an account name automatically?
+
+Yes. If you use Paystack, its Resolve Account Number endpoint returns the account name for an account number and bank code, and a no-code tool can run that check whenever a change is submitted and flag mismatches. Some banks and payment providers also offer name checks in bulk-payment tools.
+
+### What should I do if I've already sent money to a fraudster's account?
+
+Call your bank's fraud line immediately, report it as fraud and ask for a recall and a hold on the receiving account. Report within 72 hours, keep all evidence, secure your email, tell the real supplier on a known number and report to the police.
+
+### Does a small business really need all these steps?
+
+If you pay suppliers by transfer, at least three: one route for changes, a call-back to a known number and a second person approving. Those three stop most cases. Automation makes them consistent as you grow.
+
+## Build the controls yourself, or have them built
+
+Supplier payment controls are a good first automation project: the rules are short, the tools are cheap, and the downside of not having them is large.
+
+**If you'd like to build this yourself,** TechieBreed Academy's **No-Code & Low-Code Automation** programme teaches you to build useful workflows and tools without writing code. Over four weeks of weekend live sessions and weekday practice on your own business, you could build the change form, the supplier register alerts, the name check and the payment-hold rule described here. [Register your interest](/academy#interest) for the next cohort, or enrol on the [student hub](https://academy.techiebreed.org).
+
+**If you'd rather have it set up for you,** TechieBreed designs [workflow automation](/what-we-do#automation) for approvals, holds and alerts, and [business systems and integrations](/what-we-do#integrations) that connect your forms, accounting software, bank and Paystack. If you're not sure where your payment process is weakest, start with an [AI Operations Audit](/contact#audit).
+
+*This article is general information, not legal, banking or security advice. Rules and bank procedures change; check current guidance with your bank and a qualified adviser.*
