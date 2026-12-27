@@ -1,0 +1,260 @@
+---
+title: >-
+  How to Collect Recurring Payments in Nigeria: Card Subscriptions, Direct Debit
+  and Automatic Billing
+summary: >-
+  How to collect recurring payments in Nigeria: choose between payment links,
+  standing orders, card subscriptions and direct debit, set up Paystack plans
+  without code, follow the CBN direct debit rules and automate failed-payment
+  follow-up.
+date: '2026-12-27'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - Sales systems
+  - Getting started
+---
+
+Every month, the same thing happens. Membership fees, retainers, estate dues or subscription boxes fall due, and someone starts sending "kindly remind" messages. Some customers pay on the 1st. Some pay on the 9th. A few pay half, send a screenshot and promise the rest "next week". By the time everyone has paid, it's nearly time to start again.
+
+If your business earns the same amount from the same customers on a schedule, you don't have to collect it this way. This guide shows you how to collect recurring payments in Nigeria: the four methods available today, how to set up card subscriptions and direct debit, what the Central Bank of Nigeria's direct debit rules expect of you, and how to automate the follow-up when a payment fails. It's written for owners and operations managers, not developers.
+
+## Who this is for
+
+Recurring payments make sense when a customer has agreed to pay a known amount at regular intervals. In Nigeria that includes:
+
+- gyms, fitness studios and sports academies with monthly memberships
+- schools, tutorial centres and training providers collecting fees in instalments
+- agencies, accountants, consultants and IT support firms on monthly retainers
+- estates and facility managers collecting service charges
+- cleaning, laundry, meal-plan and water-delivery businesses with regular customers
+- software, content and membership communities selling subscriptions
+- cooperatives, savings schemes and lenders collecting fixed repayments
+
+If you only bill occasionally, or every invoice is different, you need good [payment reminders](/insights/automate-payment-reminders-nigeria) more than a recurring billing set-up.
+
+## Why chasing monthly transfers breaks down
+
+Collecting by bank transfer each month feels free, but it puts all the effort on you. Each cycle someone has to send reminders, check the bank app, match each transfer to the right customer, update a spreadsheet and chase the late payers. That person's time is the real cost, and it grows with every customer you add.
+
+It also creates three quieter problems:
+
+- **Unpredictable cash flow.** You can't plan salaries or stock purchases around money that arrives "sometime this month".
+- **Awkward conversations.** Staff end up deciding who to chase hard and who to leave alone, so customers are treated inconsistently.
+- **Silent churn.** A customer who simply stops paying often isn't noticed until weeks later, when they've already moved on.
+
+Recurring billing flips the default. The customer agrees once, and the payment happens on the due date unless something goes wrong. Your team then deals only with the exceptions.
+
+## The four ways to collect recurring payments in Nigeria
+
+There are four practical options. Most businesses end up using two of them side by side.
+
+**1. Payment link or invoice, plus automated reminders.** You send a link or invoice each cycle and the customer pays it. Nothing is charged automatically, so you rely on reminders. It's the easiest to start and works for customers who won't share card or account details, but you'll always have late payers.
+
+**2. A standing order set up by the customer at their bank.** The customer tells their own bank to transfer a fixed amount on a set date. It costs you nothing to set up, but you can't see or control it. The customer can cancel or change it without telling you, and the transfer often arrives with a vague narration you then have to match by hand. If you use standing orders, give each customer a dedicated account number so every transfer arrives already identified. Our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) explains how that works.
+
+**3. Card subscriptions.** The customer pays once with their card and agrees to be charged the same amount every week, month or year. Payment gateways such as Paystack charge the card on schedule and notify you of the result. It's the most automated option, but it only works for customers with a working debit or credit card, and cards expire or get declined.
+
+**4. Direct debit (bank account mandate).** The customer authorises you, through their bank, to debit their account on agreed terms. No card is needed, which suits customers who prefer to pay from their account. It has the most rules attached, which we cover in Step 5.
+
+## Step 1: Write a one-page billing policy
+
+Before you touch any tool, decide the rules. Customers trust automatic charges when the terms are clear, and your team needs the same rules to handle exceptions. Keep it to one page:
+
+- **What is charged:** the plan names and amounts, and whether VAT is included.
+- **When:** the billing interval (weekly, monthly, quarterly, yearly) and the charge date.
+- **For how long:** ongoing until cancelled, or a fixed number of payments, such as three school-fee instalments.
+- **How to cancel or pause:** who the customer contacts, how much notice you need and when the cancellation takes effect.
+- **What happens if a payment fails:** how many times you'll try, how you'll contact them and when access or service is paused.
+- **Price changes:** how much notice you'll give before an amount changes.
+- **Refunds:** when you'll refund and how quickly.
+
+Send this policy, or a short summary of it, to every customer before their first charge. Keep a copy of what each customer agreed to and when.
+
+## Step 2: Match the method to the customer
+
+Don't force every customer onto one method. A simple way to decide:
+
+- **Customers who pay by card online:** offer a card subscription.
+- **Customers who prefer bank transfer but pay a fixed amount reliably:** offer direct debit, or a dedicated account number with reminders.
+- **Business clients on retainers:** a monthly invoice with a pay-now link often fits their accounts process better than an automatic debit. Ask them.
+- **Customers who won't share card or bank details:** keep them on payment links and automated reminders.
+
+Record the method next to each customer in your billing register (Step 4), so everyone knows how that customer pays.
+
+## Step 3: Set up card subscriptions without code
+
+If you use Paystack, you can collect card subscriptions from the dashboard with no website and no developer.
+
+Paystack separates two ideas. A **plan** is the schedule and amount, for example ₦25,000 monthly for a standard membership. A **subscription** is one customer signed up to that plan. Paystack's guide to [collecting recurring payments with Payment Pages](https://support2.paystack.com/hc/en-us/articles/360009973179) describes the set-up:
+
+1. In your Paystack dashboard, open **Payment Pages** and click **New Page**.
+2. Choose **Subscription Payment**.
+3. Pick one of your existing plans, create a new plan, or let customers create their own plan.
+4. Set the interval. Paystack supports hourly, daily, weekly, monthly, quarterly, biannual and annual charges.
+5. If the plan should stop after a set number of payments, set an **invoice limit**. Paystack's example: a monthly plan with a limit of 3 charges the customer three times, then never again. That's ideal for termly fees or instalment plans.
+6. Name the page, add a short description that repeats your billing terms, and create it.
+
+You then share the page link on WhatsApp, by email, on your website or as a QR code at your front desk. The customer pays once, and Paystack charges their card on schedule after that. You can see every subscriber, their next charge date and their status on the Subscriptions page, and cancel a subscription from there.
+
+A few details from Paystack's [subscriptions documentation](https://paystack.com/docs/payments/subscriptions/) are worth knowing before you rely on it:
+
+- **Supported channels.** The developer documentation says subscriptions support card and, for Nigerian businesses, Direct Debit. Paystack's Help Centre article on dashboard subscriptions describes card payments. If you want subscriptions to run on bank accounts, confirm with Paystack how that works for your account.
+- **Failed charges.** The documentation says that if a subscription charge fails, Paystack doesn't retry it. A subscription with a charging problem shows the status "attention". You need your own follow-up process (Step 7).
+- **Expiring cards.** At the start of each month, Paystack can tell your system which subscribers' cards expire that month, so you can ask them to update their card before the charge fails.
+- **Customer self-service.** Paystack can email the customer a link to a page where they can update their card or cancel.
+
+Other Nigerian gateways offer recurring billing too. Check your provider's documentation for the same points: supported payment channels, what happens when a charge fails, and how customers update their details.
+
+## Step 4: Keep one billing register
+
+Your payment gateway knows who paid. It doesn't know which customer is on which service level, who has paused, or who has a dispute. Keep one billing register that your whole team uses. A Google Sheet works at the start; a CRM is better once you have more than a few dozen subscribers.
+
+Each row is one customer, with these columns:
+
+- customer name, phone number and email
+- plan and amount
+- payment method (card subscription, direct debit, standing order, payment link)
+- start date and next charge date
+- status (active, attention, paused, cancelled, completed)
+- last payment date and amount
+- the gateway's subscription or mandate reference
+- notes, such as agreed pauses or price changes
+
+Never store card numbers or full bank login details in this sheet. Your gateway holds payment details; you only keep its reference. Limit who can open the register, because it contains personal data covered by the Nigeria Data Protection Act 2023.
+
+If you use Paystack, you don't need to type payments into the register by hand. Our guide to [connecting Paystack to Google Sheets](/insights/connect-paystack-to-google-sheets) shows four ways to log every payment automatically.
+
+## Step 5: Set up direct debit and follow the CBN rules
+
+Direct debit lets you collect from customers' bank accounts without a card. Several Nigerian providers offer it, including [Paystack](https://paystack.com/docs/payments/direct-debit/), [Monnify](https://developers.monnify.com/docs/collections/direct-debits) and [Flutterwave](https://developer.flutterwave.com/v3.0/docs/direct-debit).
+
+How it works with Paystack, according to its [Direct Debit help article](https://support.paystack.com/hc/en-us/articles/12542843851420-Direct-Debit) and developer documentation:
+
+- The feature is for Nigeria-based businesses, and you ask Paystack to enable it on your account.
+- The customer creates a **mandate**, which is their consent to future debits. They confirm their phone number with a one-time password, enter their bank account details and complete their bank's activation step, often a small transfer from the account they're linking.
+- Activation isn't instant. Paystack's help article says you must wait six hours after authorisation before the first charge. Its developer documentation says activation through the transfer method can take up to 24 hours, or longer for some banks. Don't promise a customer same-hour activation.
+- Once the mandate is active, you charge the account when payment is due and Paystack confirms each successful charge.
+- Paystack lists 24 supported banks, including Access Bank, First Bank, GTBank, UBA, Zenith Bank, Fidelity Bank, FCMB, Stanbic IBTC, Sterling Bank and Wema Bank. Check the current list before you promise a customer their bank is covered.
+
+Flutterwave's e-mandate also needs approval from its support team before you can use it.
+
+### What the CBN direct debit rules expect of you
+
+Direct debit in Nigeria is governed by the CBN's [Regulation for Direct Debit Scheme in Nigeria 2018 (Revised)](https://www.cbn.gov.ng/Out/2018/BPSD/Regulation%20for%20Direct%20Debit%20Scheme%20in%20Nigeria%202018%20%28Revised%29.pdf). Your payment provider handles much of the technical compliance, but several obligations fall on you as the "Biller":
+
+- **Fixed or variable.** Every mandate must state whether it's for a fixed amount or a variable amount up to a stated maximum. With a variable mandate, you must tell the customer the amount before the debit is sent.
+- **Advance notice.** You must give at least ten business days' notice, or what you agreed with the customer, before the first payment and before any change to the amount or due date.
+- **Cancellation.** A customer can cancel at any time, but the cancellation takes effect at the end of the current billing cycle. For monthly or longer cycles, the regulation expects at least ten business days' notice from the customer. When you receive a cancellation, you must tell your bank or payment provider within 48 hours.
+- **Debits after cancellation.** If a customer is debited after a valid cancellation, you must refund them within five business days.
+- **Failed debits.** You must tell the customer by SMS or email within 24 hours when a debit fails.
+- **Records.** Keep mandate records for as long as the mandate is active and for at least six years after it ends.
+
+Build these into your process from the start, especially the 48-hour cancellation rule, which is easy to miss if cancellations arrive by WhatsApp to whoever happens to be on shift. This is a summary for planning, not legal advice. Confirm the details with your payment provider and a legal adviser before you launch.
+
+## Step 6: Automate what happens around each payment
+
+The charge itself is automatic. The messages and record-keeping around it should be too. Paystack's subscriptions documentation lists the notifications (webhooks) your system can act on, and each one maps to a simple automation:
+
+- **Three days before a charge** (Paystack sends `invoice.create`): send a short WhatsApp or email reminder: "Your ₦25,000 membership renews on Friday." It cuts surprise and disputes.
+- **Payment succeeds** (`charge.success`): send a receipt, update the billing register, set the next charge date and keep the service or access running.
+- **Payment fails** (`invoice.payment_failed`): set the customer's status to "attention", send the first failed-payment message with a link to update their card or pay manually, and start the follow-up sequence in Step 7.
+- **Cards expiring this month** (`subscription.expiring_cards`): message those customers asking them to update their card before the next charge.
+- **Subscription cancelled** (`subscription.not_renew`, then `subscription.disable`): confirm the cancellation in writing, update the register and, a few weeks later, send a polite win-back message if it fits your business.
+
+A no-code tool such as Zapier, Make or n8n can catch these notifications and update a Google Sheet, send an email or trigger a WhatsApp template through a provider. Our comparison of [Zapier, Make and n8n in Nigeria](/insights/zapier-vs-make-vs-n8n-nigeria) helps you choose. Whoever builds it should verify that each notification genuinely comes from your gateway, as our [payment reminders guide](/insights/automate-payment-reminders-nigeria) explains, and should handle the same notification arriving twice without sending two receipts.
+
+Writing these automations is one of the skills practised in TechieBreed Academy's [Business Automation Fundamentals](/academy#interest) programme, where you learn to spot repetitive work like this and automate it step by step on your own business.
+
+## Step 7: Handle failed payments without losing the customer
+
+Failed payments are normal. Cards expire, accounts run low near month-end and banks decline charges. What matters is a calm, consistent follow-up. A starting schedule you can adjust:
+
+- **Day 0 (charge fails):** an automatic message saying the payment didn't go through, with a link to update the card or pay now. For direct debit, this is also how you meet the CBN's 24-hour notice requirement.
+- **Day 3:** a second automatic reminder, this time offering bank transfer to a dedicated account number as an alternative.
+- **Day 7:** a task for a named team member to call or message the customer personally.
+- **Day 10 to 14:** pause the service in line with your billing policy, and tell the customer exactly how to restart.
+
+This schedule is a suggestion, not a rule backed by data. Track which step customers usually pay after, and adjust. Never send threatening messages automatically. Anything firm should come from a person who knows the customer.
+
+A paused customer who restarts is better than a lost one, so make restarting easy: one link, no paperwork.
+
+## Step 8: Measure whether it's working
+
+Review five numbers once a month, straight from your billing register:
+
+1. **Active subscribers** at month-end.
+2. **Collection rate:** charges that succeeded first time, as a share of all charges due.
+3. **Recovered payments:** failed charges later paid after follow-up.
+4. **Cancellations:** customers who cancelled or were paused and didn't return.
+5. **Recurring revenue collected** compared with what was due.
+
+If the collection rate is low, look at the payment method mix and expiring cards. If cancellations rise, talk to the customers who left. Our guide to [winning back lost customers](/insights/win-back-lost-customers-nigeria) has a process for that conversation.
+
+## What it costs
+
+Paystack's [pricing page](https://paystack.com/pricing) lists local transactions at 1.5% + ₦100, with the ₦100 waived for transactions under ₦2,500 and local fees capped at ₦2,000. It doesn't list separate Direct Debit pricing, so confirm the cost with Paystack before you price your plans. Other gateways price differently. Check whether fees are deducted from each payment or charged separately, and decide whether you'll absorb them or build them into the plan price.
+
+## Real examples
+
+Recurring billing isn't new in Nigeria. On Paystack's customer testimonial pages, the co-founder of Fitness Central, a fitness business, says recurring billing was extremely complex before they used Paystack ([source](https://dr.paystack.com/wall-of-love)), and the Chief Technical Officer of Reliance HMO says Paystack's recurring billing feature helped them get people subscribing to affordable health insurance plans ([source](https://paystack.com/gh/wall-of-love)). These are vendor testimonials, not independent studies, and they don't give figures, but they show the same approach working for a gym and for a health insurer.
+
+### An illustrative example: a gym in Ibadan
+
+*This is an illustrative walkthrough, not a client case study.*
+
+A gym in Ibadan has 180 members on monthly plans. Each month the front-desk manager spends days sending reminders and checking transfers, and some members train for weeks before anyone notices they haven't paid.
+
+With recurring billing in place:
+
+1. Each plan becomes a Paystack plan, and each plan gets a Subscription Payment Page shared as a QR code at reception and a link on WhatsApp.
+2. Members who prefer bank transfer are offered direct debit, with the gym's ten-business-day notice built into the welcome message.
+3. A Google Sheet logs every charge automatically, and members' access is updated from it.
+4. Failed payments trigger the Step 7 sequence, and the manager calls only the members still unpaid after seven days.
+5. On the first Monday of each month, the owner gets a summary of active members, collection rate and cancellations.
+
+The manager's job changes from chasing everyone to calling a handful of members who need a conversation.
+
+## Mistakes to avoid
+
+- **Charging without clear consent and terms.** Customers who feel surprised by a debit dispute it and leave.
+- **Changing the amount without notice.** For direct debit, the CBN expects advance notice; for any method, it's basic fairness.
+- **Assuming failed charges retry themselves.** Check your gateway's behaviour and build your own follow-up.
+- **Letting cancellations sit in someone's WhatsApp.** Route every cancellation to one place and act on it within the 48 hours the direct debit rules require.
+- **Storing payment details in spreadsheets.** Keep only gateway references.
+- **Forcing one method on everyone.** A mix of card, direct debit and payment links keeps more customers paying.
+
+## Frequently asked questions
+
+### Can I collect recurring payments in Nigeria without a website?
+
+Yes. Paystack's Subscription Payment Pages let you create a plan and a shareable payment link from the dashboard. Customers pay once through the link and are charged automatically after that. You can share the link on WhatsApp, Instagram or as a QR code.
+
+### Can customers pay a subscription by bank transfer?
+
+A transfer always needs the customer to act, so it can't be charged automatically. For customers who don't use cards, offer direct debit, which debits their bank account under a mandate they approve, or give them a dedicated account number and send automated reminders.
+
+### What happens when a customer's card expires?
+
+The charge fails. Paystack can notify you at the start of each month about subscribers whose cards expire that month, and can email customers a link to update their card. Message those customers before the charge date.
+
+### Can I charge a different amount each month?
+
+Fixed-amount plans suit most subscriptions. If the amount varies, for example usage-based billing, a variable direct debit mandate with a stated maximum is one option, but the CBN regulation requires you to tell the customer the amount before each debit. Monthly invoices with a payment link are often simpler.
+
+### Is direct debit safe for my customers?
+
+Direct debit in Nigeria runs under CBN rules. The customer approves the mandate through their bank, can cancel it, and is entitled to a refund if they're debited after a valid cancellation. Explaining this clearly in your welcome message helps customers feel comfortable signing up.
+
+### Do I need a developer?
+
+Not to start. Card subscriptions through Payment Pages need no code, and no-code tools can connect payment notifications to Google Sheets, email and WhatsApp. You'll want technical help for direct debit through an API, variable amounts and connecting billing to your other systems.
+
+## Learn it yourself, or have it built for you
+
+Recurring billing is one of the most valuable systems a service business can set up. It turns scattered transfers into predictable income and turns monthly chasing into a short list of exceptions.
+
+**Want to set this up yourself?** TechieBreed Academy's [Business Automation Fundamentals](/academy#interest) is a four-week, live and practical programme where you learn to spot repetitive work, such as monthly payment chasing, and automate it step by step. You attend weekend live sessions and practise on your own business during the week. [Register your interest](/academy#interest), or enrol on the [student hub](https://academy.techiebreed.org).
+
+**Rather have it built for you?** TechieBreed designs and builds [sales and revenue systems](/what-we-do#sales) and [payment integrations](/what-we-do#integrations) that connect your payment gateway, billing register, CRM and messaging, so recurring payments, receipts and follow-ups run without anyone chasing. If you're not sure where to start, book an [AI Operations Audit](/contact#audit) and we'll show you where manual collection is costing your team the most time.
