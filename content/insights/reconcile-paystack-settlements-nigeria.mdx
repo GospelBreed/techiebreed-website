@@ -1,0 +1,176 @@
+---
+title: >-
+  How to Reconcile Paystack Settlements with Your Bank Statement in Nigeria (and
+  Automate It)
+summary: >-
+  How to reconcile Paystack settlements with your bank statement in Nigeria: why
+  payouts differ from sales, the fees, refunds, chargebacks and T+1 timing to
+  check, a seven-step weekly method, and how to automate it with Sheets and the
+  Settlements API.
+date: '2026-12-29'
+author: TechieBreed team
+tags:
+  - Automation
+  - Small business
+  - AI operations
+  - Getting started
+---
+
+If you take payments through Paystack, you have probably had this moment: the dashboard says you sold ₦480,000 yesterday, but only ₦468,800 landed in the bank, and nobody on the team can say exactly why. Most of the time nothing is wrong. Fees came out, a refund was taken back, or part of the money is simply arriving on a different day. But "most of the time" is not good enough when you are closing your books, paying suppliers from that account or answering a partner's question about where the money went.
+
+This guide shows you how to reconcile Paystack settlements with your bank statement, step by step, in a way a non-accountant can follow. Then it shows you how to automate most of the work so reconciliation becomes a ten-minute review instead of an afternoon of scrolling.
+
+## Why your Paystack payout never equals your sales
+
+A Paystack payment moves through three stages, and each one creates a record:
+
+1. **The sale.** A customer pays. Paystack records the transaction with its full (gross) amount and a reference.
+2. **The payout (settlement).** Paystack groups your successful transactions, subtracts its fees and any deductions, and sends the rest to your settlement bank account. Paystack's own help centre uses "payout", "settlement" and "withdrawal" for the same thing.
+3. **The bank credit.** The money appears on your bank statement as one or more credits.
+
+Reconciliation simply means proving that these three records agree, and explaining every naira where they don't.
+
+For Nigerian naira payments, Paystack's automatic payout schedule is the **next working day (T+1)**, with no payouts on weekends or public holidays. Those are pushed to the next working day ([Paystack support](https://support.paystack.com/hc/en-us/articles/360012149479-When-will-I-receive-my-payouts)). So Monday's sales usually arrive on Tuesday, but Friday, Saturday and Sunday sales arrive together on Monday. Over the new year this matters: 1 January 2027 is a Friday and a public holiday, so sales from Thursday 31 December onwards would normally arrive together on Monday 4 January 2027. If you compare one day's sales with one day's bank credits, you will almost always see a "gap" that is really just timing.
+
+## What makes the numbers different
+
+Before you start matching, know the usual suspects. In practice, almost every difference between Paystack and your bank comes from one of these:
+
+**Transaction fees.** Paystack's published local card and transfer pricing in Nigeria is 1.5% + ₦100 per transaction, with the ₦100 waived for transactions under ₦2,500 and local fees capped at ₦2,000. International payments are 3.9% + ₦100. Dedicated virtual accounts (the account numbers some businesses give each customer for transfers) are 1% per transaction, capped at ₦300 ([Paystack pricing](https://paystack.com/pricing)). Fees are subtracted before the payout, so your bank only ever sees the net amount.
+
+**Refunds.** When you refund a customer, Paystack deducts the amount from your pending payout. Registered Businesses can also have it taken from their Paystack balance. Paystack's original transaction fee is not returned when you refund ([Paystack support: refunds](https://support.paystack.com/hc/en-us/articles/360009882120-How-do-I-refund-a-customer-)). A refund for a sale made last week can therefore reduce today's payout.
+
+**Chargebacks and fraud claims.** If a customer disputes a payment with their bank and the chargeback is accepted (or you don't respond in time), the amount is deducted from your next payout. Paystack's help centre says businesses must respond within 16 hours or the chargeback is auto-accepted ([Paystack support: chargebacks](https://support.paystack.com/hc/en-us/articles/360012946200-How-to-resolve-chargebacks)).
+
+**Timing.** Weekends, public holidays and the T+1 schedule mean the bank credit date is rarely the sale date.
+
+**Batches.** Paystack's payout detail page shows how many batches (tranches) a payout was split into ([Paystack support: viewing payouts](https://support.paystack.com/hc/en-us/articles/360009881860)). One payout can therefore show up as more than one credit on your statement.
+
+**Payouts on Demand or manual payouts.** If you use Payouts on Demand, available to eligible Registered Businesses in Nigeria, part of the day's money arrives early ([Paystack blog](https://paystack.com/blog/product-engineering/payouts-on-demand)). That changes what the next scheduled payout contains.
+
+Keep this list next to you. When a number doesn't match, work down it before assuming anything has gone wrong.
+
+## How to reconcile Paystack settlements, step by step
+
+This is the manual method. Do it this way for a few weeks before you automate anything. You will learn what "normal" looks like for your business, and that is what makes automation trustworthy later.
+
+### Step 1: Pick a rhythm and a cut-off
+
+Daily is ideal if you take many payments. Weekly is fine for most small businesses. Always reconcile the same window: for example, "all payouts that reached the bank Monday to Sunday". Use payout dates, not sale dates, because the payout is what touches your bank.
+
+### Step 2: Export your payouts from Paystack
+
+On the Paystack Dashboard, go to **Payouts**. The summary page shows one row per payout, with the amount, the date it was paid and its status. Open each payout in your window. The detail page shows the amount sent, the date, an **Activity** section listing deductions such as refunds or chargebacks, the number of batches, and a table of every transaction with Paystack's fee. Use **Export** to get a CSV with one row per transaction ([Paystack docs: settlement transactions](https://paystack.com/docs/payments/settlement-transactions/)).
+
+### Step 3: Export your bank statement for the same window
+
+Download a CSV or Excel statement from internet banking for the settlement account, covering the same dates plus a day either side to catch anything that lands late. Filter it to credits from Paystack. Check how they appear in your narration, because each bank formats it differently.
+
+### Step 4: Match each payout to the bank (the top-level check)
+
+For each payout, find the bank credit (or credits, if it came in batches) with the same net amount on the payout date. Mark it matched. This one check catches most problems: a missing payout, a payout to the wrong account, or a credit you can't explain.
+
+### Step 5: Explain the difference between sales and the payout
+
+Now prove the payout amount itself. For each payout:
+
+**Gross sales in the payout − Paystack fees − refunds − chargebacks = net payout**
+
+If this equation balances to the naira, the payout is explained. If it doesn't, the Activity section and the transaction CSV will show you which line is responsible. Use Paystack's fee column as the truth. Working out 1.5% + ₦100 yourself is a useful sanity check, but small differences can come from caps, waivers, payment channels and international cards.
+
+### Step 6: Match transactions to your own records
+
+This is the step most businesses skip, and it's the one that catches real leakage. Take each transaction in the payout and find the matching order, invoice or booking in your own records using the Paystack **reference**. You are looking for:
+
+- payments with no order (someone paid, but the order was never fulfilled or recorded), and
+- orders marked "paid" with no matching Paystack transaction (a common sign of fake payment screenshots or staff error).
+
+If you sell through WhatsApp, a website and walk-in transfers, this is where those channels finally meet in one place. Our guide to [confirming bank transfer payments automatically](/insights/confirm-bank-transfer-payments-automatically-nigeria) covers how to give each order a reference so this matching is possible.
+
+### Step 7: Log exceptions and clear them
+
+Anything you can't match goes into an exceptions list with the date, amount, reference, what you think happened and who is following it up. Clear it before the next cycle. An exception that sits for a month usually becomes a loss nobody can trace.
+
+## An illustrative worked example
+
+*This example is illustrative. It is not a real client.* A Lagos skincare shop reconciles its Tuesday payout, which covers Monday's sales:
+
+| Line | Amount |
+|---|---|
+| 20 card and transfer payments (gross) | ₦480,000 |
+| Paystack fees (from the payout CSV; all 20 payments were over ₦2,500 and under the cap, so 1.5% × ₦480,000 + 20 × ₦100) | −₦9,200 |
+| Refund for a customer who paid twice last Friday | −₦2,000 |
+| **Net payout shown in Paystack** | **₦468,800** |
+| Bank credits from Paystack on Tuesday | ₦468,800 |
+
+The payout balances against the bank, and the ₦11,200 "gap" the owner worried about is fully explained: ₦9,200 in fees and a ₦2,000 refund. Step 6 then turns up one ₦15,000 payment with no matching order. It turns out to be a customer who paid on the website but whose order email was never acted on. Without reconciliation, that customer would have waited, complained, and possibly asked for a chargeback.
+
+## How to automate Paystack reconciliation
+
+Once the manual method is familiar, automate the boring parts in layers. You don't need all of them at once.
+
+### Layer 1: A reconciliation sheet that does the arithmetic
+
+Build one Google Sheet with three tabs: **Paystack payouts**, **Bank credits** and **Exceptions**. Paste the exports in, and let formulas do the matching. A lookup on net amount and date flags each payout as Matched or Check, and a simple sum proves gross − fees − deductions = net. This alone removes most of the manual work, and it is the foundation for everything after it.
+
+### Layer 2: Pull payouts from Paystack automatically
+
+Paystack's Settlements API lists your payouts with fields including `total_amount`, `total_fees`, `deductions`, `effective_amount`, `settlement_date` and `status`, and lets you filter by date and status ([Paystack API: settlements](https://paystack.com/docs/api/settlement/)). To get the transactions inside a payout, you can call the transaction export endpoint with the settlement ID. Download the file straight away, because the export link expires about 60 seconds after it is created. Or page through the transaction list for that settlement ([Paystack docs](https://paystack.com/docs/payments/settlement-transactions/)). A scheduled scenario in Make or n8n, or a short Apps Script, can run this every morning and write the results into your sheet. Paystack's API generally works in kobo, so divide by 100 before comparing with your bank.
+
+If you already log each payment into Sheets, as in our guide on [connecting Paystack to Google Sheets](/insights/connect-paystack-to-google-sheets), you have half the data already. Add payouts next to it. If you're unsure which tool to use, see [Zapier vs Make vs n8n](/insights/zapier-vs-make-vs-n8n-nigeria).
+
+Two safety rules: keep your Paystack secret key in the tool's secure credentials store, never in a sheet cell or a WhatsApp message, and give the automation read-only access to the sheet tabs it doesn't need to change.
+
+### Layer 3: Get the bank side in without retyping
+
+The bank side is usually the hardest part to automate in Nigeria, because access depends on your bank. Some banks let you schedule statements by email or export a consistent CSV format. A few business accounts offer API access through the bank or a licensed provider. Start with whatever your bank gives you reliably. Even a scheduled emailed statement that an automation saves into the Bank credits tab removes the most tedious step.
+
+### Layer 4: Use AI for the exceptions, not for the maths
+
+Let formulas and code do the matching, because they are exact and repeatable. AI is useful one level up: summarising the day's exceptions in plain English, suggesting the likely cause ("matches a refund issued on 22 December"), or drafting the follow-up message to a customer. Send it amounts, dates and references, not customer names, emails or phone numbers, to stay on the right side of the Nigeria Data Protection Act. Always have a person approve anything that moves money or goes to a customer.
+
+The end result is a morning report that says, in effect, "Yesterday's payout of ₦468,800 matched the bank. Two exceptions need a look." That report fits neatly into an [automated daily sales report](/insights/automate-daily-sales-reports-nigeria) if you already send one.
+
+## Starter Business vs Registered Business: what changes
+
+Paystack treats the two tiers differently in ways that affect reconciliation:
+
+- **Refunds.** Starter Businesses have no Paystack balance, so refunds can only come out of pending payouts. If the pending payout isn't big enough, you can't refund from the dashboard. Registered Businesses can also refund from their balance ([Paystack support](https://support.paystack.com/hc/en-us/articles/360009882120-How-do-I-refund-a-customer-)). If you refund from the balance, the deduction won't appear in a payout, so record it separately.
+- **Payouts on Demand** is only for Registered Businesses that meet Paystack's activity requirements. If you use it, expect extra, smaller credits on your statement.
+- **Settlement account.** Payouts go only to an account that matches your verification details. Starter Businesses use a personal account in the owner's name, and Registered Businesses use a corporate account in the business name. Mixing business payouts into a personal account you also spend from makes reconciliation much harder, so if you can, keep a dedicated account for Paystack payouts.
+
+## Common mistakes to avoid
+
+- **Matching sales to bank credits directly.** Always go sales → payout → bank. Skipping the middle step is why most people think money is missing.
+- **Recording net payouts as revenue.** Your sales figure is the gross amount. Paystack fees are a business expense. Recording only the net understates both, and it makes your records harder to defend when [tax filing deadlines](/insights/tax-compliance-calendar-small-business-nigeria) come round. Ask your accountant how they want fees posted.
+- **Ignoring refunds from earlier periods.** A refund deducted today may relate to a sale from last week or last month. Note the original reference in your exceptions log.
+- **Letting chargebacks expire.** With a 16-hour response window, someone has to watch the chargeback email address and the Disputes page every working day.
+- **Reconciling once a quarter.** By then the reasons are forgotten and the people involved may have left. Weekly is the minimum.
+
+## Frequently asked questions
+
+### Why is my Paystack payout less than my sales?
+
+Because Paystack deducts its transaction fees before paying out, and also deducts any refunds or accepted chargebacks from your pending payout. Open the payout on the Payouts page. The transaction table shows fees, and the Activity section shows deductions.
+
+### How long does Paystack take to settle in Nigeria?
+
+For naira payments on the automatic schedule, Paystack pays out the next working day (T+1). Payouts don't run on weekends or public holidays and move to the next working day. USD settlements take two working days ([Paystack support](https://support.paystack.com/hc/en-us/articles/360012149479-When-will-I-receive-my-payouts)).
+
+### Where do I find my Paystack settlement report?
+
+On the Paystack Dashboard under **Payouts**. Open a payout to see its details and use Export to get the transactions it contains. Developers can use the Settlements API and the transaction export endpoint with the settlement ID.
+
+### Should I match every transaction or just the daily total?
+
+Always match the payout total to the bank. Then match transactions to your own orders or invoices. That second step is what catches unpaid orders, duplicate payments and fake payment claims. If you have hundreds of transactions a day, automate the transaction-level match and review only the exceptions.
+
+### Can I automate Paystack reconciliation without a developer?
+
+Largely, yes. A well-built Google Sheet plus a no-code tool such as Make or n8n can pull payouts from Paystack on a schedule and flag mismatches. The bank side depends on what your bank offers. If you need direct bank feeds, custom matching rules or a link to your accounting software, that's usually where professional help pays for itself.
+
+## Learn to build it yourself, or have it built for you
+
+Reconciliation is a good first automation project: the rules are clear, the data already exists, and the payoff shows up in your bank balance. If you want to build it yourself, the **Business Automation Fundamentals** programme at TechieBreed Academy is a four-week, live and practical course. You practise spotting repetitive work like this in your own business and automating it step by step, with weekend live sessions and weekday practice. [Register your interest](/academy#interest) or enrol on the [student hub](https://academy.techiebreed.org).
+
+If you'd rather have it done properly the first time, with Paystack, your bank exports, your order records and your accounting software connected and checked every morning, that's the kind of [business systems and integrations](/what-we-do#integrations) and [reporting](/what-we-do#data) work TechieBreed builds. Start with an [AI Operations Audit](/contact#audit) and we'll map where your payment records break down before anything is built.
