@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { adLinkProps } from "@/lib/ads";
 
 export type ButtonVariant = "primary" | "secondary" | "dark" | "ghost" | "sun";
 export type ButtonSize = "md" | "sm";
@@ -84,6 +85,7 @@ export function ArrowLink({ href, children, className }: { href: string; childre
   return (
     <Link
       href={href}
+      {...adLinkProps(href)}
       className={cn("group inline-flex items-center gap-2 text-[15px] font-medium text-leaf hover:text-forest", className)}
     >
       {children}

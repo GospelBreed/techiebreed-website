@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { adLinkProps } from "@/lib/ads";
 
 /** Quick-link style card: image well on top, the whole card is one link. */
 export function CaseStudyCard({
@@ -34,7 +35,7 @@ export function CaseStudyCard({
       <div className="flex flex-1 flex-col p-6">
         <p className="font-pill text-[13px] font-semibold tracking-[0.06em] text-leaf uppercase">{client}</p>
         <H className="mt-2 text-[18px] leading-[1.35] font-semibold text-pine">
-          <Link href={href} className="after:absolute after:inset-0 after:rounded-[20px] focus-visible:outline-none">
+          <Link href={href} {...adLinkProps(href)} className="after:absolute after:inset-0 after:rounded-[20px] focus-visible:outline-none">
             {title}
           </Link>
         </H>

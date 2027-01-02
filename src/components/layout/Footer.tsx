@@ -5,6 +5,7 @@ import { Logo } from "@/components/brand/Logo";
 import { InstagramIcon, LinkedInIcon, XIcon } from "@/components/brand/SocialIcons";
 import { auditCta, mainNav, site } from "@/lib/site";
 import { services } from "@/content-data/services";
+import { adLinkProps } from "@/lib/ads";
 
 const linkClass = "text-[15px] font-medium text-[#e9f3ec] transition-colors duration-300 hover:text-sprout";
 
@@ -78,7 +79,7 @@ export async function Footer() {
             <ul className="space-y-3">
               {mainNav.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className={linkClass}>
+                  <Link href={l.href} {...adLinkProps(l.href)} className={linkClass}>
                     {l.label}
                   </Link>
                 </li>

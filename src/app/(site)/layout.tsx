@@ -1,4 +1,5 @@
 import Script from "next/script";
+import { AdSense } from "@/components/layout/AdSense";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MobileAuditBar } from "@/components/layout/MobileAuditBar";
@@ -9,15 +10,9 @@ import { site } from "@/lib/site";
 export default function SiteLayout({ children }: LayoutProps<"/">) {
   return (
     <>
-      {/* Google AdSense (React hoists this into <head>). Public pages only, never the admin.
+      {/* Google AdSense. Public pages only, never the admin, and never Our Work (lib/ads.ts).
           Switched on/off by the Super Admin in Admin → Settings. */}
-      {site.adsEnabled && (
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6181959399492699"
-          crossOrigin="anonymous"
-        />
-      )}
+      {site.adsEnabled && <AdSense />}
       {/* Google Analytics 4: visitor numbers for Admin → Analytics. Public pages only.
           Page changes inside the site are counted by GA4's enhanced measurement. */}
       {site.gaMeasurementId && (

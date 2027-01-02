@@ -98,7 +98,7 @@ export function SettingsForm({ values, sha, canAds }: { values: Values; sha: str
 
       <section className="rounded-[18px] border border-line bg-white p-5 md:p-6">
         <h2 className="text-[16px] font-bold text-forest">Ads</h2>
-        <p className="mt-0.5 text-[13.5px] text-muted">Google AdSense on the public pages. Never shown in the admin.</p>
+        <p className="mt-0.5 text-[13.5px] text-muted">Google AdSense on the public pages. Never shown on Our Work or in the admin.</p>
         {canAds ? (
           <label className="mt-4 flex items-center gap-3 text-[15px] text-ink">
             <input type="hidden" name="adsField" value="1" />

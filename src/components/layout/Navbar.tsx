@@ -8,6 +8,7 @@ import { Logo } from "@/components/brand/Logo";
 import { auditCta, mainNav } from "@/lib/site";
 import { services } from "@/content-data/services";
 import { cn } from "@/lib/cn";
+import { adLinkProps } from "@/lib/ads";
 
 function isActive(pathname: string, href: string) {
   return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
@@ -122,6 +123,7 @@ export function Navbar() {
                   <div className="flex items-center">
                     <Link
                       href={item.href}
+                      {...adLinkProps(item.href)}
                       onNavigate={closeAll}
                       aria-current={isActive(pathname, item.href) ? "page" : undefined}
                       className={cn(linkBase, "pr-1 aria-[current=page]:after:w-[calc(100%-1rem)]")}
@@ -177,6 +179,7 @@ export function Navbar() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
+                    {...adLinkProps(item.href)}
                     onNavigate={closeAll}
                     aria-current={isActive(pathname, item.href) ? "page" : undefined}
                     className={cn(linkBase, "aria-[current=page]:after:w-[calc(100%-1.25rem)]")}
@@ -257,6 +260,7 @@ export function Navbar() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  {...adLinkProps(item.href)}
                   onNavigate={closeAll}
                   aria-current={isActive(pathname, item.href) ? "page" : undefined}
                   className="block px-4 py-3.5 text-[20px] font-medium tracking-[0.03em] text-white transition-colors hover:text-sprout aria-[current=page]:text-lime"

@@ -53,6 +53,7 @@ Permissions live in one place: `src/server/admin/roles.ts`.
 
 - Contact email, phone, reply time, booking link and social links (Admins and the Super Admin).
 - **Ads on/off** for Google AdSense: Super Admin only. Admins see the current state.
+  Our Work and its case studies never show ads (`src/lib/ads.ts`).
 - Saving commits `content/settings.json` to GitHub; the site updates in about 2 minutes. It can be undone
   from Activity. If someone else saved first, you're asked to reload instead of overwriting their change.
 - The Claude connector can change contact details and links, but not the ads switch.
